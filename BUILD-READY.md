@@ -1,7 +1,8 @@
 # BUILD-READY — Execution Runbook for WealthPath
 
-> **Status: WAITING FOR APPROVAL.** No app feature code has been written.
-> On approval, start at Phase 0 and execute straight through — no further questions, no re-research.
+> **Status: historical runbook (pre-build).** The app has since been built; for the
+> current feature set and status use `PROJECT_STATUS.md`, and for the latest audit
+> see `REVIEW.md`. Some items below (notably Zen Mode) were later changed or removed.
 > Sources of truth: `PLAN.md` (product scope) + `UI-SKILLS.md` (UI/motion stack).
 
 ---
@@ -16,7 +17,7 @@
 - `index.html`, `vite.config.js`, `src/main.jsx`, `src/lib/utils.js` — scaffold only (no app code)
 - `investment planning and results planning.docx` — user's empty doc (leave alone)
 
-**Installed packages (21 dependencies + 4 dev, verified with `npm ls --depth=0`):**
+**Installed packages (20 dependencies + 4 dev, see `package.json`):**
 react 19, react-dom 19, vite 7, @vitejs/plugin-react 5, tailwindcss 4, @tailwindcss/vite 4, recharts 3, @number-flow/react 0.6.2, react-day-picker 10.0.2, date-fns 4.4.0, framer-motion 12, lucide-react, sonner 2, @radix-ui/react-{slot,dialog,dropdown-menu,select,separator,slider,switch,tabs,tooltip}, clsx, tailwind-merge, class-variance-authority.
 
 **Known issue to clear first:** esbuild postinstall unapproved → run `npm install-scripts approve esbuild` (or `npm rebuild esbuild`) before `npm run dev`.
@@ -28,7 +29,7 @@ react 19, react-dom 19, vite 7, @vitejs/plugin-react 5, tailwindcss 4, @tailwind
 - React + Vite (JS/JSX), Tailwind v4, shadcn-style components, Recharts v3 via shadcn Chart.
 - Defaults: **15 yrs, ₹10,000/mo, 12% return, 6% inflation, 10% step-up, ₹1 Cr goal, ₹0 one-time**; scenarios **8/12/15% editable**; light theme default with dark toggle; backtest **last 10 yrs, ₹5,000/mo, ₹0 lump sum**; Indian number format; resume last plan + "New plan".
 - DOB **17-04-2000** → live age, age 26 → 41 timeline, age milestones, "₹1 Cr by age 41", horizon buttons to age 35/40/60.
-- Features: wizard (years → monthly/target → one-time → step-up %+₹ → per-month overrides → return % + per-year override → inflation), goal solver, dashboard cards + year table + 3 charts + scenario overlay + up to 3 saved plans + insights, MF backtest with real NAVs + analytics + multi-fund compare + category badges, Zen Mode, dark mode, mobile responsive, reduced motion.
+- Features: wizard (years → monthly/target → one-time → step-up %+₹ → per-month overrides → return % + per-year override → inflation), goal solver, dashboard cards + year table + 3 charts + scenario overlay + up to 3 saved plans + insights, MF backtest with real NAVs + analytics + multi-fund compare + category badges, dark mode, mobile responsive, reduced motion.
 - **LIC evaluator is parked — do NOT write any LIC code.**
 - Deferred: tax/LTCG, benchmark overlay, export/import, shareable URL.
 - No second chart library; no external template.
@@ -52,7 +53,7 @@ Contribution formula: `C(m) = (base + y×fixedStepUp) × (1+stepUpPct/100)^y`, t
 
 | # | File | Purpose |
 |---|---|---|
-| 1 | `src/index.css` | Tailwind import, oklch color tokens, chart vars, Zen blur, reduced-motion |
+| 1 | `src/index.css` | Tailwind import, oklch color tokens, chart vars, reduced-motion |
 | 2 | `src/lib/format.js` | Indian ₹ formatting, compact Cr/L, percent, date helpers |
 | 3 | `src/lib/xirr.js` | XIRR from monthly cashflows (bisection) |
 | 4 | `src/lib/calculator.js` | `project()`, `monthlyContribution()`, `monthlyRate()`, year rows, summary |
@@ -64,7 +65,7 @@ Contribution formula: `C(m) = (base + y×fixedStepUp) × (1+stepUpPct/100)^y`, t
 | 10 | `src/lib/storage.js` | Load/save app state in localStorage, resume + New plan |
 | 11 | `src/components/ui/*` | button, card, input, slider, tabs, switch, tooltip, badge, separator, skeleton, chart (shadcn-style) |
 | 12 | `src/components/AnimatedNumber.jsx` | NumberFlow wrapper + tabular-nums + reduced-motion fallback |
-| 13 | `src/components/Header.jsx` | Logo, age chip, theme toggle, Zen toggle, New plan |
+| 13 | `src/components/Header.jsx` | Logo, age chip, theme toggle, New plan |
 | 14 | `src/components/ModeToggle.jsx` | Plan forward ↔ Reach a goal |
 | 15 | `src/components/Wizard.jsx` | Progressive steps, all editable |
 | 16 | `src/components/steps/*.jsx` | Years, Monthly/Goal, OneTime, StepUp, MonthEditor, Returns, Inflation |
@@ -79,7 +80,7 @@ Contribution formula: `C(m) = (base + y×fixedStepUp) × (1+stepUpPct/100)^y`, t
 | 25 | `src/components/FundSearch.jsx` | mfapi.in search + add fund |
 | 26 | `src/components/ComparisonChart.jsx` | Multi-fund overlay + results table + category badges |
 | 27 | `src/components/BacktestAnalytics.jsx` | Drawdown, best/worst month, rolling 1/3/5y, SIP vs lump sum |
-| 28 | `src/App.jsx` | Wire everything, tabs, theme/Zen state, persistence |
+| 28 | `src/App.jsx` | Wire everything, tabs, theme state, persistence |
 | 29 | `README.md` | Run instructions |
 
 ---
@@ -122,7 +123,7 @@ Contribution formula: `C(m) = (base + y×fixedStepUp) × (1+stepUpPct/100)^y`, t
 - [ ] `npm run dev` → app loads with locked defaults.
 - [ ] Oracle A/B/C/D match.
 - [ ] Backtest with 1 and 2 funds.
-- [ ] Confirm **zero LIC code** via grep.
+- [ ] Confirm the LIC evaluator is present and wired (`LICEvaluator.jsx` + App tab).
 
 ---
 
@@ -187,7 +188,7 @@ On approval: execute Phases 0→7 **manually** (one continuous context for consi
 | Agent | Brief | Success criteria |
 |---|---|---|
 | **1. Math / engine audit** | Read `BUILD-READY.md` §2 oracles and the engine files (`format`, `xirr`, `calculator`, `goalSolver`, `scenarios`, `backtest`). Recompute cases A–D and check XIRR, year-table totals, per-year overrides, one-time amount, and inflation real value. | All four oracles match; no formula or cashflow-sign errors; report any mismatch with file and line. |
-| **2. UX / integration audit** | Read `BUILD-READY.md` §5b and `UI-SKILLS.md` §5. Inspect the app files for the 10 user-journey fixes, accessibility (`tabular-nums`, `prefers-reduced-motion`, arrow indicators, keyboard calendar), dark/Zen modes, verified mfapi.in endpoints (`api.mfapi.in/mf/...`, `DD-MM-YYYY` parsing), and **zero LIC code**. | All 10 UX items present or explicitly justified; no LIC code; no broken endpoints; report gaps with file and line. |
+| **2. UX / integration audit** | Read `BUILD-READY.md` §5b and `UI-SKILLS.md` §5. Inspect the app files for the 10 user-journey fixes, accessibility (`tabular-nums`, `prefers-reduced-motion`, arrow indicators, keyboard calendar), dark mode, verified mfapi.in endpoints (`api.mfapi.in/mf/...`, `DD-MM-YYYY` parsing), and the wired LIC evaluator. | All 10 UX items present or explicitly justified; LIC tab present; no broken endpoints; report gaps with file and line. |
 
 **Then:** I fix whatever they report, re-run `npm run build` and the oracle check, and give the user a short final summary.
 

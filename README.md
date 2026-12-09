@@ -17,7 +17,7 @@ Open the URL Vite prints (usually http://localhost:5173).
 - **Reach a goal** — enter a target corpus; the required monthly SIP is solved with binary search and fed into the same engine.
 - **Live dashboard** — total invested, final portfolio, profit, XIRR, inflation-adjusted value; year-by-year table; invested-vs-portfolio chart with age/₹ milestones; scenario range (editable 8/12/15%); save and compare up to 3 plans; computed insights.
 - **Past records (MF)** — search funds via `api.mfapi.in`, choose a past start date and SIP, and compute returns from actual historical NAVs. Compare multiple funds with drawdown, rolling returns, and SIP-vs-lump-sum.
-- **Zen Mode** blurs all money amounts; light/dark themes; mobile responsive; reduced-motion support.
+- **Track what you own** — 31 real Dhan MF buys with live NAVs, per-lot XIRR, month-by-month P&L, lot insights, an LIC policy evaluator, and what-if scenarios; light/dark themes, mobile responsive, reduced-motion support.
 
 ## Notes
 

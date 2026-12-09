@@ -3,6 +3,10 @@
 Reviewed: everything in the project folder (docs, `src/` components + libs, entry/config files, data exports).
 Build status: `npm run build` succeeds (Vite 7.3.8, 2292 modules).
 
+> **Resolution log (10 Dec 2026):** all 19 findings below have been fixed and
+> committed one batch at a time. See `git log` for the individual fixes; this file
+> is kept as the original audit record.
+
 ---
 
 ## Verdict

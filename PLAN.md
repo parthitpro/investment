@@ -1,6 +1,7 @@
 # Investment & Return Estimator — Build Plan
 
 > Consolidated from all discussion on 27 Nov 2026.
+> **Historical plan.** Zen Mode (mentioned below) was later removed; see `PROJECT_STATUS.md` for what shipped.
 > Goal: replace investing-related tension with **clarity** — one place where every number is calculated, visible, and editable.
 
 ---
