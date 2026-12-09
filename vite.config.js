@@ -16,6 +16,14 @@ export default defineConfig({
         main: entry('./index.html'),
         'monthly-pnl': entry('./monthly-pnl.html'),
       },
+      output: {
+        manualChunks(id) {
+          if (!id.includes('node_modules')) return
+          if (id.includes('recharts')) return 'recharts'
+          if (id.includes('victory-vendor') || id.includes('d3-')) return 'd3'
+          return 'vendor'
+        },
+      },
     },
   },
   server: {

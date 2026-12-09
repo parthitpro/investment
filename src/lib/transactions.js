@@ -92,7 +92,7 @@ export async function fetchLatestNavs(forceRefresh = false) {
 
 function parseDmyToMs(dmy) {
   const m = String(dmy || '').match(/^(\d{2})-(\d{2})-(\d{4})$/)
-  if (!m) return Date.now()
+  if (!m) return null
   return Date.UTC(Number(m[3]), Number(m[2]) - 1, Number(m[1]))
 }
 
@@ -100,7 +100,7 @@ export function computeLotsXirr(lots, navDateStr) {
   if (!lots || lots.length === 0) return 0
   const sorted = [...lots].sort((a, b) => a.isoDate.localeCompare(b.isoDate))
   const startMs = Date.parse(sorted[0].isoDate)
-  const endMs = Math.max(parseDmyToMs(navDateStr), startMs + 86400000)
+  const endMs = Math.max(parseDmyToMs(navDateStr) ?? startMs + 86400000, startMs + 86400000)
   const msPerYear = 365.25 * 86400000
   const flows = sorted.map((l) => ({
     amount: -l.amount,
