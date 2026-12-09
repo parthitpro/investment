@@ -1,6 +1,6 @@
 import { xirr } from './xirr.js'
 
-// Your 30 real MF purchases, from the Dhan MF order report (Apr–Nov 2026).
+// Your 31 real MF purchases, from the Dhan MF order report (Apr–Dec 2026).
 export const FUNDS = {
   MOSL: { name: 'Motilal Oswal Large & Midcap', code: 147704, color: '#ff6b4a' },
   SBIH: { name: 'SBI Healthcare Opportunities', code: 119783, color: '#7c3aed' },

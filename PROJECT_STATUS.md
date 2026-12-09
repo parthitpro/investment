@@ -91,7 +91,7 @@ The dev server is currently **stopped** (killed on request). Build output goes t
 - Policy presets (Jeevan Anand, Labh, Umang, Lakshya, Money Back), cash-flow chart, IRR, **real-date comparison** to your fund SIP starting 06-Apr-2026 through maturity, equal-premium basis, per-fund split table, scorecard with winner badges and verdict.
 
 ### 🧾 My transactions
-- All 30 real buys with date, amount, buy NAV, units, current NAV, value and gain per lot.
+- All 31 real buys (including the 03-Dec SBI order) with date, amount, buy NAV, units, current NAV, value and gain per lot.
 - Gain-per-lot bars, cumulative invested vs value, fund donut, gain-by-month chart, filterable/sortable table, best/worst lot callout.
 - Live NAVs with embedded 27-Nov fallback if API is unreachable.
 

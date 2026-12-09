@@ -1,5 +1,13 @@
-// Your actual MF portfolio, from the Dhan order report + live mfapi.in NAVs (26-11-2026).
-export const DEFAULT_PORTFOLIO = [
+import { TRANSACTIONS, LAST_KNOWN_NAVS, parseBoughtDate } from './transactions.js'
+
+// Your actual MF portfolio is derived from the Dhan orders, so the totals here
+// can never drift from the Transactions tab. Values are a dated snapshot at the
+// last-known 27-11-2026 NAVs, so buys placed after that date are excluded here
+// (the Transactions tab values them with live NAVs).
+const SNAPSHOT_ISO = '2026-11-27'
+const FUND_KEY = { mosl: 'MOSL', sbi: 'SBIH', nippon: 'NIP', ppf: 'PPF' }
+
+const FUND_META = [
   {
     id: 'mosl',
     code: 147704,
@@ -7,10 +15,7 @@ export const DEFAULT_PORTFOLIO = [
     short: 'MOSL Large & Midcap',
     category: 'Large & Mid Cap',
     monthly: 3500,
-    value: 29123,
-    invested: 27999,
     cagr5y: 21.37,
-    nav: 40.4214,
   },
   {
     id: 'sbi',
@@ -19,10 +24,7 @@ export const DEFAULT_PORTFOLIO = [
     short: 'SBI Healthcare',
     category: 'Sectoral / Thematic',
     monthly: 1500, // current ₹1,000 + ₹500 added
-    value: 26766,
-    invested: 23999,
     cagr5y: 18.61,
-    nav: 644.9557,
   },
   {
     id: 'nippon',
@@ -31,10 +33,7 @@ export const DEFAULT_PORTFOLIO = [
     short: 'Nippon Power & Infra',
     category: 'Sectoral',
     monthly: 1000,
-    value: 7894,
-    invested: 8000,
     cagr5y: 14.59,
-    nav: 400.0963,
   },
   {
     id: 'ppf',
@@ -43,12 +42,20 @@ export const DEFAULT_PORTFOLIO = [
     short: 'Parag Parikh Flexi Cap',
     category: 'Flexi Cap',
     monthly: 4000,
-    value: 9686,
-    invested: 9000,
     cagr5y: 18.29,
-    nav: 96.5013,
   },
 ]
+
+function snapshot(id) {
+  const key = FUND_KEY[id]
+  const rows = TRANSACTIONS.filter((t) => t[1] === key && parseBoughtDate(t[0]) <= SNAPSHOT_ISO)
+  const units = rows.reduce((sum, t) => sum + t[2], 0)
+  const invested = rows.reduce((sum, t) => sum + t[4], 0)
+  const nav = LAST_KNOWN_NAVS[key].nav
+  return { units, invested: Math.round(invested), value: Math.round(units * nav), nav }
+}
+
+export const DEFAULT_PORTFOLIO = FUND_META.map((fund) => ({ ...fund, ...snapshot(fund.id) }))
 
 export const MARKET_VALUE = DEFAULT_PORTFOLIO.reduce((sum, f) => sum + f.value, 0)
 
