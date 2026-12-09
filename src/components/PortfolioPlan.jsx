@@ -38,8 +38,6 @@ export default function PortfolioPlan({ portfolio, setPortfolio, plan, update, e
 
   const perFund = useMemo(() => portfolio.map((f) => ({
     ...f,
-    effectiveMonthly: f.monthly + plannedMonthly * (f.monthly / (monthly || 1)),
-    effectiveStart: f.value + startingValue * (f.value / (MARKET_VALUE || 1)),
     projection: project({
       ...base,
       monthly: f.monthly + (Number(extra?.monthly) || 0) * (f.monthly / (monthly || 1)),

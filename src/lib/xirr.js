@@ -8,8 +8,8 @@ export function xirr(flows, guess = 0.1) {
   let fLo = npv(lo)
   let fHi = npv(hi)
 
-  if (!Number.isFinite(fLo) || !Number.isFinite(fHi)) return guess
-  if (fLo * fHi > 0) return guess
+  if (!Number.isFinite(fLo) || !Number.isFinite(fHi)) return guess * 100
+  if (fLo * fHi > 0) return guess * 100
 
   let rate = guess
   for (let i = 0; i < 200; i++) {
