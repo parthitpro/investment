@@ -1,6 +1,6 @@
-import React, { useMemo, useEffect } from 'react'
+import React, { useMemo } from 'react'
 import { PieChart, Pie, Cell, ResponsiveContainer, Tooltip, Legend, AreaChart, Area, XAxis, YAxis, CartesianGrid, LineChart, Line } from 'recharts'
-import { Card, CardTitle, Input, Field, AmountWords, Badge, ChartTooltip } from './ui/index.jsx'
+import { Card, CardTitle, Input, Field, AmountWords, Badge, ChartTooltip, Button } from './ui/index.jsx'
 import { project } from '../lib/calculator.js'
 import { rupees, pct } from '../lib/format.js'
 import { MARKET_VALUE, blendedPastRate, totalMonthly } from '../lib/portfolio.js'
@@ -15,10 +15,9 @@ export default function PortfolioPlan({ portfolio, setPortfolio, plan, update, e
   const plannedMonthly = monthly + (Number(extra?.monthly) || 0)
   const startingValue = MARKET_VALUE + (Number(extra?.oneTime) || 0)
 
-  // Your portfolio defines the plan's monthly SIP and starting market value.
-  useEffect(() => {
-    update({ monthly: plannedMonthly, oneTime: startingValue })
-  }, [plannedMonthly, startingValue])
+  // Your portfolio can seed the plan, but only when you explicitly ask for it —
+  // never silently overwrite a plan the user typed.
+  const applyPortfolioToPlan = () => update({ monthly: plannedMonthly, oneTime: startingValue })
 
   const setMonthly = (id, value) => {
     setPortfolio((prev) => prev.map((f) => (f.id === id ? { ...f, monthly: Number(value) || 0 } : f)))
@@ -128,6 +127,7 @@ export default function PortfolioPlan({ portfolio, setPortfolio, plan, update, e
           <span>Your horizon <strong>{plan.years} years</strong> ({plan.years * 12} months)</span>
           <span className="text-[var(--muted)]">·</span>
           <span>Your step-up <strong>{plan.stepUpPct}%</strong></span>
+          <Button className="ml-auto" onClick={applyPortfolioToPlan}>Use this as my plan</Button>
         </div>
       </Card>
 

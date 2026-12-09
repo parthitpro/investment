@@ -46,7 +46,6 @@ export function projectWithPhases(plan, options = {}) {
     let contribution = (isInvesting || isResumed) ? monthlyContribution(effPlan, activeMonth) : 0
 
     if (windfallYear !== null && m === Math.round(windfallYear * 12)) contribution += windfallAmount
-    if (windfallYear !== null && m === Math.round(windfallYear * 12)) invested += windfallAmount
 
     if (withdrawalYear !== null && m === Math.round(withdrawalYear * 12) && withdrawalAmount > 0) {
       const w = Math.min(withdrawalAmount, value)
