@@ -85,7 +85,7 @@ export function StepAmount({ plan, update, requiredMonthly }) {
 export function StepOneTime({ plan, update }) {
   return (
     <Card>
-      <CardTitle>4 · Any one-time amount to start? (optional)</CardTitle>
+      <CardTitle>5 · Any one-time amount to start? (optional)</CardTitle>
       <div className="mt-4 max-w-sm">
         <Input type="number" min={0} step={1000} value={plan.oneTime} onChange={(e) => update({ oneTime: Number(e.target.value) })} />
         <AmountWords value={plan.oneTime} />
@@ -100,7 +100,7 @@ export function StepStepUp({ plan, update }) {
     Math.pow(1 + (Number(plan.stepUpPct) || 0) / 100, Math.max(0, plan.years - 1))
   return (
     <Card>
-      <CardTitle>5 · Step-up your SIP every year</CardTitle>
+      <CardTitle>6 · Step-up your SIP every year</CardTitle>
       <div className="mt-4 grid gap-6 md:grid-cols-2">
         <div>
           <Field label="Annual increase (%)">
@@ -163,7 +163,7 @@ export function StepMonthEditor({ plan, update }) {
 
   return (
     <Card>
-      <CardTitle>6 · Edit any month (fine-tuning)</CardTitle>
+      <CardTitle>7 · Edit any month (fine-tuning)</CardTitle>
       <p className="mt-1 text-xs text-[var(--muted)]">
         Each month has a <strong>SET</strong> / <strong>+ EXTRA</strong> toggle — SET replaces that month's SIP, + EXTRA adds to the computed SIP. Reset returns it to the computed value.
       </p>
@@ -244,7 +244,7 @@ export function StepExtraInvestment({ extra, setExtra, name, monthly }) {
   const sip = Number(monthly) || 0
   return (
     <Card className="bg-gradient-to-br from-[var(--surface)] to-[var(--accent-soft)]">
-      <CardTitle>How much more do you want to invest?</CardTitle>
+      <CardTitle>3 · How much more do you want to invest?</CardTitle>
       <p className="mt-1 text-xs text-[var(--muted)]">
         {name ? `${name}, your` : 'Your'} {sip > 0 ? `${rupees(sip)}/month is` : 'monthly SIP is'} already working. If you have extra cash — a bonus, a saving, or spare month — add it here and see what it does to your plan.
       </p>
@@ -272,7 +272,7 @@ export function StepReturns({ plan, update }) {
   return (
     <Card>
       <div className="mb-4 flex items-center justify-between">
-        <CardTitle>3 · Expected market return & inflation</CardTitle>
+        <CardTitle>4 · Expected market return &amp; inflation</CardTitle>
         <div className="flex items-center gap-2 text-xs"><Switch checked={advanced} onCheckedChange={setAdvanced} /> Advanced</div>
       </div>
       <div className="grid gap-5 md:grid-cols-2">

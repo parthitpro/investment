@@ -24,6 +24,7 @@ export default function Transactions() {
   const [bigViewMode, setBigViewMode] = useState('rupees')
   const [selectedMonth, setSelectedMonth] = useState('ALL')
   const [cycleFund, setCycleFund] = useState('NIP')
+  const [cycleNonce, setCycleNonce] = useState(0)
   const [cycleData, setCycleData] = useState([])
   const [cycleDataJun, setCycleDataJun] = useState([])
   const [cycleMoMByMonth, setCycleMoMByMonth] = useState([])
@@ -143,7 +144,7 @@ export default function Transactions() {
         if (!cancelled) setCycleLoading(false)
       })
     return () => { cancelled = true }
-  }, [cycleFund])
+  }, [cycleFund, cycleNonce])
 
   const navDate = lots[0]?.navDate || ''
   const activeLots = useMemo(
@@ -706,7 +707,7 @@ export default function Transactions() {
           ) : cycleError ? (
             <div className="flex h-full flex-col items-center justify-center gap-2 text-xs text-red-400">
               <span>{cycleError}</span>
-              <Button className="h-7 px-3 text-xs" onClick={() => setCycleFund((f) => f)}>Retry</Button>
+              <Button className="h-7 px-3 text-xs" onClick={() => setCycleNonce((n) => n + 1)}>Retry</Button>
             </div>
           ) : (
             <ResponsiveContainer width="100%" height="100%">
