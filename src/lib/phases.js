@@ -90,6 +90,7 @@ export function projectWithSWP(plan, { startYear = 24, monthlyWithdrawal = 50000
   let value = Number(plan.oneTime) || 0
   let invested = value
   let lastsMonths = months
+  let totalWithdrawn = 0
   const series = []
 
   for (let m = 0; m < months; m++) {
@@ -97,6 +98,7 @@ export function projectWithSWP(plan, { startYear = 24, monthlyWithdrawal = 50000
     const withdrawal = m >= startMonth && value > 0 ? Math.min(monthlyWithdrawal, value) : 0
     value = value - withdrawal + contribution
     invested += contribution - withdrawal
+    totalWithdrawn += withdrawal
     value = value * (1 + monthlyRate(plan, m))
     if (m >= startMonth && value <= 0 && lastsMonths === months) lastsMonths = m
     series.push({
@@ -108,7 +110,7 @@ export function projectWithSWP(plan, { startYear = 24, monthlyWithdrawal = 50000
       withdrawal: Math.round(withdrawal),
     })
   }
-  return { series, final: Math.max(0, value), invested: Math.max(0, invested), lastsMonths }
+  return { series, final: Math.max(0, value), invested: Math.max(0, invested), withdrawn: totalWithdrawn, lastsMonths }
 }
 
 // User-defined cycles: invest / pause / restart with manual monthly amounts.

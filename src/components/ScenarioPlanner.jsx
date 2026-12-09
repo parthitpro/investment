@@ -204,7 +204,7 @@ export default function ScenarioPlanner({ plan, update }) {
             <>
               <div className="mt-4 grid gap-3 sm:grid-cols-3">
                 <Stat label="Corpus at end" value={swpResult.final} />
-                <Stat label="Total withdrawn" value={swpResult.invested > 0 ? swpResult.invested : swp.monthlyWithdrawal * Math.max(0, (plan.years - swp.startYear) * 12)} />
+                <Stat label="Total withdrawn" value={swpResult.withdrawn} />
                 <div className="rounded-xl bg-[var(--surface-2)] p-3"><div className="text-xs text-[var(--muted)]">Money lasts</div><div className="mt-1 text-lg font-extrabold">{swpResult.lastsMonths >= plan.years * 12 ? 'Full plan' : `${(swpResult.lastsMonths / 12).toFixed(1)} years`}</div></div>
               </div>
               <MiniChart data={ownData(swpResult)} lines={[{ key: 'value', name: 'Corpus', color: 'var(--chart-portfolio)' }]} areas={[{ from: swp.startYear * 12, to: plan.years * 12, label: 'DRAWING' }]} />

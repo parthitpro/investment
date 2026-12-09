@@ -50,11 +50,14 @@ export default function FundForecast() {
     return Object.keys(byMonth).sort().slice(-60).map((k) => ({ date: k, nav: byMonth[k] }))
   }, [scheme])
 
-  const verdict = !result ? '' : result.probability >= 70
-    ? 'Continue — your pattern has a strong chance of reaching the target if this fund behaves like its past.'
-    : result.probability >= 40
-      ? 'Cautious — the outcome is finely balanced. Consider a smaller top-up or a longer horizon.'
-      : 'Slow down — based on this fund’s own history, this target is unlikely. Revisit the goal or the fund.'
+  const hasTarget = Number(target) > 0
+  const verdict = !result ? '' : !hasTarget
+    ? 'Set a target corpus above to see whether this fund’s history makes it likely.'
+    : result.probability >= 70
+      ? 'Continue — your pattern has a strong chance of reaching the target if this fund behaves like its past.'
+      : result.probability >= 40
+        ? 'Cautious — the outcome is finely balanced. Consider a smaller top-up or a longer horizon.'
+        : 'Slow down — based on this fund’s own history, this target is unlikely. Revisit the goal or the fund.'
 
   const milestones = result ? [1, 3, 5, 10, 15, 20].filter((y) => y <= years).map((y) => ({
     year: y,
@@ -116,7 +119,7 @@ export default function FundForecast() {
             ))}
           </div>
 
-          <Card className={target && result.probability < 40 ? 'border-red-500/40' : ''}>
+          <Card className={hasTarget && result && result.probability < 40 ? 'border-red-500/40' : ''}>
             <CardTitle>Verdict</CardTitle>
             <p className="mt-2 text-sm">{verdict}</p>
             <p className="mt-2 text-xs text-[var(--muted)]">This is a simulation of past behaviour, not a prediction. It cannot see future market regimes, fees or taxes.</p>
