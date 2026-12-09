@@ -240,12 +240,13 @@ export function StepMonthEditor({ plan, update }) {
   )
 }
 
-export function StepExtraInvestment({ extra, setExtra, name }) {
+export function StepExtraInvestment({ extra, setExtra, name, monthly }) {
+  const sip = Number(monthly) || 0
   return (
     <Card className="bg-gradient-to-br from-[var(--surface)] to-[var(--accent-soft)]">
       <CardTitle>How much more do you want to invest?</CardTitle>
       <p className="mt-1 text-xs text-[var(--muted)]">
-        {name ? `${name}, your` : 'Your'} ₹10,000/month is already working. If you have extra cash — a bonus, a saving, or spare month — add it here and see what it does to your plan.
+        {name ? `${name}, your` : 'Your'} {sip > 0 ? `${rupees(sip)}/month is` : 'monthly SIP is'} already working. If you have extra cash — a bonus, a saving, or spare month — add it here and see what it does to your plan.
       </p>
       <div className="mt-4 grid gap-4 sm:grid-cols-2">
         <Field label="Extra every month (₹)" hint="on top of your SIP">

@@ -1,12 +1,23 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
+import { fileURLToPath } from 'node:url'
+
+const entry = (p) => fileURLToPath(new URL(p, import.meta.url))
 
 // mfapi.in moved to api.mfapi.in (verified 27 Nov 2026).
 // CORS is open (Access-Control-Allow-Origin: *), so the app can fetch directly.
 // This proxy is kept only as an optional fallback: /mfapi/mf/search?q=SBI -> https://api.mfapi.in/mf/search?q=SBI
 export default defineConfig({
   plugins: [react(), tailwindcss()],
+  build: {
+    rollupOptions: {
+      input: {
+        main: entry('./index.html'),
+        'monthly-pnl': entry('./monthly-pnl.html'),
+      },
+    },
+  },
   server: {
     proxy: {
       '/mfapi': {

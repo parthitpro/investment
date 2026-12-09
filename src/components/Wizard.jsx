@@ -17,7 +17,7 @@ export default function Wizard({ plan, update, requiredMonthly, extra, setExtra,
       {/* Core inputs first: assumptions are set before results are shown. */}
       <StepYears plan={plan} update={update} />
       <StepAmount plan={plan} update={update} requiredMonthly={requiredMonthly} />
-      <StepExtraInvestment extra={extra} setExtra={setExtra} name={name} />
+      <StepExtraInvestment extra={extra} setExtra={setExtra} name={name} monthly={plan.monthly} />
       <StepReturns plan={plan} update={update} />
       <StepOneTime plan={plan} update={update} />
       <StepStepUp plan={plan} update={update} />
