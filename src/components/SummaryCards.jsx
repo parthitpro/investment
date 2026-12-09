@@ -30,7 +30,7 @@ export default function SummaryCards({ result, plan, absolute }) {
       <Stat icon={TrendingUp} title="Profit" footer={`≈ ${rupees(result.profit, { compact: true })} · ${absolute ? 'absolute gain' : pct(result.absoluteReturn)}`}>
         {absolute ? <AnimatedNumber value={result.profit} /> : <span className="text-[var(--growth)]">{pct(result.absoluteReturn)}</span>}
       </Stat>
-      <Stat icon={Activity} title="XIRR / CAGR" footer="Money-weighted annual return">
+      <Stat icon={Activity} title="XIRR" footer="Money-weighted annual return">
         <span className="text-[var(--growth)]">{pct(result.xirr)}</span>
       </Stat>
       <Stat icon={Coins} title="Today's ₹ value" footer={`≈ ${rupees(result.realValue, { compact: true })} · after ${plan.inflation}% inflation`}>
