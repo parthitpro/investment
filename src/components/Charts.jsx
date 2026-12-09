@@ -31,7 +31,7 @@ export function GrowthChart({ result, plan, showReal }) {
     ...row,
     invested: Math.round(row.invested),
     value: Math.round(row.value),
-    real: Math.round(row.value / Math.pow(1 + (Number(plan.inflation) || 0) / 100, row.year - 1 + (row.month % 12) / 12)),
+    real: Math.round(row.value / Math.pow(1 + (Number(plan.inflation) || 0) / 100, (row.month - 1) / 12)),
   }))
   const milestones = [1000000, 5000000, 10000000].filter((v) => v <= result.final * 1.1)
 

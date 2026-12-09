@@ -632,15 +632,15 @@ export default function Transactions() {
         <p className="mt-1 text-xs text-[var(--muted)]">Each fund in one bar, ranked from lowest to highest % profit.</p>
         <div className="mt-3 h-[240px] w-full">
           <ResponsiveContainer width="100%" height="100%">
-            <BarChart data={[...totals.byFund].sort((a, b) => a.gainPct - b.gainPct)} margin={{ top: 20, right: 20, left: 8, bottom: 8 }}>
+            <BarChart data={[...totals.byFund].sort((a, b) => a.pct - b.pct)} margin={{ top: 20, right: 20, left: 8, bottom: 8 }}>
               <CartesianGrid vertical={false} stroke="var(--border)" strokeDasharray="3 3" />
               <XAxis dataKey="name" tick={{ stroke: 'var(--muted)', fontSize: 11 }} tickLine={false} axisLine={false} />
               <YAxis tick={{ stroke: 'var(--muted)', fontSize: 11 }} tickFormatter={(v) => `${v.toFixed(0)}%`} width={48} />
               <Tooltip content={<ChartTooltip valueFormatter={(v) => `${Number(v).toFixed(2)}%`} />} />
-              <Bar dataKey="gainPct" name="Profit %" radius={[6, 6, 0, 0]}>
-                <LabelList dataKey="gainPct" position="top" formatter={(v) => `${v >= 0 ? '+' : ''}${Number(v).toFixed(1)}%`} fill="var(--text)" fontSize={12} fontWeight={700} />
-                {[...totals.byFund].sort((a, b) => a.gainPct - b.gainPct).map((f) => (
-                  <Cell key={f.key} fill={f.gainPct >= 0 ? f.color : '#ef4444'} />
+              <Bar dataKey="pct" name="Profit %" radius={[6, 6, 0, 0]}>
+                <LabelList dataKey="pct" position="top" formatter={(v) => `${v >= 0 ? '+' : ''}${Number(v).toFixed(1)}%`} fill="var(--text)" fontSize={12} fontWeight={700} />
+                {[...totals.byFund].sort((a, b) => a.pct - b.pct).map((f) => (
+                  <Cell key={f.key} fill={f.pct >= 0 ? f.color : '#ef4444'} />
                 ))}
               </Bar>
             </BarChart>
