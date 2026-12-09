@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b1020" />
+    <title>WealthPath — Invest with clarity</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <div id="boot-error" style="display:none;position:fixed;inset:0;z-index:99999;background:#0b1020;color:#ff6b6b;padding:24px;font:13px monospace;white-space:pre-wrap;overflow:auto"></div>
+    <script>
+      (function () {
+        var box = document.getElementById('boot-error')
+        function show(text) {
+          box.style.display = 'block'
+          box.textContent = 'App failed to load\n\n' + text
+        }
+        window.addEventListener('error', function (e) {
+          show((e && e.message ? e.message : 'Unknown error') + '\n' + (e && e.filename ? e.filename + ':' + e.lineno : '') + '\n' + (e && e.error && e.error.stack ? e.error.stack : ''))
+        })
+        window.addEventListener('unhandledrejection', function (e) {
+          show('Unhandled promise rejection\n' + String(e && e.reason ? (e.reason.stack || e.reason) : e))
+        })
+      })()
+    </script>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
