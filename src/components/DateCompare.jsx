@@ -3,10 +3,23 @@ import { Card, CardTitle, Badge, Input, Field, ChartTooltip } from './ui/index.j
 import { project } from '../lib/calculator.js'
 import { rupees, pct, toISO } from '../lib/format.js'
 import { xirr } from '../lib/xirr.js'
+import { TRANSACTIONS, LAST_KNOWN_NAVS, parseBoughtDate } from '../lib/transactions.js'
 import { ResponsiveContainer, ComposedChart, Area, Line, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ReferenceLine } from 'recharts'
 
-const ACTUAL_START = '2026-04-06' // your first Dhan MF buy
-const ACTUAL_LATEST = '2026-11-26' // latest mfapi.in NAV
+// Derived from the same Dhan order data the Transactions tab uses, so this
+// "actual record" can never go stale when new buys or NAVs are added.
+const dmyToIso = (dmy) => {
+  const m = String(dmy || '').match(/^(\d{2})-(\d{2})-(\d{4})$/)
+  return m ? `${m[3]}-${m[2]}-${m[1]}` : ''
+}
+const ACTUAL_START = TRANSACTIONS.map((t) => parseBoughtDate(t[0])).filter(Boolean).sort()[0] || '2026-04-06'
+const ACTUAL_LATEST = dmyToIso(Object.values(LAST_KNOWN_NAVS).find((n) => n?.date)?.date) || '2026-12-10'
+const ACTUAL_INVESTED = TRANSACTIONS.reduce((sum, t) => sum + t[4], 0)
+const ACTUAL_VALUE = TRANSACTIONS.reduce(
+  (sum, t) => sum + t[2] * (LAST_KNOWN_NAVS[t[1]]?.nav || t[3]),
+  0,
+)
+const ACTUAL_LOTS = TRANSACTIONS.length
 
 function addMonths(iso, n) {
   const d = new Date(iso + 'T00:00:00')
@@ -139,7 +152,7 @@ export default function DateCompare({ policy }) {
           </table>
         </div>
         <p className="mt-2 text-xs text-[var(--muted)]">Both sides now pay the <strong>same total amount</strong> (policy premium ÷ 12 = your monthly SIP). A zero policy gain means the maturity benefit only returns your premiums — enter the real bonus/benefit from your quote if it pays more.</p>
-        <p className="mt-1 text-xs text-[var(--muted)]">MF future values use your chosen rate — a projection after the last actual NAV, clearly separated from your real 06 Apr–26 Nov record.</p>
+        <p className="mt-1 text-xs text-[var(--muted)]">MF future values use your chosen rate — a projection after the last actual NAV on <strong>{ACTUAL_LATEST}</strong>, clearly separated from your real {ACTUAL_LOTS}-buy record.</p>
       </Card>
 
       <Card>
@@ -147,8 +160,8 @@ export default function DateCompare({ policy }) {
         <div className="mt-3 grid gap-3 sm:grid-cols-4">
           <div className="rounded-xl bg-[var(--surface-2)] p-3"><div className="text-xs text-[var(--muted)]">First buy</div><div className="mt-1 font-bold">{ACTUAL_START}</div></div>
           <div className="rounded-xl bg-[var(--surface-2)] p-3"><div className="text-xs text-[var(--muted)]">Last NAV</div><div className="mt-1 font-bold">{ACTUAL_LATEST}</div></div>
-          <div className="rounded-xl bg-[var(--surface-2)] p-3"><div className="text-xs text-[var(--muted)]">You invested</div><div className="mt-1 font-bold" data-money>{rupees(68997, { compact: true })}</div></div>
-          <div className="rounded-xl bg-[var(--surface-2)] p-3"><div className="text-xs text-[var(--muted)]">Market value</div><div className="mt-1 font-bold" data-money>{rupees(73468, { compact: true })}</div></div>
+          <div className="rounded-xl bg-[var(--surface-2)] p-3"><div className="text-xs text-[var(--muted)]">You invested</div><div className="mt-1 font-bold" data-money>{rupees(ACTUAL_INVESTED, { compact: true })}</div></div>
+          <div className="rounded-xl bg-[var(--surface-2)] p-3"><div className="text-xs text-[var(--muted)]">Market value</div><div className="mt-1 font-bold" data-money>{rupees(ACTUAL_VALUE, { compact: true })}</div></div>
         </div>
       </Card>
     </div>

@@ -1,6 +1,7 @@
 import { xirr } from './xirr.js'
+import { fetchMfJson } from './mfApi.js'
 
-// Your 31 real MF purchases, from the Dhan MF order report (Apr–Dec 2026).
+// Your 34 real MF purchases, from the Dhan MF order report (Apr–Dec 2026).
 export const FUNDS = {
   MOSL: { name: 'Motilal Oswal Large & Midcap', code: 147704, color: '#ff6b4a' },
   SBIH: { name: 'SBI Healthcare Opportunities', code: 119783, color: '#7c3aed' },
@@ -10,6 +11,9 @@ export const FUNDS = {
 
 // date, fund, units, buy NAV, amount paid
 export const TRANSACTIONS = [
+  ['07 Dec 26', 'SBIH', 1.489, 671.531, 999.95],
+  ['07 Dec 26', 'MOSL', 84.15, 41.5902, 3499.83],
+  ['07 Dec 26', 'NIP', 2.466, 405.4782, 999.95],
   ['03 Dec 26', 'SBIH', 6.03, 662.9, 3999.8],
   ['06 Nov 26', 'MOSL', 86.57, 40.43, 3499.83],
   ['06 Nov 26', 'SBIH', 1.64, 608.26, 999.95],
@@ -53,12 +57,12 @@ export function parseBoughtDate(s) {
   return `${y}-${String(mo + 1).padStart(2, '0')}-${String(Number(m[1])).padStart(2, '0')}`
 }
 
-// Last verified NAVs (27-11-2026) — used only if the live API is unreachable.
+// Last verified NAVs (10-12-2026) — used only if the live API is unreachable.
 export const LAST_KNOWN_NAVS = {
-  MOSL: { nav: 40.6817, date: '27-11-2026' },
-  SBIH: { nav: 644.3097, date: '27-11-2026' },
-  NIP: { nav: 400.301, date: '27-11-2026' },
-  PPF: { nav: 95.8566, date: '27-11-2026' },
+  MOSL: { nav: 41.9739, date: '10-12-2026' },
+  SBIH: { nav: 672.6075, date: '10-12-2026' },
+  NIP: { nav: 401.6398, date: '10-12-2026' },
+  PPF: { nav: 96.5525, date: '10-12-2026' },
 }
 
 const CACHE_KEY = 'wealthpath:navcache'
@@ -76,9 +80,7 @@ export async function fetchLatestNavs(forceRefresh = false) {
   const navs = {}
   try {
     await Promise.all(Object.values(FUNDS).map(async (f) => {
-      const r = await fetch(`https://api.mfapi.in/mf/${f.code}/latest`)
-      if (!r.ok) throw new Error('NAV request failed')
-      const j = await r.json()
+      const j = await fetchMfJson(`/mf/${f.code}/latest`)
       navs[f.code] = { nav: Number(j.data[0].nav), date: j.data[0].date }
     }))
   } catch {
@@ -117,9 +119,7 @@ export async function fetchFundHistory(code) {
     const cached = JSON.parse(localStorage.getItem(key) || 'null')
     if (cached && Date.now() - cached.at < 24 * 60 * 60 * 1000) return cached.data
   } catch {}
-  const r = await fetch(`https://api.mfapi.in/mf/${code}`)
-  if (!r.ok) throw new Error(`HTTP ${r.status}`)
-  const j = await r.json()
+  const j = await fetchMfJson(`/mf/${code}`)
   const data = (j.data || [])
     .map((d) => {
       const [dd, mm, yyyy] = d.date.split('-')

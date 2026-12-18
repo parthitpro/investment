@@ -1,10 +1,13 @@
 import { TRANSACTIONS, LAST_KNOWN_NAVS, parseBoughtDate } from './transactions.js'
 
 // Your actual MF portfolio is derived from the Dhan orders, so the totals here
-// can never drift from the Transactions tab. Values are a dated snapshot at the
-// last-known 27-11-2026 NAVs, so buys placed after that date are excluded here
-// (the Transactions tab values them with live NAVs).
-const SNAPSHOT_ISO = '2026-11-27'
+// can never drift from the Transactions tab. Values are a snapshot at the
+// last-known NAV date (see LAST_KNOWN_NAVS), so any buys after that date are
+// excluded here (the Transactions tab values every lot with live NAVs).
+const lastNavDmy = Object.values(LAST_KNOWN_NAVS).find((n) => n?.date)?.date || ''
+const SNAPSHOT_ISO = /^\d{2}-\d{2}-\d{4}$/.test(lastNavDmy)
+  ? `${lastNavDmy.slice(6)}-${lastNavDmy.slice(3, 5)}-${lastNavDmy.slice(0, 2)}`
+  : '2026-12-10'
 const FUND_KEY = { mosl: 'MOSL', sbi: 'SBIH', nippon: 'NIP', ppf: 'PPF' }
 
 const FUND_META = [

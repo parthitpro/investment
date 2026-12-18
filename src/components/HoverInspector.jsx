@@ -2,7 +2,7 @@
 import React, { useEffect, useState } from 'react'
 import { createPortal } from 'react-dom'
 import {
-  ResponsiveContainer, AreaChart, Area, BarChart, Bar, XAxis, YAxis, Tooltip, ReferenceLine,
+  ResponsiveContainer, AreaChart, Area, BarChart, Bar, XAxis, YAxis, Tooltip, ReferenceLine, CartesianGrid,
 } from 'recharts'
 import { rupees } from '../lib/format.js'
 import { monthLabel, SHORT } from '../lib/monthlyPnl.js'

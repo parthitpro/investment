@@ -45,16 +45,30 @@ function schemeIsFresh(item) {
   return daysSince(rows[rows.length - 1].dateISO) <= FRESH_NAV_DAYS
 }
 
-async function getJSON(path) {
+// api.mfapi.in is usually CORS-open, but cached responses sometimes come back
+// without Access-Control-Allow-Origin, which makes a direct browser fetch throw
+// "Failed to fetch". Fall back to the /mfapi dev/preview proxy in that case.
+export async function fetchMfJson(path) {
+  let lastError = null
   for (const url of [BASE + path, '/mfapi' + path]) {
     try {
       const res = await fetch(url)
-      if (!res.ok) continue
+      if (!res.ok) {
+        lastError = new Error(`HTTP ${res.status}`)
+        continue
+      }
       return await res.json()
-    } catch { /* try next */ }
+    } catch (error) {
+      lastError = error
+    }
   }
-  throw new Error('Could not reach the mutual fund data service. Please check your connection and try again.')
+  const error = new Error('Could not reach the mutual fund data service. Please check your connection and try again.')
+  error.cause = lastError
+  throw error
 }
+
+// Kept as an alias for the existing callers below.
+const getJSON = fetchMfJson
 
 // Info for the UI: what date the stored data reaches and when we last checked.
 export function schemeCacheInfo(code) {

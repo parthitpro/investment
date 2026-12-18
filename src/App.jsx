@@ -17,6 +17,7 @@ const MonthlyPnl = lazy(() => import('./components/MonthlyPnl.jsx'))
 const LotInsights = lazy(() => import('./components/LotInsights.jsx'))
 import MLPredictor from './components/MLPredictor.jsx'
 import FundForecast from './components/FundForecast.jsx'
+const Research = lazy(() => import('./components/Research.jsx'))
 import { DEFAULT_PORTFOLIO } from './lib/portfolio.js'
 import { loadState, saveState, defaultPlan } from './lib/storage.js'
 import { project } from './lib/calculator.js'
@@ -30,14 +31,22 @@ export default function App() {
     try {
       const raw = localStorage.getItem('wealthpath:portfolio')
       const parsed = raw ? JSON.parse(raw) : null
-      return Array.isArray(parsed) && parsed.length ? parsed : DEFAULT_PORTFOLIO
+      if (!Array.isArray(parsed) || !parsed.length) return DEFAULT_PORTFOLIO
+      // Holdings (units / invested / value / NAV) are derived from the Dhan
+      // orders, so always re-sync them from the latest data. Only the user's
+      // own monthly SIP amounts are carried over from the saved copy.
+      return DEFAULT_PORTFOLIO.map((fresh) => {
+        const saved = parsed.find((f) => f && f.id === fresh.id)
+        const monthly = Number(saved?.monthly)
+        return { ...fresh, monthly: Number.isFinite(monthly) && monthly >= 0 ? monthly : fresh.monthly }
+      })
     } catch { return DEFAULT_PORTFOLIO }
   })
   const { plan, savedPlans, theme, absolute, onboarded } = state
   const [tab, setTab] = useState(() => {
     try {
       const value = new URLSearchParams(window.location.search).get('tab')
-      return ['portfolio', 'inputs', 'dashboard', 'past', 'next', 'planning', 'lic', 'transactions', 'monthly', 'insights', 'ml', 'forecast'].includes(value) ? value : 'portfolio'
+      return ['portfolio', 'inputs', 'dashboard', 'past', 'next', 'planning', 'lic', 'transactions', 'monthly', 'insights', 'ml', 'forecast', 'research'].includes(value) ? value : 'portfolio'
     } catch { return 'portfolio' }
   })
 
@@ -142,6 +151,7 @@ export default function App() {
             <div className="inline-flex flex-wrap items-center gap-1 rounded-xl bg-[var(--surface-2)] p-1">
               <span className="px-2 text-[11px] font-bold uppercase tracking-wider text-[var(--muted)]">Section 3</span>
               <TabsTrigger value="forecast">📈 Fund forecast</TabsTrigger>
+              <TabsTrigger value="research">🔬 Research</TabsTrigger>
             </div>
           </TabsList>
 
@@ -227,6 +237,11 @@ export default function App() {
           <TabsContent value="ml"><MLPredictor /></TabsContent>
 
           <TabsContent value="forecast"><FundForecast /></TabsContent>
+          <TabsContent value="research">
+            <Suspense fallback={<div className="p-8 text-center text-sm text-[var(--muted)]">Loading research…</div>}>
+              <Research />
+            </Suspense>
+          </TabsContent>
         </Tabs>
       </main>
 

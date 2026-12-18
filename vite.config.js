@@ -8,6 +8,14 @@ const entry = (p) => fileURLToPath(new URL(p, import.meta.url))
 // mfapi.in moved to api.mfapi.in (verified 27 Nov 2026).
 // CORS is open (Access-Control-Allow-Origin: *), so the app can fetch directly.
 // This proxy is kept only as an optional fallback: /mfapi/mf/search?q=SBI -> https://api.mfapi.in/mf/search?q=SBI
+const mfapiProxy = {
+  '/mfapi': {
+    target: 'https://api.mfapi.in',
+    changeOrigin: true,
+    rewrite: (path) => path.replace(/^\/mfapi/, ''),
+  },
+}
+
 export default defineConfig({
   plugins: [react(), tailwindcss()],
   build: {
@@ -26,13 +34,6 @@ export default defineConfig({
       },
     },
   },
-  server: {
-    proxy: {
-      '/mfapi': {
-        target: 'https://api.mfapi.in',
-        changeOrigin: true,
-        rewrite: (path) => path.replace(/^\/mfapi/, ''),
-      },
-    },
-  },
+  server: { proxy: mfapiProxy },
+  preview: { proxy: mfapiProxy },
 })

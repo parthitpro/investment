@@ -1,4 +1,6 @@
 // Client-side ML models for daily Mutual Fund NAV prediction.
+import { fetchMfJson } from './mfApi.js'
+
 const SERIES_CACHE_PREFIX = 'wealthpath:mlnav:'
 const TTL = 6 * 60 * 60 * 1000
 
@@ -16,14 +18,12 @@ export async function fetchNavSeries(code) {
     }
   } catch { /* ignore */ }
 
-  let r
+  let j
   try {
-    r = await fetch(`https://api.mfapi.in/mf/${code}`)
-  } catch {
-    r = await fetch(`/mfapi/mf/${code}`)
+    j = await fetchMfJson(`/mf/${code}`)
+  } catch (error) {
+    throw new Error(`Failed to fetch NAVs for ${code}`)
   }
-  if (!r.ok) throw new Error(`Failed to fetch NAVs for ${code}`)
-  const j = await r.json()
   const rows = (j.data || [])
     .map((d) => ({ iso: dmyToIso(d.date), nav: Number(d.nav) }))
     .filter((d) => d.iso && Number.isFinite(d.nav) && d.nav > 0)

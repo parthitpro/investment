@@ -44,7 +44,7 @@ The dev server is currently **stopped** (killed on request). Build output goes t
 | `README.md` | Short run guide |
 
 **Data files (yours)**
-- `csv format.csv` / `csv format.xlsx` — your 30 real Dhan MF transactions
+- `csv format.csv` / `csv format.xlsx` — your real Dhan MF transactions (app import format)
 - `Dhan_MFOrders_Report_01-04-2026_27-11-2026.xlsx` — original broker report
 - `investment planning and results planning.docx` — your original empty planning doc
 - `see.pdf` — your file (untouched)
@@ -63,7 +63,7 @@ The dev server is currently **stopped** (killed on request). Build output goes t
 - Your four funds with the **₹10,000/month split**: MOSL ₹3,500 · SBI Healthcare ₹1,500 (₹1,000 + ₹500) · Nippon ₹1,000 · Parag Parikh ₹4,000.
 - Editable per-fund SIP, market value, 5y CAGR, allocation donut, return assumption buttons (10% / 12% / Past 19.2%), custom rate, years.
 - Projection chart, **fund-vs-fund comparison chart**, per-fund projected table.
-- Per-fund projection starts from your real market value (₹73,568 as of 27-Nov NAV).
+- Per-fund projection starts from your real market value (₹85,350 as of 10-Dec NAV).
 
 ### ✏️ Plan inputs
 - Progressive editable steps: years → monthly SIP → **"How much more do you want to invest?"** → return/inflation → one-time → step-up → per-month `SET` / `+ EXTRA` editor with amount-in-words → advanced per-year return overrides.
@@ -91,9 +91,9 @@ The dev server is currently **stopped** (killed on request). Build output goes t
 - Policy presets (Jeevan Anand, Labh, Umang, Lakshya, Money Back), cash-flow chart, IRR, **real-date comparison** to your fund SIP starting 06-Apr-2026 through maturity, equal-premium basis, per-fund split table, scorecard with winner badges and verdict.
 
 ### 🧾 My transactions
-- All 31 real buys (including the 03-Dec SBI order) with date, amount, buy NAV, units, current NAV, value and gain per lot.
+- All 34 real buys (including the 03-Dec and 07-Dec orders) with date, amount, buy NAV, units, current NAV, value and gain per lot.
 - Gain-per-lot bars, cumulative invested vs value, fund donut, gain-by-month chart, filterable/sortable table, best/worst lot callout.
-- Live NAVs with embedded 27-Nov fallback if API is unreachable.
+- Live NAVs with embedded 10-Dec fallback if API is unreachable.
 
 ### 📈 Fund forecast
 - Bootstrap Monte Carlo (500/1,000/2,000 paths) from each fund's real 60-month NAV return history.
@@ -110,7 +110,7 @@ The dev server is currently **stopped** (killed on request). Build output goes t
 - **Backtest** — units bought at nearest NAV on/before each SIP date, marked monthly at that month's NAV (real drawdowns).
 - **Bootstrap** — seeded RNG resampling real monthly returns, applied to your actual monthly amount.
 - Oracle values verified: A ₹47,59,314 · B ₹82,74,718 · C ₹12,085/mo · D ₹34,52,751.
-- Your totals: **₹68,997 invested → ₹73,568 value (+₹4,572, +6.6%)** as of 27-Nov-2026 NAV.
+- Your totals: **₹78,496 invested → ₹85,350 value (+₹6,854, +8.7%)** as of 10-Dec-2026 NAV.
 
 ---
 
