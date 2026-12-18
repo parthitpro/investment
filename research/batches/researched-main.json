@@ -1,0 +1,1170 @@
+[
+  {
+    "key": "119364",
+    "code": 119364,
+    "name": "Bank of India Mfg & Infra",
+    "apiName": "BANK OF INDIA MANUFACTURING & INFRASTRUCTURE FUND - Direct Plan - Growth",
+    "short": "BOI Mfg & Infra",
+    "color": "#ea580c",
+    "group": "researched",
+    "batch": "researched",
+    "section": "infra",
+    "category": "Power & Infra",
+    "publishedScore": 8.33,
+    "computedScore": 8.3,
+    "scoreMetrics": {
+      "cutoff": "2026-11-26",
+      "windowStart": "2021-11-26",
+      "windowEnd": "2026-11-26",
+      "windowYears": 5,
+      "cagr": 21.1,
+      "maxDD": -24.19,
+      "sd": 21.65
+    },
+    "entrySnapshot": {
+      "firstIso": "2013-01-02",
+      "dd": -1.46,
+      "zone": "0 to -5%",
+      "y1win": 80,
+      "y1med": 15.9,
+      "y3win": 94,
+      "y3med": 67.6
+    },
+    "entryComputed": {
+      "asOf": "2026-12-17",
+      "dd": -1.46,
+      "zone": "0 to -5%",
+      "y1": {
+        "n": 1578,
+        "win": 80,
+        "median": 15.9
+      },
+      "y3": {
+        "n": 1273,
+        "win": 94,
+        "median": 67.6
+      }
+    },
+    "latest": {
+      "iso": "2026-12-17",
+      "nav": 80.78
+    },
+    "first": {
+      "iso": "2013-01-02",
+      "nav": 8.56
+    },
+    "ath": {
+      "iso": "2026-11-19",
+      "nav": 81.98
+    },
+    "days": 3435,
+    "dataQuality": {
+      "rawRows": 3435,
+      "cleanRows": 3435,
+      "droppedSpikes": []
+    },
+    "majorDrawdowns": [
+      {
+        "peak": "2018-01-15",
+        "trough": "2020-03-23",
+        "depth": -43.5,
+        "recovery": "2020-12-30",
+        "recoveryYears": 3,
+        "open": false
+      },
+      {
+        "peak": "2013-01-04",
+        "trough": "2013-08-28",
+        "depth": -27.6,
+        "recovery": "2014-04-02",
+        "recoveryYears": 1.2,
+        "open": false
+      },
+      {
+        "peak": "2024-09-27",
+        "trough": "2025-03-03",
+        "depth": -24.2,
+        "recovery": "2025-11-03",
+        "recoveryYears": 1.1,
+        "open": false
+      },
+      {
+        "peak": "2015-08-06",
+        "trough": "2016-02-29",
+        "depth": -23,
+        "recovery": "2016-07-29",
+        "recoveryYears": 1,
+        "open": false
+      },
+      {
+        "peak": "2022-01-17",
+        "trough": "2022-06-20",
+        "depth": -20.9,
+        "recovery": "2022-09-08",
+        "recoveryYears": 0.6,
+        "open": false
+      },
+      {
+        "peak": "2015-03-03",
+        "trough": "2015-05-07",
+        "depth": -10,
+        "recovery": "2015-07-17",
+        "recoveryYears": 0.4,
+        "open": false
+      },
+      {
+        "peak": "2016-10-25",
+        "trough": "2016-12-26",
+        "depth": -9.8,
+        "recovery": "2017-01-19",
+        "recoveryYears": 0.2,
+        "open": false
+      },
+      {
+        "peak": "2026-01-02",
+        "trough": "2026-03-23",
+        "depth": -9.3,
+        "recovery": "2026-04-15",
+        "recoveryYears": 0.3,
+        "open": false
+      },
+      {
+        "peak": "2024-06-03",
+        "trough": "2024-06-04",
+        "depth": -8.7,
+        "recovery": "2024-06-11",
+        "recoveryYears": 0,
+        "open": false
+      },
+      {
+        "peak": "2014-09-11",
+        "trough": "2014-10-16",
+        "depth": -8.6,
+        "recovery": "2014-10-31",
+        "recoveryYears": 0.1,
+        "open": false
+      },
+      {
+        "peak": "2026-08-18",
+        "trough": "2026-10-23",
+        "depth": -8.3,
+        "recovery": "2026-11-11",
+        "recoveryYears": 0.2,
+        "open": false
+      }
+    ],
+    "drawdownCount8": 11,
+    "drawdownCount20": 5,
+    "rolling3": {
+      "n": 2696,
+      "median": 20.88,
+      "worst": -5.87,
+      "best": 41.4,
+      "negativeShare": 2.671
+    },
+    "rolling5": {
+      "n": 2204,
+      "median": 17.96,
+      "worst": -0.66,
+      "best": 38.05,
+      "negativeShare": 0.091
+    },
+    "ret2026": 15.2,
+    "riskNote": "Infra/manufacturing fund — five 20%+ falls, deepest −43.5% (2018–20) taking 3.0 years to recover."
+  },
+  {
+    "key": "118955",
+    "code": 118955,
+    "name": "HDFC Flexi Cap",
+    "apiName": "HDFC Flexi Cap Fund - Direct Plan - Growth Option",
+    "short": "HDFC Flexi Cap",
+    "color": "#6366f1",
+    "group": "researched",
+    "batch": "researched",
+    "section": "core",
+    "category": "Flexi Cap",
+    "publishedScore": 11.21,
+    "computedScore": 11.19,
+    "scoreMetrics": {
+      "cutoff": "2026-11-26",
+      "windowStart": "2021-11-26",
+      "windowEnd": "2026-11-26",
+      "windowYears": 5,
+      "cagr": 18.81,
+      "maxDD": -13.32,
+      "sd": 14.79
+    },
+    "entrySnapshot": {
+      "firstIso": "2013-01-01",
+      "dd": -0.54,
+      "zone": "0 to -5%",
+      "y1win": 81,
+      "y1med": 12.2,
+      "y3win": 91,
+      "y3med": 55.5
+    },
+    "entryComputed": {
+      "asOf": "2026-12-17",
+      "dd": -0.54,
+      "zone": "0 to -5%",
+      "y1": {
+        "n": 1835,
+        "win": 81,
+        "median": 12.2
+      },
+      "y3": {
+        "n": 1434,
+        "win": 91,
+        "median": 55.5
+      }
+    },
+    "latest": {
+      "iso": "2026-12-17",
+      "nav": 2465.44
+    },
+    "first": {
+      "iso": "2013-01-01",
+      "nav": 296.876
+    },
+    "ath": {
+      "iso": "2026-12-15",
+      "nav": 2478.868
+    },
+    "days": 3436,
+    "dataQuality": {
+      "rawRows": 3436,
+      "cleanRows": 3436,
+      "droppedSpikes": []
+    },
+    "majorDrawdowns": [
+      {
+        "peak": "2019-07-04",
+        "trough": "2020-03-23",
+        "depth": -41.8,
+        "recovery": "2020-12-09",
+        "recoveryYears": 1.4,
+        "open": false
+      },
+      {
+        "peak": "2015-01-29",
+        "trough": "2016-02-25",
+        "depth": -27.7,
+        "recovery": "2016-08-19",
+        "recoveryYears": 1.6,
+        "open": false
+      },
+      {
+        "peak": "2013-01-21",
+        "trough": "2013-08-28",
+        "depth": -21.9,
+        "recovery": "2013-12-23",
+        "recoveryYears": 0.9,
+        "open": false
+      },
+      {
+        "peak": "2018-01-24",
+        "trough": "2018-10-26",
+        "depth": -16,
+        "recovery": "2019-03-29",
+        "recoveryYears": 1.2,
+        "open": false
+      },
+      {
+        "peak": "2026-01-06",
+        "trough": "2026-03-31",
+        "depth": -13.3,
+        "recovery": "2026-08-03",
+        "recoveryYears": 0.6,
+        "open": false
+      },
+      {
+        "peak": "2022-04-08",
+        "trough": "2022-06-20",
+        "depth": -12.9,
+        "recovery": "2022-08-01",
+        "recoveryYears": 0.3,
+        "open": false
+      },
+      {
+        "peak": "2024-09-26",
+        "trough": "2025-03-04",
+        "depth": -12.3,
+        "recovery": "2025-06-09",
+        "recoveryYears": 0.7,
+        "open": false
+      },
+      {
+        "peak": "2021-10-18",
+        "trough": "2022-02-24",
+        "depth": -10.6,
+        "recovery": "2022-04-04",
+        "recoveryYears": 0.5,
+        "open": false
+      },
+      {
+        "peak": "2016-10-24",
+        "trough": "2016-12-26",
+        "depth": -10.6,
+        "recovery": "2017-02-01",
+        "recoveryYears": 0.3,
+        "open": false
+      },
+      {
+        "peak": "2021-03-03",
+        "trough": "2021-04-12",
+        "depth": -9.4,
+        "recovery": "2021-05-18",
+        "recoveryYears": 0.2,
+        "open": false
+      }
+    ],
+    "drawdownCount8": 10,
+    "drawdownCount20": 3,
+    "rolling3": {
+      "n": 2697,
+      "median": 17.6,
+      "worst": -7.89,
+      "best": 40.23,
+      "negativeShare": 5.043
+    },
+    "rolling5": {
+      "n": 2205,
+      "median": 16.63,
+      "worst": -1.82,
+      "best": 36.25,
+      "negativeShare": 0.317
+    },
+    "ret2026": 8.5,
+    "riskNote": "Flexi-cap with deep history — three 20%+ falls, deepest −41.8% (2019–20), though it sits at an all-time high now."
+  },
+  {
+    "key": "118989",
+    "code": 118989,
+    "name": "HDFC Mid Cap",
+    "apiName": "HDFC Mid Cap Fund - Direct Plan - Growth Option",
+    "short": "HDFC Mid Cap",
+    "color": "#2563eb",
+    "group": "researched",
+    "batch": "researched",
+    "section": "midcap",
+    "category": "Large & Mid Cap",
+    "publishedScore": 9.83,
+    "computedScore": 9.83,
+    "scoreMetrics": {
+      "cutoff": "2026-11-26",
+      "windowStart": "2021-11-26",
+      "windowEnd": "2026-11-26",
+      "windowYears": 5,
+      "cagr": 19.45,
+      "maxDD": -16.76,
+      "sd": 18.79
+    },
+    "entrySnapshot": {
+      "firstIso": "2013-01-01",
+      "dd": -1.4,
+      "zone": "0 to -5%",
+      "y1win": 89,
+      "y1med": 13.7,
+      "y3win": 93,
+      "y3med": 77.2
+    },
+    "entryComputed": {
+      "asOf": "2026-12-17",
+      "dd": -1.4,
+      "zone": "0 to -5%",
+      "y1": {
+        "n": 1860,
+        "win": 89,
+        "median": 13.7
+      },
+      "y3": {
+        "n": 1467,
+        "win": 93,
+        "median": 77.2
+      }
+    },
+    "latest": {
+      "iso": "2026-12-17",
+      "nav": 234.303
+    },
+    "first": {
+      "iso": "2013-01-01",
+      "nav": 18.799
+    },
+    "ath": {
+      "iso": "2026-08-25",
+      "nav": 237.629
+    },
+    "days": 3436,
+    "dataQuality": {
+      "rawRows": 3436,
+      "cleanRows": 3436,
+      "droppedSpikes": []
+    },
+    "majorDrawdowns": [
+      {
+        "peak": "2018-01-08",
+        "trough": "2020-03-23",
+        "depth": -39.5,
+        "recovery": "2020-11-20",
+        "recoveryYears": 2.9,
+        "open": false
+      },
+      {
+        "peak": "2015-08-19",
+        "trough": "2016-02-25",
+        "depth": -18.9,
+        "recovery": "2016-06-30",
+        "recoveryYears": 0.9,
+        "open": false
+      },
+      {
+        "peak": "2013-01-15",
+        "trough": "2013-08-28",
+        "depth": -18.6,
+        "recovery": "2013-11-28",
+        "recoveryYears": 0.9,
+        "open": false
+      },
+      {
+        "peak": "2021-10-18",
+        "trough": "2022-06-20",
+        "depth": -17,
+        "recovery": "2022-08-16",
+        "recoveryYears": 0.8,
+        "open": false
+      },
+      {
+        "peak": "2024-12-16",
+        "trough": "2025-03-04",
+        "depth": -16.8,
+        "recovery": "2025-06-27",
+        "recoveryYears": 0.5,
+        "open": false
+      },
+      {
+        "peak": "2016-10-25",
+        "trough": "2016-12-26",
+        "depth": -12.8,
+        "recovery": "2017-02-06",
+        "recoveryYears": 0.3,
+        "open": false
+      },
+      {
+        "peak": "2026-02-11",
+        "trough": "2026-03-23",
+        "depth": -12.6,
+        "recovery": "2026-06-22",
+        "recoveryYears": 0.4,
+        "open": false
+      },
+      {
+        "peak": "2026-08-25",
+        "trough": "2026-10-23",
+        "depth": -10.2,
+        "recovery": null,
+        "recoveryYears": null,
+        "open": true
+      },
+      {
+        "peak": "2015-04-13",
+        "trough": "2015-05-07",
+        "depth": -8.6,
+        "recovery": "2015-07-16",
+        "recoveryYears": 0.3,
+        "open": false
+      },
+      {
+        "peak": "2022-12-14",
+        "trough": "2023-03-28",
+        "depth": -8,
+        "recovery": "2023-05-04",
+        "recoveryYears": 0.4,
+        "open": false
+      }
+    ],
+    "drawdownCount8": 10,
+    "drawdownCount20": 1,
+    "rolling3": {
+      "n": 2697,
+      "median": 22.78,
+      "worst": -8.36,
+      "best": 44.13,
+      "negativeShare": 4.004
+    },
+    "rolling5": {
+      "n": 2205,
+      "median": 18.55,
+      "worst": 0.79,
+      "best": 37.85,
+      "negativeShare": 0
+    },
+    "ret2026": 4.3,
+    "riskNote": "Mid-cap fund — the 2018–20 fall was −39.5% and took 2.9 years to recover to its old peak."
+  },
+  {
+    "key": "152082",
+    "code": 152082,
+    "name": "HDFC Pharma & Healthcare",
+    "apiName": "HDFC Pharma and Healthcare Fund - Direct Plan - Growth Option",
+    "short": "HDFC Pharma",
+    "color": "#ec4899",
+    "group": "researched",
+    "batch": "researched",
+    "section": "medical",
+    "category": "Healthcare",
+    "publishedScore": 23.93,
+    "computedScore": 23.91,
+    "scoreMetrics": {
+      "cutoff": "2026-11-26",
+      "windowStart": "2023-10-04",
+      "windowEnd": "2026-11-26",
+      "windowYears": 3.15,
+      "cagr": 32.24,
+      "maxDD": -14.91,
+      "sd": 15.53
+    },
+    "entrySnapshot": {
+      "firstIso": "2023-10-04",
+      "dd": 0,
+      "zone": "0 to -5%",
+      "y1win": 100,
+      "y1med": 26.1,
+      "y3win": 100,
+      "y3med": 123
+    },
+    "entryComputed": {
+      "asOf": "2026-12-17",
+      "dd": 0,
+      "zone": "0 to -5%",
+      "y1": {
+        "n": 446,
+        "win": 100,
+        "median": 26.1
+      },
+      "y3": {
+        "n": 50,
+        "win": 100,
+        "median": 123
+      }
+    },
+    "latest": {
+      "iso": "2026-12-17",
+      "nav": 25.613
+    },
+    "first": {
+      "iso": "2023-10-04",
+      "nav": 9.965
+    },
+    "ath": {
+      "iso": "2026-12-17",
+      "nav": 25.613
+    },
+    "days": 789,
+    "dataQuality": {
+      "rawRows": 789,
+      "cleanRows": 789,
+      "droppedSpikes": []
+    },
+    "majorDrawdowns": [
+      {
+        "peak": "2025-01-02",
+        "trough": "2025-02-28",
+        "depth": -14.9,
+        "recovery": "2025-07-04",
+        "recoveryYears": 0.5,
+        "open": false
+      },
+      {
+        "peak": "2026-09-21",
+        "trough": "2026-10-23",
+        "depth": -9.8,
+        "recovery": "2026-11-09",
+        "recoveryYears": 0.1,
+        "open": false
+      }
+    ],
+    "drawdownCount8": 2,
+    "drawdownCount20": 0,
+    "rolling3": {
+      "n": 50,
+      "median": 30.65,
+      "worst": 27.71,
+      "best": 32.66,
+      "negativeShare": 0
+    },
+    "rolling5": null,
+    "ret2026": 44.7,
+    "riskNote": "Young sectoral fund (since Oct 2023) — no 20%+ fall in its short history yet, so downside behaviour is untested."
+  },
+  {
+    "key": "120621",
+    "code": 120621,
+    "name": "ICICI Prudential Infrastructure",
+    "apiName": "ICICI Prudential Infrastructure Fund - Direct Plan - Growth",
+    "short": "ICICI Infra",
+    "color": "#f97316",
+    "group": "researched",
+    "batch": "researched",
+    "section": "infra",
+    "category": "Power & Infra",
+    "publishedScore": 9.34,
+    "computedScore": 9.34,
+    "scoreMetrics": {
+      "cutoff": "2026-11-26",
+      "windowStart": "2021-11-26",
+      "windowEnd": "2026-11-26",
+      "windowYears": 5,
+      "cagr": 20.71,
+      "maxDD": -19.11,
+      "sd": 23.42
+    },
+    "entrySnapshot": {
+      "firstIso": "2013-01-02",
+      "dd": -5.81,
+      "zone": "-5 to -10%",
+      "y1win": 72,
+      "y1med": 12.3,
+      "y3win": 100,
+      "y3med": 36.5
+    },
+    "entryComputed": {
+      "asOf": "2026-12-17",
+      "dd": -5.81,
+      "zone": "-5 to -10%",
+      "y1": {
+        "n": 571,
+        "win": 72,
+        "median": 12.3
+      },
+      "y3": {
+        "n": 507,
+        "win": 100,
+        "median": 36.5
+      }
+    },
+    "latest": {
+      "iso": "2026-12-17",
+      "nav": 213.27
+    },
+    "first": {
+      "iso": "2013-01-02",
+      "nav": 28.22
+    },
+    "ath": {
+      "iso": "2026-07-06",
+      "nav": 226.42
+    },
+    "days": 3435,
+    "dataQuality": {
+      "rawRows": 3435,
+      "cleanRows": 3435,
+      "droppedSpikes": []
+    },
+    "majorDrawdowns": [
+      {
+        "peak": "2018-01-23",
+        "trough": "2020-03-23",
+        "depth": -46.8,
+        "recovery": "2021-02-04",
+        "recoveryYears": 3,
+        "open": false
+      },
+      {
+        "peak": "2015-08-06",
+        "trough": "2016-02-29",
+        "depth": -29.1,
+        "recovery": "2017-01-30",
+        "recoveryYears": 1.5,
+        "open": false
+      },
+      {
+        "peak": "2013-01-21",
+        "trough": "2013-08-28",
+        "depth": -26.7,
+        "recovery": "2014-03-28",
+        "recoveryYears": 1.2,
+        "open": false
+      },
+      {
+        "peak": "2024-10-01",
+        "trough": "2025-02-28",
+        "depth": -19.1,
+        "recovery": "2025-10-27",
+        "recoveryYears": 1.1,
+        "open": false
+      },
+      {
+        "peak": "2025-10-29",
+        "trough": "2026-03-23",
+        "depth": -13.4,
+        "recovery": "2026-04-22",
+        "recoveryYears": 0.5,
+        "open": false
+      },
+      {
+        "peak": "2026-07-06",
+        "trough": "2026-10-23",
+        "depth": -13,
+        "recovery": null,
+        "recoveryYears": null,
+        "open": true
+      },
+      {
+        "peak": "2022-04-06",
+        "trough": "2022-06-20",
+        "depth": -12.9,
+        "recovery": "2022-08-08",
+        "recoveryYears": 0.3,
+        "open": false
+      },
+      {
+        "peak": "2021-10-18",
+        "trough": "2021-12-20",
+        "depth": -12.2,
+        "recovery": "2022-04-04",
+        "recoveryYears": 0.5,
+        "open": false
+      },
+      {
+        "peak": "2015-03-03",
+        "trough": "2015-05-07",
+        "depth": -10.2,
+        "recovery": "2015-08-06",
+        "recoveryYears": 0.4,
+        "open": false
+      },
+      {
+        "peak": "2014-07-07",
+        "trough": "2014-07-11",
+        "depth": -9.5,
+        "recovery": "2014-09-11",
+        "recoveryYears": 0.2,
+        "open": false
+      },
+      {
+        "peak": "2014-09-11",
+        "trough": "2014-10-16",
+        "depth": -9.2,
+        "recovery": "2014-11-03",
+        "recoveryYears": 0.1,
+        "open": false
+      },
+      {
+        "peak": "2024-06-03",
+        "trough": "2024-06-04",
+        "depth": -9,
+        "recovery": "2024-06-12",
+        "recoveryYears": 0,
+        "open": false
+      },
+      {
+        "peak": "2021-03-03",
+        "trough": "2021-04-12",
+        "depth": -8.9,
+        "recovery": "2021-05-10",
+        "recoveryYears": 0.2,
+        "open": false
+      }
+    ],
+    "drawdownCount8": 13,
+    "drawdownCount20": 3,
+    "rolling3": {
+      "n": 2696,
+      "median": 18,
+      "worst": -12.2,
+      "best": 49.88,
+      "negativeShare": 8.42
+    },
+    "rolling5": {
+      "n": 2204,
+      "median": 15.44,
+      "worst": -5.4,
+      "best": 43.37,
+      "negativeShare": 4.492
+    },
+    "ret2026": -0.9,
+    "riskNote": "Infra sector fund — the 2018–20 fall was −46.8% and took 3.0 years to recover; 4% of rolling 5Y windows were negative."
+  },
+  {
+    "key": "120403",
+    "code": 120403,
+    "name": "Invesco India Mid Cap",
+    "apiName": "Invesco India Mid Cap Fund - Direct Plan - Growth",
+    "short": "Invesco Mid Cap",
+    "color": "#0ea5e9",
+    "group": "researched",
+    "batch": "researched",
+    "section": "midcap",
+    "category": "Large & Mid Cap",
+    "publishedScore": 10.15,
+    "computedScore": 10.14,
+    "scoreMetrics": {
+      "cutoff": "2026-11-26",
+      "windowStart": "2021-11-26",
+      "windowEnd": "2026-11-26",
+      "windowYears": 5,
+      "cagr": 20.83,
+      "maxDD": -20.07,
+      "sd": 18.31
+    },
+    "entrySnapshot": {
+      "firstIso": "2013-01-02",
+      "dd": 0,
+      "zone": "0 to -5%",
+      "y1win": 89,
+      "y1med": 18.1,
+      "y3win": 99,
+      "y3med": 84.7
+    },
+    "entryComputed": {
+      "asOf": "2026-12-17",
+      "dd": 0,
+      "zone": "0 to -5%",
+      "y1": {
+        "n": 1858,
+        "win": 89,
+        "median": 18.1
+      },
+      "y3": {
+        "n": 1491,
+        "win": 99,
+        "median": 84.7
+      }
+    },
+    "latest": {
+      "iso": "2026-12-17",
+      "nav": 261.19
+    },
+    "first": {
+      "iso": "2013-01-02",
+      "nav": 17.71
+    },
+    "ath": {
+      "iso": "2026-12-17",
+      "nav": 261.19
+    },
+    "days": 3435,
+    "dataQuality": {
+      "rawRows": 3435,
+      "cleanRows": 3435,
+      "droppedSpikes": []
+    },
+    "majorDrawdowns": [
+      {
+        "peak": "2020-02-20",
+        "trough": "2020-03-23",
+        "depth": -34.1,
+        "recovery": "2020-11-06",
+        "recoveryYears": 0.7,
+        "open": false
+      },
+      {
+        "peak": "2013-01-07",
+        "trough": "2013-08-28",
+        "depth": -21.9,
+        "recovery": "2013-12-09",
+        "recoveryYears": 0.9,
+        "open": false
+      },
+      {
+        "peak": "2024-12-16",
+        "trough": "2025-02-28",
+        "depth": -20.1,
+        "recovery": "2025-06-06",
+        "recoveryYears": 0.5,
+        "open": false
+      },
+      {
+        "peak": "2022-01-17",
+        "trough": "2022-06-20",
+        "depth": -20.1,
+        "recovery": "2022-12-01",
+        "recoveryYears": 0.9,
+        "open": false
+      },
+      {
+        "peak": "2015-08-06",
+        "trough": "2016-02-26",
+        "depth": -19.2,
+        "recovery": "2016-07-04",
+        "recoveryYears": 0.9,
+        "open": false
+      },
+      {
+        "peak": "2025-11-26",
+        "trough": "2026-03-30",
+        "depth": -16.7,
+        "recovery": "2026-05-08",
+        "recoveryYears": 0.4,
+        "open": false
+      },
+      {
+        "peak": "2018-01-12",
+        "trough": "2018-10-09",
+        "depth": -16.1,
+        "recovery": "2020-01-14",
+        "recoveryYears": 2,
+        "open": false
+      },
+      {
+        "peak": "2016-10-25",
+        "trough": "2016-12-26",
+        "depth": -13.4,
+        "recovery": "2017-02-20",
+        "recoveryYears": 0.3,
+        "open": false
+      },
+      {
+        "peak": "2026-08-27",
+        "trough": "2026-10-23",
+        "depth": -12.5,
+        "recovery": "2026-11-12",
+        "recoveryYears": 0.2,
+        "open": false
+      },
+      {
+        "peak": "2015-03-03",
+        "trough": "2015-05-07",
+        "depth": -10.9,
+        "recovery": "2015-07-31",
+        "recoveryYears": 0.4,
+        "open": false
+      },
+      {
+        "peak": "2022-12-02",
+        "trough": "2023-03-28",
+        "depth": -9.8,
+        "recovery": "2023-05-11",
+        "recoveryYears": 0.4,
+        "open": false
+      },
+      {
+        "peak": "2024-09-24",
+        "trough": "2024-11-13",
+        "depth": -9.6,
+        "recovery": "2024-12-11",
+        "recoveryYears": 0.2,
+        "open": false
+      },
+      {
+        "peak": "2021-10-18",
+        "trough": "2021-12-20",
+        "depth": -8.1,
+        "recovery": "2022-01-12",
+        "recoveryYears": 0.2,
+        "open": false
+      }
+    ],
+    "drawdownCount8": 13,
+    "drawdownCount20": 4,
+    "rolling3": {
+      "n": 2696,
+      "median": 23.42,
+      "worst": -1.76,
+      "best": 42.12,
+      "negativeShare": 0.556
+    },
+    "rolling5": {
+      "n": 2204,
+      "median": 20.36,
+      "worst": 2.67,
+      "best": 35.22,
+      "negativeShare": 0
+    },
+    "ret2026": 17.8,
+    "riskNote": "Mid-cap fund with full 2013 history — four 20%+ falls, the deepest −34.1% in 2020; it has always recovered quickly."
+  },
+  {
+    "key": "151379",
+    "code": 151379,
+    "name": "ITI Flexi Cap",
+    "apiName": "ITI Flexi Cap Fund - Direct Plan - Growth Option",
+    "short": "ITI Flexi Cap",
+    "color": "#8b5cf6",
+    "group": "researched",
+    "batch": "researched",
+    "section": "core",
+    "category": "Flexi Cap",
+    "publishedScore": 12.32,
+    "computedScore": 12.26,
+    "scoreMetrics": {
+      "cutoff": "2026-11-26",
+      "windowStart": "2023-02-22",
+      "windowEnd": "2026-11-26",
+      "windowYears": 3.76,
+      "cagr": 24.01,
+      "maxDD": -21.44,
+      "sd": 21.22
+    },
+    "entrySnapshot": {
+      "firstIso": "2023-02-22",
+      "dd": 0,
+      "zone": "0 to -5%",
+      "y1win": 89,
+      "y1med": 14.1,
+      "y3win": 100,
+      "y3med": 73
+    },
+    "entryComputed": {
+      "asOf": "2026-12-17",
+      "dd": 0,
+      "zone": "0 to -5%",
+      "y1": {
+        "n": 515,
+        "win": 89,
+        "median": 14.1
+      },
+      "y3": {
+        "n": 196,
+        "win": 100,
+        "median": 73
+      }
+    },
+    "latest": {
+      "iso": "2026-12-17",
+      "nav": 22.8613
+    },
+    "first": {
+      "iso": "2023-02-22",
+      "nav": 9.9263
+    },
+    "ath": {
+      "iso": "2026-12-17",
+      "nav": 22.8613
+    },
+    "days": 937,
+    "dataQuality": {
+      "rawRows": 937,
+      "cleanRows": 937,
+      "droppedSpikes": []
+    },
+    "majorDrawdowns": [
+      {
+        "peak": "2024-09-23",
+        "trough": "2025-02-28",
+        "depth": -21.4,
+        "recovery": "2026-06-12",
+        "recoveryYears": 1.7,
+        "open": false
+      },
+      {
+        "peak": "2024-06-03",
+        "trough": "2024-06-04",
+        "depth": -8.3,
+        "recovery": "2024-06-12",
+        "recoveryYears": 0,
+        "open": false
+      },
+      {
+        "peak": "2026-08-28",
+        "trough": "2026-10-23",
+        "depth": -8,
+        "recovery": "2026-11-05",
+        "recoveryYears": 0.2,
+        "open": false
+      }
+    ],
+    "drawdownCount8": 3,
+    "drawdownCount20": 1,
+    "rolling3": {
+      "n": 199,
+      "median": 20.03,
+      "worst": 16.93,
+      "best": 24.42,
+      "negativeShare": 0
+    },
+    "rolling5": null,
+    "ret2026": 18.5,
+    "riskNote": "Young fund — history only since Feb 2023 (no 5-year record yet), and its first big fall took 1.7 years to recover."
+  },
+  {
+    "key": "152214",
+    "code": 152214,
+    "name": "Kotak Healthcare",
+    "apiName": "Kotak Healthcare Fund - Direct Plan - Growth Option",
+    "short": "Kotak Healthcare",
+    "color": "#d946ef",
+    "group": "researched",
+    "batch": "researched",
+    "section": "medical",
+    "category": "Healthcare",
+    "publishedScore": 15.83,
+    "computedScore": 15.56,
+    "scoreMetrics": {
+      "cutoff": "2026-11-26",
+      "windowStart": "2023-12-18",
+      "windowEnd": "2026-11-26",
+      "windowYears": 2.94,
+      "cagr": 24.39,
+      "maxDD": -18.05,
+      "sd": 12.56
+    },
+    "entrySnapshot": {
+      "firstIso": "2023-12-18",
+      "dd": 0,
+      "zone": "0 to -5%",
+      "y1win": 85,
+      "y1med": 15.4,
+      "y3win": null,
+      "y3med": null
+    },
+    "entryComputed": {
+      "asOf": "2026-12-17",
+      "dd": 0,
+      "zone": "0 to -5%",
+      "y1": {
+        "n": 329,
+        "win": 85,
+        "median": 15.4
+      },
+      "y3": {
+        "n": 0,
+        "win": null,
+        "median": null
+      }
+    },
+    "latest": {
+      "iso": "2026-12-17",
+      "nav": 20.274
+    },
+    "first": {
+      "iso": "2023-12-18",
+      "nav": 10.04
+    },
+    "ath": {
+      "iso": "2026-12-17",
+      "nav": 20.274
+    },
+    "days": 739,
+    "dataQuality": {
+      "rawRows": 739,
+      "cleanRows": 739,
+      "droppedSpikes": []
+    },
+    "majorDrawdowns": [
+      {
+        "peak": "2025-01-02",
+        "trough": "2025-03-03",
+        "depth": -18,
+        "recovery": "2026-05-04",
+        "recoveryYears": 1.3,
+        "open": false
+      },
+      {
+        "peak": "2026-09-23",
+        "trough": "2026-10-23",
+        "depth": -10.4,
+        "recovery": "2026-11-09",
+        "recoveryYears": 0.1,
+        "open": false
+      }
+    ],
+    "drawdownCount8": 2,
+    "drawdownCount20": 0,
+    "rolling3": null,
+    "rolling5": null,
+    "ret2026": 47.9,
+    "riskNote": "Young sectoral fund (since Dec 2023) — under 3 years of history, so no rolling 3-year or 5-year record yet."
+  }
+]

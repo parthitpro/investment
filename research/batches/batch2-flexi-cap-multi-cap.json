@@ -1,0 +1,2091 @@
+[
+  {
+    "key": "120564",
+    "code": 120564,
+    "name": "Aditya Birla Sun Life Flexi Cap",
+    "apiName": "Aditya Birla Sun Life Flexi Cap Fund - Direct Plan - GROWTH",
+    "short": "ABSL Flexi Cap",
+    "color": "#e11d48",
+    "group": "researched",
+    "batch": "batch2",
+    "section": "allcap",
+    "category": "Flexi Cap",
+    "publishedScore": 3.99,
+    "computedScore": 3.99,
+    "scoreMetrics": {
+      "cutoff": "2026-11-26",
+      "windowStart": "2021-11-26",
+      "windowEnd": "2026-11-26",
+      "windowYears": 5,
+      "cagr": 13.47,
+      "maxDD": -19.46,
+      "sd": 13.35
+    },
+    "entrySnapshot": {
+      "firstIso": "2013-01-02",
+      "dd": -1.37,
+      "zone": "0 to -5%",
+      "y1win": 79,
+      "y1med": 10.8,
+      "y3win": 96,
+      "y3med": 56.2
+    },
+    "entryComputed": {
+      "asOf": "2026-12-17",
+      "dd": -1.37,
+      "zone": "0 to -5%",
+      "y1": {
+        "n": 1921,
+        "win": 79,
+        "median": 10.8
+      },
+      "y3": {
+        "n": 1561,
+        "win": 96,
+        "median": 56.2
+      }
+    },
+    "latest": {
+      "iso": "2026-12-17",
+      "nav": 2293.91
+    },
+    "first": {
+      "iso": "2013-01-02",
+      "nav": 280.57
+    },
+    "ath": {
+      "iso": "2026-11-30",
+      "nav": 2325.88
+    },
+    "days": 3434,
+    "dataQuality": {
+      "rawRows": 3434,
+      "cleanRows": 3434,
+      "droppedSpikes": []
+    },
+    "majorDrawdowns": [
+      {
+        "peak": "2020-02-13",
+        "trough": "2020-03-23",
+        "depth": -38.6,
+        "recovery": "2020-11-11",
+        "recoveryYears": 0.7,
+        "open": false
+      },
+      {
+        "peak": "2021-10-18",
+        "trough": "2022-06-20",
+        "depth": -20,
+        "recovery": "2023-06-16",
+        "recoveryYears": 1.7,
+        "open": false
+      },
+      {
+        "peak": "2015-08-06",
+        "trough": "2016-02-25",
+        "depth": -18.9,
+        "recovery": "2016-06-30",
+        "recoveryYears": 0.9,
+        "open": false
+      },
+      {
+        "peak": "2013-01-15",
+        "trough": "2013-08-21",
+        "depth": -18.3,
+        "recovery": "2013-11-19",
+        "recoveryYears": 0.8,
+        "open": false
+      },
+      {
+        "peak": "2024-09-27",
+        "trough": "2025-03-03",
+        "depth": -17,
+        "recovery": "2025-10-16",
+        "recoveryYears": 1.1,
+        "open": false
+      },
+      {
+        "peak": "2018-08-31",
+        "trough": "2018-10-26",
+        "depth": -14.3,
+        "recovery": "2019-11-07",
+        "recoveryYears": 1.2,
+        "open": false
+      },
+      {
+        "peak": "2026-01-02",
+        "trough": "2026-03-31",
+        "depth": -12.8,
+        "recovery": "2026-07-02",
+        "recoveryYears": 0.5,
+        "open": false
+      },
+      {
+        "peak": "2016-10-21",
+        "trough": "2016-12-26",
+        "depth": -12,
+        "recovery": "2017-02-02",
+        "recoveryYears": 0.3,
+        "open": false
+      },
+      {
+        "peak": "2018-01-23",
+        "trough": "2018-03-23",
+        "depth": -9.8,
+        "recovery": "2018-08-27",
+        "recoveryYears": 0.6,
+        "open": false
+      },
+      {
+        "peak": "2015-03-03",
+        "trough": "2015-06-11",
+        "depth": -9.4,
+        "recovery": "2015-07-20",
+        "recoveryYears": 0.4,
+        "open": false
+      },
+      {
+        "peak": "2026-08-10",
+        "trough": "2026-10-23",
+        "depth": -8.3,
+        "recovery": "2026-11-09",
+        "recoveryYears": 0.2,
+        "open": false
+      }
+    ],
+    "drawdownCount8": 11,
+    "drawdownCount20": 2,
+    "rolling3": {
+      "n": 2695,
+      "median": 17.03,
+      "worst": -6.61,
+      "best": 36.44,
+      "negativeShare": 2.189
+    },
+    "rolling5": {
+      "n": 2203,
+      "median": 15.73,
+      "worst": 1.1,
+      "best": 28.86,
+      "negativeShare": 0
+    },
+    "ret2026": 8,
+    "riskNote": "Flexi-cap with deep history — deepest fall −38.6% in 2020 (0.7-year recovery); 5Y rolling windows never negative. Score 4.0."
+  },
+  {
+    "key": "148921",
+    "code": 148921,
+    "name": "Aditya Birla Sun Life Multi-Cap",
+    "apiName": "Aditya Birla Sun Life Multi-Cap Fund - Direct Plan - GROWTH",
+    "short": "ABSL Multi-Cap",
+    "color": "#0d9488",
+    "group": "researched",
+    "batch": "batch2",
+    "section": "allcap",
+    "category": "Multi Cap",
+    "publishedScore": 3.47,
+    "computedScore": 3.47,
+    "scoreMetrics": {
+      "cutoff": "2026-11-26",
+      "windowStart": "2021-11-26",
+      "windowEnd": "2026-11-26",
+      "windowYears": 5,
+      "cagr": 13.42,
+      "maxDD": -19.95,
+      "sd": 14.84
+    },
+    "entrySnapshot": {
+      "firstIso": "2021-05-10",
+      "dd": -0.72,
+      "zone": "0 to -5%",
+      "y1win": 87,
+      "y1med": 8.3,
+      "y3win": 100,
+      "y3med": 62.2
+    },
+    "entryComputed": {
+      "asOf": "2026-12-17",
+      "dd": -0.72,
+      "zone": "0 to -5%",
+      "y1": {
+        "n": 749,
+        "win": 87,
+        "median": 8.3
+      },
+      "y3": {
+        "n": 427,
+        "win": 100,
+        "median": 62.2
+      }
+    },
+    "latest": {
+      "iso": "2026-12-17",
+      "nav": 23.54
+    },
+    "first": {
+      "iso": "2021-05-10",
+      "nav": 10.12
+    },
+    "ath": {
+      "iso": "2026-11-30",
+      "nav": 23.71
+    },
+    "days": 1383,
+    "dataQuality": {
+      "rawRows": 1383,
+      "cleanRows": 1383,
+      "droppedSpikes": []
+    },
+    "majorDrawdowns": [
+      {
+        "peak": "2024-09-24",
+        "trough": "2025-02-28",
+        "depth": -20,
+        "recovery": "2026-06-18",
+        "recoveryYears": 1.7,
+        "open": false
+      },
+      {
+        "peak": "2022-01-17",
+        "trough": "2022-06-20",
+        "depth": -17.2,
+        "recovery": "2022-12-13",
+        "recoveryYears": 0.9,
+        "open": false
+      },
+      {
+        "peak": "2026-08-31",
+        "trough": "2026-10-23",
+        "depth": -10.5,
+        "recovery": "2026-11-12",
+        "recoveryYears": 0.2,
+        "open": false
+      },
+      {
+        "peak": "2022-12-14",
+        "trough": "2023-03-28",
+        "depth": -9.7,
+        "recovery": "2023-05-23",
+        "recoveryYears": 0.4,
+        "open": false
+      },
+      {
+        "peak": "2021-11-10",
+        "trough": "2021-12-20",
+        "depth": -8.5,
+        "recovery": "2022-01-14",
+        "recoveryYears": 0.2,
+        "open": false
+      }
+    ],
+    "drawdownCount8": 5,
+    "drawdownCount20": 0,
+    "rolling3": {
+      "n": 644,
+      "median": 17.8,
+      "worst": 11.6,
+      "best": 23.44,
+      "negativeShare": 0
+    },
+    "rolling5": {
+      "n": 152,
+      "median": 14.11,
+      "worst": 10.76,
+      "best": 15.97,
+      "negativeShare": 0
+    },
+    "ret2026": 11.1,
+    "riskNote": "History since May 2021 — full 5Y window only just available; deepest fall −20.0% (2024–25, 1.7-year recovery)."
+  },
+  {
+    "key": "119354",
+    "code": 119354,
+    "name": "Baroda BNP Paribas Multi Cap",
+    "apiName": "Baroda BNP Paribas Multi Cap Fund - Direct Plan - Growth Option",
+    "short": "Baroda BNP Multi Cap",
+    "color": "#14b8a6",
+    "group": "researched",
+    "batch": "batch2",
+    "section": "allcap",
+    "category": "Multi Cap",
+    "publishedScore": 2.59,
+    "computedScore": 2.59,
+    "scoreMetrics": {
+      "cutoff": "2026-11-26",
+      "windowStart": "2021-11-26",
+      "windowEnd": "2026-11-26",
+      "windowYears": 5,
+      "cagr": 13.54,
+      "maxDD": -20.79,
+      "sd": 18.39
+    },
+    "entrySnapshot": {
+      "firstIso": "2013-01-02",
+      "dd": -1.45,
+      "zone": "0 to -5%",
+      "y1win": 76,
+      "y1med": 10.4,
+      "y3win": 94,
+      "y3med": 50.1
+    },
+    "entryComputed": {
+      "asOf": "2026-12-17",
+      "dd": -1.45,
+      "zone": "0 to -5%",
+      "y1": {
+        "n": 1704,
+        "win": 76,
+        "median": 10.4
+      },
+      "y3": {
+        "n": 1407,
+        "win": 94,
+        "median": 50.1
+      }
+    },
+    "latest": {
+      "iso": "2026-12-17",
+      "nav": 344.2603
+    },
+    "first": {
+      "iso": "2013-01-02",
+      "nav": 50.93
+    },
+    "ath": {
+      "iso": "2026-11-30",
+      "nav": 349.3411
+    },
+    "days": 3435,
+    "dataQuality": {
+      "rawRows": 3435,
+      "cleanRows": 3435,
+      "droppedSpikes": []
+    },
+    "majorDrawdowns": [
+      {
+        "peak": "2020-02-19",
+        "trough": "2020-03-23",
+        "depth": -34.3,
+        "recovery": "2020-11-06",
+        "recoveryYears": 0.7,
+        "open": false
+      },
+      {
+        "peak": "2021-10-18",
+        "trough": "2022-06-20",
+        "depth": -21.5,
+        "recovery": "2023-06-05",
+        "recoveryYears": 1.6,
+        "open": false
+      },
+      {
+        "peak": "2015-03-03",
+        "trough": "2016-02-12",
+        "depth": -21,
+        "recovery": "2016-08-18",
+        "recoveryYears": 1.5,
+        "open": false
+      },
+      {
+        "peak": "2024-12-11",
+        "trough": "2025-02-28",
+        "depth": -19.4,
+        "recovery": "2026-08-03",
+        "recoveryYears": 1.6,
+        "open": false
+      },
+      {
+        "peak": "2018-01-23",
+        "trough": "2018-10-26",
+        "depth": -18.6,
+        "recovery": "2020-02-07",
+        "recoveryYears": 2,
+        "open": false
+      },
+      {
+        "peak": "2013-01-21",
+        "trough": "2013-08-28",
+        "depth": -16.8,
+        "recovery": "2013-12-09",
+        "recoveryYears": 0.9,
+        "open": false
+      },
+      {
+        "peak": "2016-09-08",
+        "trough": "2016-12-26",
+        "depth": -14.2,
+        "recovery": "2017-02-20",
+        "recoveryYears": 0.5,
+        "open": false
+      },
+      {
+        "peak": "2026-08-13",
+        "trough": "2026-10-23",
+        "depth": -10.9,
+        "recovery": "2026-11-12",
+        "recoveryYears": 0.2,
+        "open": false
+      }
+    ],
+    "drawdownCount8": 8,
+    "drawdownCount20": 3,
+    "rolling3": {
+      "n": 2696,
+      "median": 16.69,
+      "worst": -6.71,
+      "best": 34.93,
+      "negativeShare": 3.19
+    },
+    "rolling5": {
+      "n": 2203,
+      "median": 15.13,
+      "worst": -1.92,
+      "best": 32.27,
+      "negativeShare": 0.318
+    },
+    "ret2026": 5.9,
+    "riskNote": "Three 20%+ falls — deepest −34.3% in 2020 (0.7-year recovery); score 2.6."
+  },
+  {
+    "key": "140353",
+    "code": 140353,
+    "name": "Edelweiss Flexi Cap",
+    "apiName": "Edelweiss Flexi Cap Fund - Direct Plan - Growth",
+    "short": "Edelweiss Flexi Cap",
+    "color": "#9f1239",
+    "group": "researched",
+    "batch": "batch2",
+    "section": "allcap",
+    "category": "Flexi Cap",
+    "publishedScore": 4.25,
+    "computedScore": 4.25,
+    "scoreMetrics": {
+      "cutoff": "2026-11-26",
+      "windowStart": "2021-11-26",
+      "windowEnd": "2026-11-26",
+      "windowYears": 5,
+      "cagr": 14.33,
+      "maxDD": -19.03,
+      "sd": 17.11
+    },
+    "entrySnapshot": {
+      "firstIso": "2016-11-28",
+      "dd": -1.14,
+      "zone": "0 to -5%",
+      "y1win": 80,
+      "y1med": 11.3,
+      "y3win": 98,
+      "y3med": 59.6
+    },
+    "entryComputed": {
+      "asOf": "2026-12-17",
+      "dd": -1.14,
+      "zone": "0 to -5%",
+      "y1": {
+        "n": 1454,
+        "win": 80,
+        "median": 11.3
+      },
+      "y3": {
+        "n": 1159,
+        "win": 98,
+        "median": 59.6
+      }
+    },
+    "latest": {
+      "iso": "2026-12-17",
+      "nav": 47.865
+    },
+    "first": {
+      "iso": "2016-11-28",
+      "nav": 10.162
+    },
+    "ath": {
+      "iso": "2026-11-30",
+      "nav": 48.417
+    },
+    "days": 2481,
+    "dataQuality": {
+      "rawRows": 2481,
+      "cleanRows": 2481,
+      "droppedSpikes": []
+    },
+    "majorDrawdowns": [
+      {
+        "peak": "2020-02-13",
+        "trough": "2020-03-23",
+        "depth": -36.1,
+        "recovery": "2020-11-09",
+        "recoveryYears": 0.7,
+        "open": false
+      },
+      {
+        "peak": "2024-09-26",
+        "trough": "2025-02-28",
+        "depth": -19,
+        "recovery": "2026-01-01",
+        "recoveryYears": 1.3,
+        "open": false
+      },
+      {
+        "peak": "2022-01-17",
+        "trough": "2022-06-20",
+        "depth": -17.9,
+        "recovery": "2022-09-13",
+        "recoveryYears": 0.7,
+        "open": false
+      },
+      {
+        "peak": "2018-08-28",
+        "trough": "2018-10-26",
+        "depth": -14.4,
+        "recovery": "2019-05-24",
+        "recoveryYears": 0.7,
+        "open": false
+      },
+      {
+        "peak": "2026-01-02",
+        "trough": "2026-03-23",
+        "depth": -13.5,
+        "recovery": "2026-11-11",
+        "recoveryYears": 0.9,
+        "open": false
+      },
+      {
+        "peak": "2019-06-03",
+        "trough": "2019-08-22",
+        "depth": -10.6,
+        "recovery": "2019-12-18",
+        "recoveryYears": 0.5,
+        "open": false
+      },
+      {
+        "peak": "2018-01-23",
+        "trough": "2018-03-23",
+        "depth": -9.3,
+        "recovery": "2018-08-27",
+        "recoveryYears": 0.6,
+        "open": false
+      },
+      {
+        "peak": "2022-12-01",
+        "trough": "2023-03-28",
+        "depth": -8.1,
+        "recovery": "2023-05-22",
+        "recoveryYears": 0.5,
+        "open": false
+      }
+    ],
+    "drawdownCount8": 8,
+    "drawdownCount20": 1,
+    "rolling3": {
+      "n": 1741,
+      "median": 18.9,
+      "worst": -2.85,
+      "best": 33.48,
+      "negativeShare": 1.493
+    },
+    "rolling5": {
+      "n": 1249,
+      "median": 17.19,
+      "worst": 10.54,
+      "best": 31.07,
+      "negativeShare": 0
+    },
+    "ret2026": 3.1,
+    "riskNote": "History since Nov 2016 — deepest fall −36.1% in 2020 (0.7-year recovery); 5Y rolling windows all positive. Score 4.3."
+  },
+  {
+    "key": "120046",
+    "code": 120046,
+    "name": "HSBC Flexi Cap",
+    "apiName": "HSBC Flexi Cap Fund - Direct Plan - Growth",
+    "short": "HSBC Flexi Cap",
+    "color": "#be123c",
+    "group": "researched",
+    "batch": "batch2",
+    "section": "allcap",
+    "category": "Flexi Cap",
+    "publishedScore": 2.28,
+    "computedScore": 2.28,
+    "scoreMetrics": {
+      "cutoff": "2026-11-26",
+      "windowStart": "2021-11-26",
+      "windowEnd": "2026-11-26",
+      "windowYears": 5,
+      "cagr": 13.7,
+      "maxDD": -22.67,
+      "sd": 17.45
+    },
+    "entrySnapshot": {
+      "firstIso": "2013-01-02",
+      "dd": -0.58,
+      "zone": "0 to -5%",
+      "y1win": 77,
+      "y1med": 9.6,
+      "y3win": 91,
+      "y3med": 51.5
+    },
+    "entryComputed": {
+      "asOf": "2026-12-17",
+      "dd": -0.58,
+      "zone": "0 to -5%",
+      "y1": {
+        "n": 1634,
+        "win": 77,
+        "median": 9.6
+      },
+      "y3": {
+        "n": 1287,
+        "win": 91,
+        "median": 51.5
+      }
+    },
+    "latest": {
+      "iso": "2026-12-17",
+      "nav": 272.8086
+    },
+    "first": {
+      "iso": "2013-01-02",
+      "nav": 38.4818
+    },
+    "ath": {
+      "iso": "2026-12-09",
+      "nav": 274.413
+    },
+    "days": 3435,
+    "dataQuality": {
+      "rawRows": 3435,
+      "cleanRows": 3435,
+      "droppedSpikes": []
+    },
+    "majorDrawdowns": [
+      {
+        "peak": "2018-01-23",
+        "trough": "2020-03-23",
+        "depth": -39.8,
+        "recovery": "2020-11-17",
+        "recoveryYears": 2.8,
+        "open": false
+      },
+      {
+        "peak": "2022-01-17",
+        "trough": "2022-06-20",
+        "depth": -22.7,
+        "recovery": "2023-06-21",
+        "recoveryYears": 1.4,
+        "open": false
+      },
+      {
+        "peak": "2015-03-03",
+        "trough": "2016-02-25",
+        "depth": -22.1,
+        "recovery": "2016-07-11",
+        "recoveryYears": 1.4,
+        "open": false
+      },
+      {
+        "peak": "2024-09-24",
+        "trough": "2025-02-28",
+        "depth": -20.5,
+        "recovery": "2026-06-22",
+        "recoveryYears": 1.7,
+        "open": false
+      },
+      {
+        "peak": "2013-01-21",
+        "trough": "2013-08-21",
+        "depth": -17.2,
+        "recovery": "2013-10-30",
+        "recoveryYears": 0.8,
+        "open": false
+      },
+      {
+        "peak": "2016-10-25",
+        "trough": "2016-12-26",
+        "depth": -15.5,
+        "recovery": "2017-02-17",
+        "recoveryYears": 0.3,
+        "open": false
+      },
+      {
+        "peak": "2026-08-31",
+        "trough": "2026-10-23",
+        "depth": -10.2,
+        "recovery": "2026-11-11",
+        "recoveryYears": 0.2,
+        "open": false
+      }
+    ],
+    "drawdownCount8": 7,
+    "drawdownCount20": 4,
+    "rolling3": {
+      "n": 2696,
+      "median": 16.18,
+      "worst": -9,
+      "best": 32.51,
+      "negativeShare": 4.191
+    },
+    "rolling5": {
+      "n": 2204,
+      "median": 14.46,
+      "worst": -2.26,
+      "best": 30.1,
+      "negativeShare": 0.318
+    },
+    "ret2026": 9.6,
+    "riskNote": "Four 20%+ falls — deepest −39.8% (2018–20) took 2.8 years to recover; score 2.3."
+  },
+  {
+    "key": "120599",
+    "code": 120599,
+    "name": "ICICI Prudential Multi Cap",
+    "apiName": "ICICI Prudential Multi Cap Fund - Direct Plan - Growth",
+    "short": "ICICI Pru Multi Cap",
+    "color": "#047857",
+    "group": "researched",
+    "batch": "batch2",
+    "section": "allcap",
+    "category": "Multi Cap",
+    "publishedScore": 4.98,
+    "computedScore": 4.98,
+    "scoreMetrics": {
+      "cutoff": "2026-11-26",
+      "windowStart": "2021-11-26",
+      "windowEnd": "2026-11-26",
+      "windowYears": 5,
+      "cagr": 14.46,
+      "maxDD": -17.25,
+      "sd": 17.2
+    },
+    "entrySnapshot": {
+      "firstIso": "2013-01-02",
+      "dd": -4.98,
+      "zone": "0 to -5%",
+      "y1win": 86,
+      "y1med": 10,
+      "y3win": 96,
+      "y3med": 53.7
+    },
+    "entryComputed": {
+      "asOf": "2026-12-17",
+      "dd": -4.98,
+      "zone": "0 to -5%",
+      "y1": {
+        "n": 2096,
+        "win": 86,
+        "median": 10
+      },
+      "y3": {
+        "n": 1771,
+        "win": 96,
+        "median": 53.7
+      }
+    },
+    "latest": {
+      "iso": "2026-12-17",
+      "nav": 942.01
+    },
+    "first": {
+      "iso": "2013-01-02",
+      "nav": 123.84
+    },
+    "ath": {
+      "iso": "2026-08-26",
+      "nav": 991.42
+    },
+    "days": 3435,
+    "dataQuality": {
+      "rawRows": 3435,
+      "cleanRows": 3435,
+      "droppedSpikes": []
+    },
+    "majorDrawdowns": [
+      {
+        "peak": "2020-01-17",
+        "trough": "2020-03-23",
+        "depth": -38.9,
+        "recovery": "2020-12-01",
+        "recoveryYears": 0.9,
+        "open": false
+      },
+      {
+        "peak": "2015-08-14",
+        "trough": "2016-02-25",
+        "depth": -17.3,
+        "recovery": "2016-06-27",
+        "recoveryYears": 0.9,
+        "open": false
+      },
+      {
+        "peak": "2024-09-27",
+        "trough": "2025-02-28",
+        "depth": -17.2,
+        "recovery": "2026-04-22",
+        "recoveryYears": 1.6,
+        "open": false
+      },
+      {
+        "peak": "2021-11-09",
+        "trough": "2022-06-20",
+        "depth": -17,
+        "recovery": "2022-09-12",
+        "recoveryYears": 0.8,
+        "open": false
+      },
+      {
+        "peak": "2013-01-15",
+        "trough": "2013-08-21",
+        "depth": -14.9,
+        "recovery": "2013-10-31",
+        "recoveryYears": 0.8,
+        "open": false
+      },
+      {
+        "peak": "2026-08-26",
+        "trough": "2026-10-23",
+        "depth": -13.8,
+        "recovery": null,
+        "recoveryYears": null,
+        "open": true
+      },
+      {
+        "peak": "2018-09-07",
+        "trough": "2018-10-26",
+        "depth": -13.1,
+        "recovery": "2020-01-02",
+        "recoveryYears": 1.3,
+        "open": false
+      },
+      {
+        "peak": "2016-10-24",
+        "trough": "2016-12-26",
+        "depth": -10.8,
+        "recovery": "2017-02-21",
+        "recoveryYears": 0.3,
+        "open": false
+      },
+      {
+        "peak": "2022-12-05",
+        "trough": "2023-03-28",
+        "depth": -8.1,
+        "recovery": "2023-05-15",
+        "recoveryYears": 0.4,
+        "open": false
+      }
+    ],
+    "drawdownCount8": 9,
+    "drawdownCount20": 1,
+    "rolling3": {
+      "n": 2696,
+      "median": 17.38,
+      "worst": -7.97,
+      "best": 34.93,
+      "negativeShare": 2.559
+    },
+    "rolling5": {
+      "n": 2204,
+      "median": 15.92,
+      "worst": -0.11,
+      "best": 32.75,
+      "negativeShare": 0.045
+    },
+    "ret2026": 4.4,
+    "riskNote": "Multi-cap fund — deepest fall −38.9% in 2020 (0.9-year recovery); under 0.1% of rolling 5Y windows were negative. Score 5.0."
+  },
+  {
+    "key": "147183",
+    "code": 147183,
+    "name": "ITI Multi Cap",
+    "apiName": "ITI Multi Cap Fund - Direct Plan - Growth Option",
+    "short": "ITI Multi Cap",
+    "color": "#10b981",
+    "group": "researched",
+    "batch": "batch2",
+    "section": "allcap",
+    "category": "Multi Cap",
+    "publishedScore": 4.07,
+    "computedScore": 4.07,
+    "scoreMetrics": {
+      "cutoff": "2026-11-26",
+      "windowStart": "2021-11-26",
+      "windowEnd": "2026-11-26",
+      "windowYears": 5,
+      "cagr": 16.11,
+      "maxDD": -23.09,
+      "sd": 19.8
+    },
+    "entrySnapshot": {
+      "firstIso": "2019-05-16",
+      "dd": -0.74,
+      "zone": "0 to -5%",
+      "y1win": 58,
+      "y1med": 3.3,
+      "y3win": 100,
+      "y3med": 68.7
+    },
+    "entryComputed": {
+      "asOf": "2026-12-17",
+      "dd": -0.74,
+      "zone": "0 to -5%",
+      "y1": {
+        "n": 824,
+        "win": 58,
+        "median": 3.3
+      },
+      "y3": {
+        "n": 565,
+        "win": 100,
+        "median": 68.7
+      }
+    },
+    "latest": {
+      "iso": "2026-12-17",
+      "nav": 31.9954
+    },
+    "first": {
+      "iso": "2019-05-16",
+      "nav": 10.0173
+    },
+    "ath": {
+      "iso": "2026-12-08",
+      "nav": 32.2334
+    },
+    "days": 1870,
+    "dataQuality": {
+      "rawRows": 1870,
+      "cleanRows": 1870,
+      "droppedSpikes": []
+    },
+    "majorDrawdowns": [
+      {
+        "peak": "2020-01-24",
+        "trough": "2020-03-23",
+        "depth": -38.7,
+        "recovery": "2020-12-28",
+        "recoveryYears": 0.9,
+        "open": false
+      },
+      {
+        "peak": "2024-09-27",
+        "trough": "2025-02-28",
+        "depth": -23.1,
+        "recovery": "2026-05-07",
+        "recoveryYears": 1.6,
+        "open": false
+      },
+      {
+        "peak": "2021-10-13",
+        "trough": "2022-06-20",
+        "depth": -22.8,
+        "recovery": "2023-06-05",
+        "recoveryYears": 1.6,
+        "open": false
+      },
+      {
+        "peak": "2026-08-31",
+        "trough": "2026-10-23",
+        "depth": -8.9,
+        "recovery": "2026-11-11",
+        "recoveryYears": 0.2,
+        "open": false
+      },
+      {
+        "peak": "2024-06-03",
+        "trough": "2024-06-04",
+        "depth": -8.1,
+        "recovery": "2024-06-12",
+        "recoveryYears": 0,
+        "open": false
+      }
+    ],
+    "drawdownCount8": 5,
+    "drawdownCount20": 3,
+    "rolling3": {
+      "n": 1132,
+      "median": 20.52,
+      "worst": 6.28,
+      "best": 28.31,
+      "negativeShare": 0
+    },
+    "rolling5": {
+      "n": 640,
+      "median": 18.4,
+      "worst": 12.41,
+      "best": 26.87,
+      "negativeShare": 0
+    },
+    "ret2026": 16.6,
+    "riskNote": "History since May 2019 — deepest fall −38.7% in 2020 (0.9-year recovery); current-zone 1Y win rate only 58% (median +3.3%). Score 4.1."
+  },
+  {
+    "key": "120492",
+    "code": 120492,
+    "name": "JM Flexi Cap",
+    "apiName": "JM Flexi Cap Fund - Direct Plan - Growth Option",
+    "short": "JM Flexi Cap",
+    "color": "#f59e0b",
+    "group": "researched",
+    "batch": "batch2",
+    "section": "allcap",
+    "category": "Flexi Cap",
+    "publishedScore": 3.86,
+    "computedScore": 3.86,
+    "scoreMetrics": {
+      "cutoff": "2026-11-26",
+      "windowStart": "2021-11-26",
+      "windowEnd": "2026-11-26",
+      "windowYears": 5,
+      "cagr": 16.75,
+      "maxDD": -22.58,
+      "sd": 24.93
+    },
+    "entrySnapshot": {
+      "firstIso": "2013-01-02",
+      "dd": -2.67,
+      "zone": "0 to -5%",
+      "y1win": 73,
+      "y1med": 9,
+      "y3win": 97,
+      "y3med": 59.9
+    },
+    "entryComputed": {
+      "asOf": "2026-12-17",
+      "dd": -2.67,
+      "zone": "0 to -5%",
+      "y1": {
+        "n": 1792,
+        "win": 73,
+        "median": 9
+      },
+      "y3": {
+        "n": 1568,
+        "win": 97,
+        "median": 59.9
+      }
+    },
+    "latest": {
+      "iso": "2026-12-17",
+      "nav": 120.2207
+    },
+    "first": {
+      "iso": "2013-01-02",
+      "nav": 13.8775
+    },
+    "ath": {
+      "iso": "2024-09-27",
+      "nav": 123.5214
+    },
+    "days": 3435,
+    "dataQuality": {
+      "rawRows": 3435,
+      "cleanRows": 3435,
+      "droppedSpikes": []
+    },
+    "majorDrawdowns": [
+      {
+        "peak": "2020-02-12",
+        "trough": "2020-03-23",
+        "depth": -35,
+        "recovery": "2020-11-24",
+        "recoveryYears": 0.8,
+        "open": false
+      },
+      {
+        "peak": "2015-07-20",
+        "trough": "2016-02-25",
+        "depth": -23.2,
+        "recovery": "2016-07-27",
+        "recoveryYears": 1,
+        "open": false
+      },
+      {
+        "peak": "2024-09-27",
+        "trough": "2026-03-31",
+        "depth": -22.6,
+        "recovery": null,
+        "recoveryYears": null,
+        "open": true
+      },
+      {
+        "peak": "2013-01-04",
+        "trough": "2013-08-28",
+        "depth": -22.2,
+        "recovery": "2014-03-06",
+        "recoveryYears": 1.2,
+        "open": false
+      },
+      {
+        "peak": "2022-01-17",
+        "trough": "2022-06-17",
+        "depth": -17.9,
+        "recovery": "2022-09-09",
+        "recoveryYears": 0.6,
+        "open": false
+      },
+      {
+        "peak": "2018-08-29",
+        "trough": "2018-10-09",
+        "depth": -16.8,
+        "recovery": "2019-09-20",
+        "recoveryYears": 1.1,
+        "open": false
+      },
+      {
+        "peak": "2016-10-06",
+        "trough": "2016-12-26",
+        "depth": -13.1,
+        "recovery": "2017-02-01",
+        "recoveryYears": 0.3,
+        "open": false
+      },
+      {
+        "peak": "2015-03-02",
+        "trough": "2015-05-07",
+        "depth": -12,
+        "recovery": "2015-07-13",
+        "recoveryYears": 0.4,
+        "open": false
+      },
+      {
+        "peak": "2018-01-08",
+        "trough": "2018-03-23",
+        "depth": -9.9,
+        "recovery": "2018-07-23",
+        "recoveryYears": 0.5,
+        "open": false
+      },
+      {
+        "peak": "2021-10-18",
+        "trough": "2021-12-20",
+        "depth": -8.6,
+        "recovery": "2022-01-12",
+        "recoveryYears": 0.2,
+        "open": false
+      },
+      {
+        "peak": "2022-12-14",
+        "trough": "2023-03-28",
+        "depth": -8.4,
+        "recovery": "2023-05-22",
+        "recoveryYears": 0.4,
+        "open": false
+      },
+      {
+        "peak": "2024-06-03",
+        "trough": "2024-06-04",
+        "depth": -8.3,
+        "recovery": "2024-06-11",
+        "recoveryYears": 0,
+        "open": false
+      }
+    ],
+    "drawdownCount8": 12,
+    "drawdownCount20": 4,
+    "rolling3": {
+      "n": 2696,
+      "median": 18.17,
+      "worst": -3.07,
+      "best": 34.41,
+      "negativeShare": 1.558
+    },
+    "rolling5": {
+      "n": 2204,
+      "median": 17.63,
+      "worst": 2.7,
+      "best": 32.81,
+      "negativeShare": 0
+    },
+    "ret2026": 8.3,
+    "riskNote": "Four 20%+ falls — deepest −35.0% in 2020 (0.8-year recovery); its 2024–26 fall of −22.6% is still 2.7% below the old peak. Score 3.9."
+  },
+  {
+    "key": "120166",
+    "code": 120166,
+    "name": "Kotak Flexi Cap",
+    "apiName": "Kotak Flexi Cap Fund - Direct Plan - Growth",
+    "short": "Kotak Flexi Cap",
+    "color": "#fb7185",
+    "group": "researched",
+    "batch": "batch2",
+    "section": "allcap",
+    "category": "Flexi Cap",
+    "publishedScore": 3.76,
+    "computedScore": 3.76,
+    "scoreMetrics": {
+      "cutoff": "2026-11-26",
+      "windowStart": "2021-11-26",
+      "windowEnd": "2026-11-26",
+      "windowYears": 5,
+      "cagr": 12.65,
+      "maxDD": -17.77,
+      "sd": 13.35
+    },
+    "entrySnapshot": {
+      "firstIso": "2013-01-04",
+      "dd": -0.78,
+      "zone": "0 to -5%",
+      "y1win": 83,
+      "y1med": 10.2,
+      "y3win": 98,
+      "y3med": 52.2
+    },
+    "entryComputed": {
+      "asOf": "2026-12-17",
+      "dd": -0.78,
+      "zone": "0 to -5%",
+      "y1": {
+        "n": 2094,
+        "win": 83,
+        "median": 10.2
+      },
+      "y3": {
+        "n": 1726,
+        "win": 98,
+        "median": 52.2
+      }
+    },
+    "latest": {
+      "iso": "2026-12-17",
+      "nav": 102.011
+    },
+    "first": {
+      "iso": "2013-01-04",
+      "nav": 13.488
+    },
+    "ath": {
+      "iso": "2026-11-30",
+      "nav": 102.816
+    },
+    "days": 3432,
+    "dataQuality": {
+      "rawRows": 3432,
+      "cleanRows": 3432,
+      "droppedSpikes": []
+    },
+    "majorDrawdowns": [
+      {
+        "peak": "2020-01-24",
+        "trough": "2020-03-23",
+        "depth": -37.3,
+        "recovery": "2020-11-11",
+        "recoveryYears": 0.8,
+        "open": false
+      },
+      {
+        "peak": "2015-08-06",
+        "trough": "2016-02-25",
+        "depth": -17.9,
+        "recovery": "2016-06-29",
+        "recoveryYears": 0.9,
+        "open": false
+      },
+      {
+        "peak": "2022-01-17",
+        "trough": "2022-06-20",
+        "depth": -17.8,
+        "recovery": "2022-09-13",
+        "recoveryYears": 0.7,
+        "open": false
+      },
+      {
+        "peak": "2024-09-26",
+        "trough": "2025-02-28",
+        "depth": -16.3,
+        "recovery": "2025-06-09",
+        "recoveryYears": 0.7,
+        "open": false
+      },
+      {
+        "peak": "2018-08-28",
+        "trough": "2018-10-26",
+        "depth": -15,
+        "recovery": "2019-04-01",
+        "recoveryYears": 0.6,
+        "open": false
+      },
+      {
+        "peak": "2026-02-11",
+        "trough": "2026-03-31",
+        "depth": -14.2,
+        "recovery": "2026-11-20",
+        "recoveryYears": 0.8,
+        "open": false
+      },
+      {
+        "peak": "2013-01-15",
+        "trough": "2013-08-28",
+        "depth": -13.7,
+        "recovery": "2013-10-14",
+        "recoveryYears": 0.7,
+        "open": false
+      },
+      {
+        "peak": "2019-06-03",
+        "trough": "2019-08-22",
+        "depth": -10.9,
+        "recovery": "2019-11-20",
+        "recoveryYears": 0.5,
+        "open": false
+      },
+      {
+        "peak": "2016-09-08",
+        "trough": "2016-12-26",
+        "depth": -10.9,
+        "recovery": "2017-02-01",
+        "recoveryYears": 0.4,
+        "open": false
+      },
+      {
+        "peak": "2015-03-03",
+        "trough": "2015-05-07",
+        "depth": -10.3,
+        "recovery": "2015-07-31",
+        "recoveryYears": 0.4,
+        "open": false
+      },
+      {
+        "peak": "2021-10-18",
+        "trough": "2021-12-20",
+        "depth": -9.2,
+        "recovery": "2022-01-12",
+        "recoveryYears": 0.2,
+        "open": false
+      },
+      {
+        "peak": "2018-01-23",
+        "trough": "2018-03-23",
+        "depth": -9.1,
+        "recovery": "2018-07-26",
+        "recoveryYears": 0.5,
+        "open": false
+      },
+      {
+        "peak": "2022-12-14",
+        "trough": "2023-03-28",
+        "depth": -8.3,
+        "recovery": "2023-05-26",
+        "recoveryYears": 0.4,
+        "open": false
+      }
+    ],
+    "drawdownCount8": 13,
+    "drawdownCount20": 1,
+    "rolling3": {
+      "n": 2693,
+      "median": 16.43,
+      "worst": -4.27,
+      "best": 32.95,
+      "negativeShare": 1.485
+    },
+    "rolling5": {
+      "n": 2201,
+      "median": 15.71,
+      "worst": 2.27,
+      "best": 27.45,
+      "negativeShare": 0
+    },
+    "ret2026": 3.5,
+    "riskNote": "Flexi-cap fund — deepest fall −37.3% in 2020 (0.8-year recovery); 5Y rolling CAGR never dropped below +2.3%. Score 3.8."
+  },
+  {
+    "key": "141226",
+    "code": 141226,
+    "name": "Mahindra Manulife Multi Cap",
+    "apiName": "Mahindra Manulife Multi Cap Fund - Direct Plan - Growth",
+    "short": "Mahindra Multi Cap",
+    "color": "#059669",
+    "group": "researched",
+    "batch": "batch2",
+    "section": "allcap",
+    "category": "Multi Cap",
+    "publishedScore": 5.44,
+    "computedScore": 5.44,
+    "scoreMetrics": {
+      "cutoff": "2026-11-26",
+      "windowStart": "2021-11-26",
+      "windowEnd": "2026-11-26",
+      "windowYears": 5,
+      "cagr": 16.3,
+      "maxDD": -20.56,
+      "sd": 18.29
+    },
+    "entrySnapshot": {
+      "firstIso": "2017-05-18",
+      "dd": -2,
+      "zone": "0 to -5%",
+      "y1win": 80,
+      "y1med": 9,
+      "y3win": 99,
+      "y3med": 79.7
+    },
+    "entryComputed": {
+      "asOf": "2026-12-17",
+      "dd": -2,
+      "zone": "0 to -5%",
+      "y1": {
+        "n": 1292,
+        "win": 80,
+        "median": 9
+      },
+      "y3": {
+        "n": 975,
+        "win": 99,
+        "median": 79.7
+      }
+    },
+    "latest": {
+      "iso": "2026-12-17",
+      "nav": 46.8677
+    },
+    "first": {
+      "iso": "2017-05-18",
+      "nav": 10.0138
+    },
+    "ath": {
+      "iso": "2026-11-30",
+      "nav": 47.8246
+    },
+    "days": 2363,
+    "dataQuality": {
+      "rawRows": 2363,
+      "cleanRows": 2363,
+      "droppedSpikes": []
+    },
+    "majorDrawdowns": [
+      {
+        "peak": "2020-02-20",
+        "trough": "2020-03-23",
+        "depth": -34.4,
+        "recovery": "2020-11-05",
+        "recoveryYears": 0.7,
+        "open": false
+      },
+      {
+        "peak": "2022-01-17",
+        "trough": "2022-06-20",
+        "depth": -20.6,
+        "recovery": "2022-12-01",
+        "recoveryYears": 0.9,
+        "open": false
+      },
+      {
+        "peak": "2024-09-27",
+        "trough": "2025-03-03",
+        "depth": -20.2,
+        "recovery": "2026-01-06",
+        "recoveryYears": 1.3,
+        "open": false
+      },
+      {
+        "peak": "2018-01-09",
+        "trough": "2018-10-11",
+        "depth": -15.7,
+        "recovery": "2019-10-25",
+        "recoveryYears": 1.8,
+        "open": false
+      },
+      {
+        "peak": "2026-01-07",
+        "trough": "2026-03-23",
+        "depth": -12.2,
+        "recovery": "2026-05-06",
+        "recoveryYears": 0.3,
+        "open": false
+      },
+      {
+        "peak": "2026-08-28",
+        "trough": "2026-10-23",
+        "depth": -11.1,
+        "recovery": "2026-11-30",
+        "recoveryYears": 0.3,
+        "open": false
+      },
+      {
+        "peak": "2021-10-18",
+        "trough": "2021-12-20",
+        "depth": -10.7,
+        "recovery": "2022-01-14",
+        "recoveryYears": 0.2,
+        "open": false
+      },
+      {
+        "peak": "2022-12-05",
+        "trough": "2023-03-28",
+        "depth": -9.9,
+        "recovery": "2023-05-30",
+        "recoveryYears": 0.5,
+        "open": false
+      },
+      {
+        "peak": "2024-06-03",
+        "trough": "2024-06-04",
+        "depth": -9.6,
+        "recovery": "2024-06-13",
+        "recoveryYears": 0,
+        "open": false
+      }
+    ],
+    "drawdownCount8": 9,
+    "drawdownCount20": 3,
+    "rolling3": {
+      "n": 1624,
+      "median": 22.41,
+      "worst": -0.93,
+      "best": 38.42,
+      "negativeShare": 0.431
+    },
+    "rolling5": {
+      "n": 1132,
+      "median": 22.16,
+      "worst": 12.92,
+      "best": 34.61,
+      "negativeShare": 0
+    },
+    "ret2026": 11.4,
+    "riskNote": "History since May 2017 — deepest fall −34.4% in 2020 (0.7-year recovery); 5Y rolling CAGR always above +12.9%. Score 5.4."
+  },
+  {
+    "key": "118650",
+    "code": 118650,
+    "name": "Nippon India Multi Cap",
+    "apiName": "Nippon India Multi Cap Fund - Direct Plan - Growth Option",
+    "short": "Nippon Multi Cap",
+    "color": "#0f766e",
+    "group": "researched",
+    "batch": "batch2",
+    "section": "allcap",
+    "category": "Multi Cap",
+    "publishedScore": 7.01,
+    "computedScore": 7.01,
+    "scoreMetrics": {
+      "cutoff": "2026-11-26",
+      "windowStart": "2021-11-26",
+      "windowEnd": "2026-11-26",
+      "windowYears": 5,
+      "cagr": 17.19,
+      "maxDD": -18.58,
+      "sd": 18.39
+    },
+    "entrySnapshot": {
+      "firstIso": "2013-01-02",
+      "dd": -1.01,
+      "zone": "0 to -5%",
+      "y1win": 82,
+      "y1med": 12.3,
+      "y3win": 87,
+      "y3med": 53.8
+    },
+    "entryComputed": {
+      "asOf": "2026-12-17",
+      "dd": -1.01,
+      "zone": "0 to -5%",
+      "y1": {
+        "n": 1762,
+        "win": 82,
+        "median": 12.3
+      },
+      "y3": {
+        "n": 1399,
+        "win": 87,
+        "median": 53.8
+      }
+    },
+    "latest": {
+      "iso": "2026-12-17",
+      "nav": 339.6779
+    },
+    "first": {
+      "iso": "2013-01-02",
+      "nav": 44.9842
+    },
+    "ath": {
+      "iso": "2026-11-30",
+      "nav": 343.1524
+    },
+    "days": 3435,
+    "dataQuality": {
+      "rawRows": 3435,
+      "cleanRows": 3435,
+      "droppedSpikes": []
+    },
+    "majorDrawdowns": [
+      {
+        "peak": "2019-05-27",
+        "trough": "2020-03-23",
+        "depth": -42.8,
+        "recovery": "2021-01-12",
+        "recoveryYears": 1.6,
+        "open": false
+      },
+      {
+        "peak": "2015-08-06",
+        "trough": "2016-02-25",
+        "depth": -23.4,
+        "recovery": "2017-03-16",
+        "recoveryYears": 1.6,
+        "open": false
+      },
+      {
+        "peak": "2013-01-04",
+        "trough": "2013-08-28",
+        "depth": -19.5,
+        "recovery": "2013-12-20",
+        "recoveryYears": 1,
+        "open": false
+      },
+      {
+        "peak": "2024-09-26",
+        "trough": "2025-03-03",
+        "depth": -18.6,
+        "recovery": "2025-09-17",
+        "recoveryYears": 1,
+        "open": false
+      },
+      {
+        "peak": "2018-01-23",
+        "trough": "2018-10-26",
+        "depth": -17.4,
+        "recovery": "2019-05-24",
+        "recoveryYears": 1.3,
+        "open": false
+      },
+      {
+        "peak": "2022-04-08",
+        "trough": "2022-06-20",
+        "depth": -15.8,
+        "recovery": "2022-08-01",
+        "recoveryYears": 0.3,
+        "open": false
+      },
+      {
+        "peak": "2025-10-29",
+        "trough": "2026-03-31",
+        "depth": -13.4,
+        "recovery": "2026-08-03",
+        "recoveryYears": 0.8,
+        "open": false
+      },
+      {
+        "peak": "2021-11-09",
+        "trough": "2022-03-07",
+        "depth": -13.1,
+        "recovery": "2022-04-04",
+        "recoveryYears": 0.4,
+        "open": false
+      },
+      {
+        "peak": "2026-08-05",
+        "trough": "2026-10-23",
+        "depth": -10.6,
+        "recovery": "2026-11-30",
+        "recoveryYears": 0.3,
+        "open": false
+      },
+      {
+        "peak": "2015-03-03",
+        "trough": "2015-05-07",
+        "depth": -10,
+        "recovery": "2015-08-06",
+        "recoveryYears": 0.4,
+        "open": false
+      },
+      {
+        "peak": "2021-03-03",
+        "trough": "2021-04-12",
+        "depth": -9.3,
+        "recovery": "2021-05-27",
+        "recoveryYears": 0.2,
+        "open": false
+      }
+    ],
+    "drawdownCount8": 11,
+    "drawdownCount20": 2,
+    "rolling3": {
+      "n": 2696,
+      "median": 16.67,
+      "worst": -9.44,
+      "best": 42.64,
+      "negativeShare": 6.602
+    },
+    "rolling5": {
+      "n": 2204,
+      "median": 16.58,
+      "worst": -3.96,
+      "best": 37.28,
+      "negativeShare": 2.314
+    },
+    "ret2026": 2.6,
+    "riskNote": "Best score in this batch (7.0) — 17.2% 5Y CAGR, deepest fall −42.8% (2019–20) with 1.6-year recovery."
+  },
+  {
+    "key": "120843",
+    "code": 120843,
+    "name": "Quant Flexi Cap",
+    "apiName": "Quant Flexi Cap Fund - Direct Plan - Growth Option",
+    "short": "Quant Flexi Cap",
+    "color": "#f43f5e",
+    "group": "researched",
+    "batch": "batch2",
+    "section": "allcap",
+    "category": "Flexi Cap",
+    "publishedScore": 1.78,
+    "computedScore": 1.78,
+    "scoreMetrics": {
+      "cutoff": "2026-11-26",
+      "windowStart": "2021-11-26",
+      "windowEnd": "2026-11-26",
+      "windowYears": 5,
+      "cagr": 14.92,
+      "maxDD": -24.71,
+      "sd": 22.46
+    },
+    "entrySnapshot": {
+      "firstIso": "2013-01-07",
+      "dd": -3.84,
+      "zone": "0 to -5%",
+      "y1win": 74,
+      "y1med": 10.9,
+      "y3win": 94,
+      "y3med": 58.2
+    },
+    "entryComputed": {
+      "asOf": "2026-12-17",
+      "dd": -3.84,
+      "zone": "0 to -5%",
+      "y1": {
+        "n": 1497,
+        "win": 74,
+        "median": 10.9
+      },
+      "y3": {
+        "n": 1301,
+        "win": 94,
+        "median": 58.2
+      }
+    },
+    "latest": {
+      "iso": "2026-12-17",
+      "nav": 119.3411
+    },
+    "first": {
+      "iso": "2013-01-07",
+      "nav": 11.9166
+    },
+    "ath": {
+      "iso": "2026-08-10",
+      "nav": 124.1061
+    },
+    "days": 3438,
+    "dataQuality": {
+      "rawRows": 3438,
+      "cleanRows": 3438,
+      "droppedSpikes": []
+    },
+    "majorDrawdowns": [
+      {
+        "peak": "2018-01-09",
+        "trough": "2020-03-23",
+        "depth": -41.3,
+        "recovery": "2020-08-10",
+        "recoveryYears": 2.6,
+        "open": false
+      },
+      {
+        "peak": "2013-01-09",
+        "trough": "2013-08-28",
+        "depth": -34.9,
+        "recovery": "2014-04-10",
+        "recoveryYears": 1.2,
+        "open": false
+      },
+      {
+        "peak": "2024-09-27",
+        "trough": "2025-03-03",
+        "depth": -24.7,
+        "recovery": "2026-08-03",
+        "recoveryYears": 1.8,
+        "open": false
+      },
+      {
+        "peak": "2015-07-23",
+        "trough": "2016-02-29",
+        "depth": -18.5,
+        "recovery": "2016-06-29",
+        "recoveryYears": 0.9,
+        "open": false
+      },
+      {
+        "peak": "2022-01-17",
+        "trough": "2022-06-20",
+        "depth": -18.1,
+        "recovery": "2022-09-05",
+        "recoveryYears": 0.6,
+        "open": false
+      },
+      {
+        "peak": "2022-12-14",
+        "trough": "2023-03-28",
+        "depth": -14,
+        "recovery": "2023-07-03",
+        "recoveryYears": 0.6,
+        "open": false
+      },
+      {
+        "peak": "2026-08-10",
+        "trough": "2026-10-23",
+        "depth": -11.4,
+        "recovery": null,
+        "recoveryYears": null,
+        "open": true
+      },
+      {
+        "peak": "2016-10-25",
+        "trough": "2016-12-26",
+        "depth": -10.8,
+        "recovery": "2017-02-01",
+        "recoveryYears": 0.3,
+        "open": false
+      },
+      {
+        "peak": "2014-07-02",
+        "trough": "2014-08-08",
+        "depth": -10.6,
+        "recovery": "2014-09-11",
+        "recoveryYears": 0.2,
+        "open": false
+      },
+      {
+        "peak": "2021-10-14",
+        "trough": "2021-12-20",
+        "depth": -9.8,
+        "recovery": "2022-01-13",
+        "recoveryYears": 0.2,
+        "open": false
+      },
+      {
+        "peak": "2014-09-11",
+        "trough": "2014-10-16",
+        "depth": -9.4,
+        "recovery": "2014-11-17",
+        "recoveryYears": 0.2,
+        "open": false
+      },
+      {
+        "peak": "2015-02-02",
+        "trough": "2015-06-12",
+        "depth": -8.6,
+        "recovery": "2015-07-13",
+        "recoveryYears": 0.4,
+        "open": false
+      },
+      {
+        "peak": "2024-03-04",
+        "trough": "2024-03-13",
+        "depth": -8.2,
+        "recovery": "2024-04-03",
+        "recoveryYears": 0.1,
+        "open": false
+      }
+    ],
+    "drawdownCount8": 13,
+    "drawdownCount20": 3,
+    "rolling3": {
+      "n": 2699,
+      "median": 19.18,
+      "worst": -8.48,
+      "best": 53.16,
+      "negativeShare": 2.668
+    },
+    "rolling5": {
+      "n": 2207,
+      "median": 21.23,
+      "worst": 0.17,
+      "best": 42.21,
+      "negativeShare": 0
+    },
+    "ret2026": 7.9,
+    "riskNote": "High-volatility flexi-cap — three 20%+ falls including −41.3% (2018–20, 2.6-year recovery); score 1.8."
+  },
+  {
+    "key": "119292",
+    "code": 119292,
+    "name": "Union Flexi Cap",
+    "apiName": "Union Flexi Cap Fund - Direct Plan - Growth Option",
+    "short": "Union Flexi Cap",
+    "color": "#f97316",
+    "group": "researched",
+    "batch": "batch2",
+    "section": "allcap",
+    "category": "Flexi Cap",
+    "publishedScore": 2.45,
+    "computedScore": 2.45,
+    "scoreMetrics": {
+      "cutoff": "2026-11-26",
+      "windowStart": "2021-11-26",
+      "windowEnd": "2026-11-26",
+      "windowYears": 5,
+      "cagr": 11.85,
+      "maxDD": -18.92,
+      "sd": 13.85
+    },
+    "entrySnapshot": {
+      "firstIso": "2013-01-02",
+      "dd": -0.06,
+      "zone": "0 to -5%",
+      "y1win": 77,
+      "y1med": 8.2,
+      "y3win": 98,
+      "y3med": 44.4
+    },
+    "entryComputed": {
+      "asOf": "2026-12-17",
+      "dd": -0.06,
+      "zone": "0 to -5%",
+      "y1": {
+        "n": 2002,
+        "win": 77,
+        "median": 8.2
+      },
+      "y3": {
+        "n": 1630,
+        "win": 98,
+        "median": 44.4
+      }
+    },
+    "latest": {
+      "iso": "2026-12-17",
+      "nav": 63.73
+    },
+    "first": {
+      "iso": "2013-01-02",
+      "nav": 10.96
+    },
+    "ath": {
+      "iso": "2026-12-09",
+      "nav": 63.77
+    },
+    "days": 3434,
+    "dataQuality": {
+      "rawRows": 3434,
+      "cleanRows": 3434,
+      "droppedSpikes": []
+    },
+    "majorDrawdowns": [
+      {
+        "peak": "2020-02-19",
+        "trough": "2020-03-23",
+        "depth": -35.4,
+        "recovery": "2020-09-16",
+        "recoveryYears": 0.6,
+        "open": false
+      },
+      {
+        "peak": "2015-03-03",
+        "trough": "2016-02-29",
+        "depth": -25.8,
+        "recovery": "2017-04-05",
+        "recoveryYears": 2.1,
+        "open": false
+      },
+      {
+        "peak": "2022-01-17",
+        "trough": "2022-06-20",
+        "depth": -18.9,
+        "recovery": "2023-05-31",
+        "recoveryYears": 1.4,
+        "open": false
+      },
+      {
+        "peak": "2024-09-24",
+        "trough": "2025-02-28",
+        "depth": -17.3,
+        "recovery": "2025-10-20",
+        "recoveryYears": 1.1,
+        "open": false
+      },
+      {
+        "peak": "2025-10-29",
+        "trough": "2026-03-30",
+        "depth": -14.1,
+        "recovery": "2026-07-31",
+        "recoveryYears": 0.8,
+        "open": false
+      },
+      {
+        "peak": "2013-05-17",
+        "trough": "2013-08-28",
+        "depth": -14,
+        "recovery": "2013-10-29",
+        "recoveryYears": 0.5,
+        "open": false
+      },
+      {
+        "peak": "2018-08-28",
+        "trough": "2018-10-26",
+        "depth": -13.7,
+        "recovery": "2019-05-27",
+        "recoveryYears": 0.7,
+        "open": false
+      },
+      {
+        "peak": "2019-06-03",
+        "trough": "2019-08-22",
+        "depth": -9.6,
+        "recovery": "2019-10-29",
+        "recoveryYears": 0.4,
+        "open": false
+      },
+      {
+        "peak": "2018-01-23",
+        "trough": "2018-03-23",
+        "depth": -8.9,
+        "recovery": "2018-07-31",
+        "recoveryYears": 0.5,
+        "open": false
+      },
+      {
+        "peak": "2026-08-31",
+        "trough": "2026-10-23",
+        "depth": -8.6,
+        "recovery": "2026-11-09",
+        "recoveryYears": 0.2,
+        "open": false
+      },
+      {
+        "peak": "2013-01-15",
+        "trough": "2013-04-09",
+        "depth": -8.3,
+        "recovery": "2013-05-15",
+        "recoveryYears": 0.3,
+        "open": false
+      },
+      {
+        "peak": "2021-10-18",
+        "trough": "2021-12-20",
+        "depth": -8.2,
+        "recovery": "2022-01-17",
+        "recoveryYears": 0.2,
+        "open": false
+      }
+    ],
+    "drawdownCount8": 12,
+    "drawdownCount20": 2,
+    "rolling3": {
+      "n": 2695,
+      "median": 13.5,
+      "worst": -5.29,
+      "best": 33.4,
+      "negativeShare": 1.224
+    },
+    "rolling5": {
+      "n": 2203,
+      "median": 13.95,
+      "worst": -2.66,
+      "best": 29.26,
+      "negativeShare": 0.681
+    },
+    "ret2026": 9.4,
+    "riskNote": "Flexi-cap fund — deepest fall −35.4% in 2020 (0.6-year recovery); score 2.5."
+  }
+]

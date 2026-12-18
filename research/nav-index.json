@@ -1,0 +1,434 @@
+[
+  {
+    "code": 147704,
+    "name": "Motilal Oswal Large & Midcap",
+    "file": "nav/147704.csv",
+    "rows": 1766,
+    "first": "2019-10-22",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 122639,
+    "name": "Parag Parikh Flexi Cap",
+    "file": "nav/122639.csv",
+    "rows": 3335,
+    "first": "2013-05-28",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 119783,
+    "name": "SBI Healthcare Opportunities",
+    "file": "nav/119783.csv",
+    "rows": 3444,
+    "first": "2013-01-02",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 118763,
+    "name": "Nippon India Power & Infra",
+    "file": "nav/118763.csv",
+    "rows": 3435,
+    "first": "2013-01-02",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 120403,
+    "name": "Invesco India Mid Cap",
+    "file": "nav/120403.csv",
+    "rows": 3435,
+    "first": "2013-01-02",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 118989,
+    "name": "HDFC Mid Cap",
+    "file": "nav/118989.csv",
+    "rows": 3436,
+    "first": "2013-01-01",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 151379,
+    "name": "ITI Flexi Cap",
+    "file": "nav/151379.csv",
+    "rows": 937,
+    "first": "2023-02-22",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 118955,
+    "name": "HDFC Flexi Cap",
+    "file": "nav/118955.csv",
+    "rows": 3436,
+    "first": "2013-01-01",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 152082,
+    "name": "HDFC Pharma & Healthcare",
+    "file": "nav/152082.csv",
+    "rows": 789,
+    "first": "2023-10-04",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 152214,
+    "name": "Kotak Healthcare",
+    "file": "nav/152214.csv",
+    "rows": 739,
+    "first": "2023-12-18",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 120621,
+    "name": "ICICI Prudential Infrastructure",
+    "file": "nav/120621.csv",
+    "rows": 3435,
+    "first": "2013-01-02",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 119364,
+    "name": "Bank of India Mfg & Infra",
+    "file": "nav/119364.csv",
+    "rows": 3435,
+    "first": "2013-01-02",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 120392,
+    "name": "Invesco India Large Cap",
+    "file": "nav/120392.csv",
+    "rows": 3435,
+    "first": "2013-01-02",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 118479,
+    "name": "Bandhan Large Cap",
+    "file": "nav/118479.csv",
+    "rows": 3445,
+    "first": "2013-01-02",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 119598,
+    "name": "SBI Large Cap",
+    "file": "nav/119598.csv",
+    "rows": 3445,
+    "first": "2013-01-02",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 118632,
+    "name": "Nippon India Large Cap",
+    "file": "nav/118632.csv",
+    "rows": 3435,
+    "first": "2013-01-02",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 119160,
+    "name": "Tata Large Cap",
+    "file": "nav/119160.csv",
+    "rows": 3435,
+    "first": "2013-01-02",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 150187,
+    "name": "Baroda BNP Paribas Large Cap",
+    "file": "nav/150187.csv",
+    "rows": 1173,
+    "first": "2022-03-14",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 120152,
+    "name": "Kotak Large Cap",
+    "file": "nav/120152.csv",
+    "rows": 3434,
+    "first": "2013-01-02",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 120586,
+    "name": "ICICI Prudential Large Cap",
+    "file": "nav/120586.csv",
+    "rows": 3435,
+    "first": "2013-01-02",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 120030,
+    "name": "HSBC Large Cap",
+    "file": "nav/120030.csv",
+    "rows": 3435,
+    "first": "2013-01-02",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 118617,
+    "name": "Edelweiss Large Cap",
+    "file": "nav/118617.csv",
+    "rows": 3432,
+    "first": "2013-01-08",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 118419,
+    "name": "Bandhan Large & Mid Cap",
+    "file": "nav/118419.csv",
+    "rows": 3445,
+    "first": "2013-01-02",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 120826,
+    "name": "Quant Large & Mid Cap",
+    "file": "nav/120826.csv",
+    "rows": 3437,
+    "first": "2013-01-07",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 140175,
+    "name": "Edelweiss Large & Mid Cap",
+    "file": "nav/140175.csv",
+    "rows": 2481,
+    "first": "2016-11-28",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 120596,
+    "name": "ICICI Prudential Large & Mid Cap",
+    "file": "nav/120596.csv",
+    "rows": 3435,
+    "first": "2013-01-02",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 120158,
+    "name": "Kotak Large & Mid Cap",
+    "file": "nav/120158.csv",
+    "rows": 3434,
+    "first": "2013-01-02",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 120843,
+    "name": "Quant Flexi Cap",
+    "file": "nav/120843.csv",
+    "rows": 3438,
+    "first": "2013-01-07",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 120564,
+    "name": "Aditya Birla Sun Life Flexi Cap",
+    "file": "nav/120564.csv",
+    "rows": 3434,
+    "first": "2013-01-02",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 120046,
+    "name": "HSBC Flexi Cap",
+    "file": "nav/120046.csv",
+    "rows": 3435,
+    "first": "2013-01-02",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 140353,
+    "name": "Edelweiss Flexi Cap",
+    "file": "nav/140353.csv",
+    "rows": 2481,
+    "first": "2016-11-28",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 120166,
+    "name": "Kotak Flexi Cap",
+    "file": "nav/120166.csv",
+    "rows": 3432,
+    "first": "2013-01-04",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 119292,
+    "name": "Union Flexi Cap",
+    "file": "nav/119292.csv",
+    "rows": 3434,
+    "first": "2013-01-02",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 120492,
+    "name": "JM Flexi Cap",
+    "file": "nav/120492.csv",
+    "rows": 3435,
+    "first": "2013-01-02",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 147183,
+    "name": "ITI Multi Cap",
+    "file": "nav/147183.csv",
+    "rows": 1870,
+    "first": "2019-05-16",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 141226,
+    "name": "Mahindra Manulife Multi Cap",
+    "file": "nav/141226.csv",
+    "rows": 2363,
+    "first": "2017-05-18",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 120599,
+    "name": "ICICI Prudential Multi Cap",
+    "file": "nav/120599.csv",
+    "rows": 3435,
+    "first": "2013-01-02",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 148921,
+    "name": "Aditya Birla Sun Life Multi-Cap",
+    "file": "nav/148921.csv",
+    "rows": 1383,
+    "first": "2021-05-10",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 118650,
+    "name": "Nippon India Multi Cap",
+    "file": "nav/118650.csv",
+    "rows": 3435,
+    "first": "2013-01-02",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 119354,
+    "name": "Baroda BNP Paribas Multi Cap",
+    "file": "nav/119354.csv",
+    "rows": 3435,
+    "first": "2013-01-02",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 119727,
+    "name": "SBI Focused",
+    "file": "nav/119727.csv",
+    "rows": 3443,
+    "first": "2013-01-02",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 120722,
+    "name": "ICICI Prudential Focused",
+    "file": "nav/120722.csv",
+    "rows": 3429,
+    "first": "2013-01-10",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 118950,
+    "name": "HDFC Focused",
+    "file": "nav/118950.csv",
+    "rows": 3436,
+    "first": "2013-01-01",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 118421,
+    "name": "Bandhan Focused",
+    "file": "nav/118421.csv",
+    "rows": 3445,
+    "first": "2013-01-02",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 120834,
+    "name": "Quant Focused",
+    "file": "nav/120834.csv",
+    "rows": 3439,
+    "first": "2013-01-07",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 118692,
+    "name": "Nippon India Focused",
+    "file": "nav/118692.csv",
+    "rows": 3435,
+    "first": "2013-01-02",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 151036,
+    "name": "HSBC Midcap",
+    "file": "nav/151036.csv",
+    "rows": 999,
+    "first": "2022-11-28",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 140228,
+    "name": "Edelweiss Mid Cap",
+    "file": "nav/140228.csv",
+    "rows": 2481,
+    "first": "2016-11-28",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 118668,
+    "name": "Nippon India Growth Mid Cap",
+    "file": "nav/118668.csv",
+    "rows": 3435,
+    "first": "2013-01-02",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 119775,
+    "name": "Kotak Mid Cap",
+    "file": "nav/119775.csv",
+    "rows": 3433,
+    "first": "2013-01-03",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 120357,
+    "name": "Invesco India Large & Mid Cap",
+    "file": "nav/120357.csv",
+    "rows": 3435,
+    "first": "2013-01-02",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 152135,
+    "name": "Helios Flexi Cap",
+    "file": "nav/152135.csv",
+    "rows": 762,
+    "first": "2023-11-15",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 152564,
+    "name": "Tata Nifty MidSmall Healthcare Index",
+    "file": "nav/152564.csv",
+    "rows": 650,
+    "first": "2024-04-30",
+    "latest": "2026-12-17"
+  },
+  {
+    "code": 153484,
+    "name": "Motilal Oswal Infrastructure",
+    "file": "nav/153484.csv",
+    "rows": 392,
+    "first": "2025-05-19",
+    "latest": "2026-12-17"
+  }
+]
