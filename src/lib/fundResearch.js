@@ -186,6 +186,7 @@ export function analyzeFund(input) {
           downDays: daysBetween(peak.iso, trough.iso),
           recovery: r.iso,
           recoveryDays: daysBetween(peak.iso, r.iso),
+          recoverFromLowDays: daysBetween(trough.iso, r.iso),
           gainFromLow: (r.nav / trough.nav - 1) * 100,
         })
         inDd = false
@@ -206,6 +207,7 @@ export function analyzeFund(input) {
       downDays: daysBetween(peak.iso, trough.iso),
       recovery: null,
       recoveryDays: null,
+      recoverFromLowDays: null,
       gainFromLow: null,
       gainFromLowToDate: (latest.nav / trough.nav - 1) * 100,
       offPeakNow: (latest.nav / peak.nav - 1) * 100,
@@ -213,6 +215,29 @@ export function analyzeFund(input) {
   }
   const majorDrawdowns = episodes.filter((e) => e.depth <= -8).sort((a, b) => a.depth - b.depth)
   const currentEpisode = episodes.find((e) => !e.recovery) || null
+
+  // How often falls happen and how long recovery takes, in days.
+  const recoveredDowndowns = majorDrawdowns.filter((e) => e.recovery)
+  const avgOf = (vals) => (vals.length ? vals.reduce((s, v) => s + v, 0) / vals.length : null)
+  const medianOf = (vals) => {
+    if (!vals.length) return null
+    const s = [...vals].sort((a, b) => a - b)
+    const mid = s.length >> 1
+    return s.length % 2 ? s[mid] : (s[mid - 1] + s[mid]) / 2
+  }
+  const drawdownSummary = {
+    total: majorDrawdowns.length,
+    count20: majorDrawdowns.filter((e) => e.depth <= -20).length,
+    count30: majorDrawdowns.filter((e) => e.depth <= -30).length,
+    recovered: recoveredDowndowns.length,
+    ongoing: majorDrawdowns.length - recoveredDowndowns.length,
+    avgDownDays: avgOf(majorDrawdowns.map((e) => e.downDays)),
+    medianDownDays: medianOf(majorDrawdowns.map((e) => e.downDays)),
+    avgFromLowDays: avgOf(recoveredDowndowns.map((e) => e.recoverFromLowDays)),
+    medianFromLowDays: medianOf(recoveredDowndowns.map((e) => e.recoverFromLowDays)),
+    avgFromPeakDays: avgOf(recoveredDowndowns.map((e) => e.recoveryDays)),
+    medianFromPeakDays: medianOf(recoveredDowndowns.map((e) => e.recoveryDays)),
+  }
 
   // Calendar-year returns.
   const calendarReturns = []
@@ -273,6 +298,7 @@ export function analyzeFund(input) {
     ddMonthly,
     episodes,
     majorDrawdowns,
+    drawdownSummary,
     currentEpisode,
     calendarReturns,
     bucketStats,

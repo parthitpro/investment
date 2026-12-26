@@ -931,6 +931,7 @@ export default function Research() {
   }))
 
   const deepest = report.majorDrawdowns[0]
+  const dd = report.drawdownSummary
   const deepFalls = report.majorDrawdowns.filter((e) => e.depth <= -30)
   const deepFallsRecovered = deepFalls.filter((e) => e.recovery).length
   const twentyPlus = report.majorDrawdowns.filter((e) => e.depth <= -20).length
@@ -1256,19 +1257,43 @@ export default function Research() {
 
       <div className="grid gap-4 lg:grid-cols-2">
         <Card>
-          <CardTitle>Major drawdowns (≥8%) — peak → trough → recovery</CardTitle>
+          <CardTitle>Major drawdowns (≥8%) — how many times, and how long recovery took</CardTitle>
           <p className="mt-1 text-xs text-[var(--muted)]">
-            {report.majorDrawdowns.length} falls of 8% or more since {report.firstIso.slice(0, 4)}. The shaded row is still underwater.
+            {dd.total} falls of 8% or more since {report.firstIso.slice(0, 4)} ({dd.count20} were 20%+, {dd.count30} were 30%+).{' '}
+            {dd.recovered} fully recovered{dd.ongoing > 0 ? `, ${dd.ongoing} still underwater` : ''}. All times in days.
           </p>
+          <div className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-4">
+            <div className="rounded-lg border border-[var(--border)] bg-[var(--surface-2)] p-2">
+              <div className="text-[10px] uppercase tracking-wider text-[var(--muted)]">Falls ≥8%</div>
+              <div className="text-lg font-bold tabular">{dd.total}×</div>
+              <div className="text-[10px] text-[var(--muted)]">{dd.count20} fell 20%+ · {dd.count30} fell 30%+</div>
+            </div>
+            <div className="rounded-lg border border-[var(--border)] bg-[var(--surface-2)] p-2">
+              <div className="text-[10px] uppercase tracking-wider text-[var(--muted)]">Avg recovery from bottom</div>
+              <div className="text-lg font-bold tabular">{dd.avgFromLowDays != null ? `${Math.round(dd.avgFromLowDays)}d` : '—'}</div>
+              <div className="text-[10px] text-[var(--muted)]">median {dd.medianFromLowDays != null ? `${Math.round(dd.medianFromLowDays)}d` : '—'} · {dd.recovered} recovered</div>
+            </div>
+            <div className="rounded-lg border border-[var(--border)] bg-[var(--surface-2)] p-2">
+              <div className="text-[10px] uppercase tracking-wider text-[var(--muted)]">Avg peak → new high</div>
+              <div className="text-lg font-bold tabular">{dd.avgFromPeakDays != null ? `${Math.round(dd.avgFromPeakDays)}d` : '—'}</div>
+              <div className="text-[10px] text-[var(--muted)]">median {dd.medianFromPeakDays != null ? `${Math.round(dd.medianFromPeakDays)}d` : '—'}</div>
+            </div>
+            <div className="rounded-lg border border-[var(--border)] bg-[var(--surface-2)] p-2">
+              <div className="text-[10px] uppercase tracking-wider text-[var(--muted)]">Avg fall (peak → bottom)</div>
+              <div className="text-lg font-bold tabular">{dd.avgDownDays != null ? `${Math.round(dd.avgDownDays)}d` : '—'}</div>
+              <div className="text-[10px] text-[var(--muted)]">median {dd.medianDownDays != null ? `${Math.round(dd.medianDownDays)}d` : '—'}</div>
+            </div>
+          </div>
           <div className="mt-3 max-h-[380px] overflow-auto">
-            <table className="w-full min-w-[560px] text-xs tabular">
+            <table className="w-full min-w-[700px] text-xs tabular">
               <thead className="sticky top-0 bg-[var(--surface)] text-[10px] uppercase text-[var(--muted)]">
                 <tr className="border-b border-[var(--border)]">
                   <th className="py-2 text-left">Peak</th>
                   <th className="py-2 text-left">Trough</th>
                   <th className="py-2 text-right">Fall</th>
-                  <th className="py-2 text-right">Down</th>
+                  <th className="py-2 text-right">Down (days)</th>
                   <th className="py-2 pl-3 text-left">Back to peak</th>
+                  <th className="py-2 pl-3 text-left">Recovery (days)</th>
                   <th className="py-2 text-right">Off low</th>
                 </tr>
               </thead>
@@ -1278,11 +1303,14 @@ export default function Research() {
                     <td className="whitespace-nowrap py-2">{shortDate(e.peak)}</td>
                     <td className="whitespace-nowrap py-2">{shortDate(e.trough)}</td>
                     <td className="py-2 text-right font-bold text-red-500">{e.depth.toFixed(1)}%</td>
-                    <td className="py-2 text-right">{e.downDays}d</td>
+                    <td className="py-2 text-right">{e.downDays.toLocaleString('en-IN')}d</td>
+                    <td className="whitespace-nowrap py-2 pl-3">
+                      {e.recovery ? shortDate(e.recovery) : <Badge>not yet</Badge>}
+                    </td>
                     <td className="whitespace-nowrap py-2 pl-3">
                       {e.recovery
-                        ? <>{shortDate(e.recovery)} <span className="text-[var(--muted)]">· {(e.recoveryDays / 365.25).toFixed(1)} yrs</span></>
-                        : <Badge>not yet</Badge>}
+                        ? <><strong>{e.recoverFromLowDays.toLocaleString('en-IN')}d</strong> <span className="text-[var(--muted)]">from bottom · {e.recoveryDays.toLocaleString('en-IN')}d from peak</span></>
+                        : <span className="text-[var(--muted)]">—</span>}
                     </td>
                     <td className="py-2 text-right font-semibold text-[var(--growth)]">
                       {e.gainFromLow != null ? `+${e.gainFromLow.toFixed(0)}%` : `+${e.gainFromLowToDate.toFixed(1)}%*`}
@@ -1293,7 +1321,7 @@ export default function Research() {
             </table>
           </div>
           <p className="mt-2 text-[11px] text-[var(--muted)]">
-            * Ongoing fall: gain from the trough to today. “Off low” is measured from the trough to the day the old peak was reclaimed (or today).
+            * Ongoing fall: gain from the trough to today. “Down” = peak to bottom; “from bottom” = trough to the day the old peak was reclaimed; “from peak” = peak to old peak reclaimed (down + recovery). “Off low” is measured from the trough to that day (or today).
           </p>
         </Card>
 
@@ -1435,7 +1463,7 @@ export default function Research() {
                   {deepFalls.length} of {report.majorDrawdowns.length} major falls went deeper than 30%
                   {deepFallsRecovered === deepFalls.length ? ' and every one fully recovered' : ''} — the deepest was{' '}
                   <strong>{deepest.depth.toFixed(1)}%</strong>, returning <strong>+{deepest.gainFromLow.toFixed(0)}%</strong> off the low
-                  {deepest.recovery ? ` in ${(deepest.recoveryDays / 365.25).toFixed(1)} years from peak to new high` : ''}.
+                  {deepest.recovery ? ` in ${deepest.recoveryDays.toLocaleString('en-IN')} days from peak to new high (${deepest.recoverFromLowDays.toLocaleString('en-IN')} days from the bottom).` : ' and is still underwater.'}
                 </Bullet>
               )}
               {isDebt && (
@@ -1447,7 +1475,7 @@ export default function Research() {
               {deepest && twentyPlus === 0 && !isDebt && (
                 <Bullet>
                   No 20%+ fall in this history — the deepest was <strong>{deepest.depth.toFixed(1)}%</strong>
-                  {deepest.recovery ? ` and it recovered to its old peak in ${(deepest.recoveryDays / 365.25).toFixed(1)} years.` : ' and is still underwater.'}
+                  {deepest.recovery ? ` and it recovered to its old peak in ${deepest.recoverFromLowDays.toLocaleString('en-IN')} days from the bottom (${deepest.recoveryDays.toLocaleString('en-IN')} days from peak).` : ' and is still underwater.'}
                 </Bullet>
               )}
               {!isDebt && best3y && (
@@ -1494,7 +1522,7 @@ export default function Research() {
                   <>
                     <strong>{twentyPlus} fall{twentyPlus === 1 ? '' : 's'} exceeded 20%</strong>
                     {deepest?.recovery
-                      ? `, and the deepest took ${(deepest.recoveryDays / 365.25).toFixed(1)} years just to get back to its old peak.`
+                      ? `, and the deepest took ${deepest.recoveryDays.toLocaleString('en-IN')} days from peak (${deepest.recoverFromLowDays.toLocaleString('en-IN')} days from the bottom) to get back to its old peak.`
                       : '.'}
                   </>
                 ) : (

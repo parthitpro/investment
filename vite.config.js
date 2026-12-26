@@ -34,6 +34,6 @@ export default defineConfig({
       },
     },
   },
-  server: { proxy: mfapiProxy },
-  preview: { proxy: mfapiProxy },
+  server: { port: 3000, proxy: mfapiProxy },
+  preview: { port: 3000, proxy: mfapiProxy },
 })
