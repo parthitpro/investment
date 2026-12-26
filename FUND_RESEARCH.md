@@ -3,7 +3,7 @@
 > Kept for later reference. Reusable for rebalancing, next-investment decisions, and future app features.
 > Source: **mfapi.in** (free Indian MF NAV API) — live queries made on 27 Nov 2026; NAVs as of **26-11-2026**.
 > Educational screen only — **not financial advice**.
-> Machine-readable archive of all 54 funds (metrics, drawdowns, entry stats, cleaned daily NAV CSVs, rebuild script): [`research/README.md`](research/README.md) — saved 18 Dec 2026, NAVs to **17-12-2026**.
+> Machine-readable archive of all 54 funds (metrics, drawdowns, entry stats, cleaned daily NAV CSVs, rebuild script): [`research/README.md`](research/README.md) — saved 18 Dec 2026, refreshed 27 Dec 2026 with NAVs to **24-12-2026**.
 
 ---
 
@@ -140,7 +140,7 @@ The **🔬 Research** tab has the full Nippon-style report for your **4 owned fu
 
 Deep links: `?tab=research&fund=<fund key or scheme code>` (owned keys `MOSL`, `PPF`, `SBIH`, `NIP`).
 
-**Picker card colour = invest-now view** (snapshot 17 Dec 2026):
+**Picker card colour = invest-now view** (snapshot 24 Dec 2026):
 - **Card tint** = 55% quality score + 45% historical forward outcome from today's drawdown zone (70% 1Y win rate + 30% median 1Y return). Green = favourable, red = weaker; darker = stronger signal. Funds with <5y history are shaded toward neutral (confidence factor).
 - **Score pill** = quality score alone: `5Y CAGR − 0.35×|maxDD| − 0.20×volatility` (from `BETTER_FUNDS` for alternatives, `BENCHMARKS` for owned funds, batch tables for Batch 1–3, §12 for runner-ups); green above the median of the 54 shown funds (5.0), red below.
 - **Entry now pill** = today's fall from all-time high and the historical 1Y win rate for that drawdown zone (hover for 3Y and median returns).
@@ -181,7 +181,7 @@ Naming notes from the fetch: Kotak Flexicap → Kotak Flexi Cap; ICICI Prudentia
 
 ## 9. Batch 1 results — Large Cap + Large & Mid Cap (ran 18 Dec 2026)
 
-Scores use the same screen basis as §2: 5-year window ending **26 Nov 2026**, `score = CAGR5 − 0.35×|maxDD| − 0.20×sd` (sd = std dev of 12-month rolling returns from month-end NAVs). All 15 added to the Research tab under **Long-Term Core**; entry stats in the picker snapshot are as of **17 Dec 2026**.
+Scores use the same screen basis as §2: 5-year window ending **26 Nov 2026**, `score = CAGR5 − 0.35×|maxDD| − 0.20×sd` (sd = std dev of 12-month rolling returns from month-end NAVs). All 15 added to the Research tab under **Long-Term Core**; entry stats in the picker snapshot are as of **24 Dec 2026**.
 
 | # | Fund | Code | Category | 5Y CAGR | Max DD | SD | Score |
 |---:|---|---:|---|---:|---:|---:|---:|
@@ -210,7 +210,7 @@ Notes:
 
 ## 10. Batch 2 results — Flexi Cap + Multi Cap (ran 18 Dec 2026)
 
-Scores use the same screen basis as §2: 5-year window ending **26 Nov 2026**, `score = CAGR5 − 0.35×|maxDD| − 0.20×sd` (sd = std dev of 12-month rolling returns from month-end NAVs). All 13 added to the Research tab under **All-Cap Core**; entry stats in the picker snapshot are as of **17 Dec 2026**.
+Scores use the same screen basis as §2: 5-year window ending **26 Nov 2026**, `score = CAGR5 − 0.35×|maxDD| − 0.20×sd` (sd = std dev of 12-month rolling returns from month-end NAVs). All 13 added to the Research tab under **All-Cap Core**; entry stats in the picker snapshot are as of **24 Dec 2026**.
 
 | # | Fund | Code | Category | 5Y CAGR | Max DD | SD | Score |
 |---:|---|---:|---|---:|---:|---:|---:|
@@ -237,7 +237,7 @@ Notes:
 
 ## 11. Batch 3 results — Focused + Mid Cap (ran 18 Dec 2026)
 
-Scores use the same screen basis as §2: 5-year window ending **26 Nov 2026**, `score = CAGR5 − 0.35×|maxDD| − 0.20×sd` (sd = std dev of 12-month rolling returns from month-end NAVs). All 10 added to the Research tab under **Focused & Mid Cap**; entry stats in the picker snapshot are as of **17 Dec 2026**.
+Scores use the same screen basis as §2: 5-year window ending **26 Nov 2026**, `score = CAGR5 − 0.35×|maxDD| − 0.20×sd` (sd = std dev of 12-month rolling returns from month-end NAVs). All 10 added to the Research tab under **Focused & Mid Cap**; entry stats in the picker snapshot are as of **24 Dec 2026**.
 
 | # | Fund | Code | Category | 5Y CAGR | Max DD | SD | Score |
 |---:|---|---:|---|---:|---:|---:|---:|
@@ -261,7 +261,7 @@ Notes:
 
 ## 12. Runner-ups added — 4 funds (18 Dec 2026)
 
-These are the remaining relevant runner-ups from §4. The picker uses the original §4 published scores; CAGR / maxDD / SD below were recomputed on 18 Dec 2026 with the same 5-year basis as §2 (cutoff **26 Nov 2026**) and match closely. Entry stats in `ENTRY_SNAPSHOT` are as of **17 Dec 2026**.
+These are the remaining relevant runner-ups from §4. The picker uses the original §4 published scores; CAGR / maxDD / SD below were recomputed on 18 Dec 2026 with the same 5-year basis as §2 (cutoff **26 Nov 2026**) and match closely. Entry stats in `ENTRY_SNAPSHOT` are as of **24 Dec 2026**.
 
 | # | Fund | Code | Category | Window | CAGR | Max DD | SD | Score (published) |
 |---:|---|---:|---|---:|---:|---:|---:|---:|

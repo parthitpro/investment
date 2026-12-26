@@ -23,31 +23,31 @@
     },
     "entrySnapshot": {
       "firstIso": "2013-01-02",
-      "dd": -1.37,
+      "dd": -3.02,
       "zone": "0 to -5%",
       "y1win": 79,
       "y1med": 10.8,
       "y3win": 96,
-      "y3med": 56.2
+      "y3med": 56.1
     },
     "entryComputed": {
-      "asOf": "2026-12-17",
-      "dd": -1.37,
+      "asOf": "2026-12-24",
+      "dd": -3.02,
       "zone": "0 to -5%",
       "y1": {
-        "n": 1921,
+        "n": 1926,
         "win": 79,
         "median": 10.8
       },
       "y3": {
-        "n": 1561,
+        "n": 1566,
         "win": 96,
-        "median": 56.2
+        "median": 56.1
       }
     },
     "latest": {
-      "iso": "2026-12-17",
-      "nav": 2293.91
+      "iso": "2026-12-24",
+      "nav": 2255.63
     },
     "first": {
       "iso": "2013-01-02",
@@ -57,10 +57,10 @@
       "iso": "2026-11-30",
       "nav": 2325.88
     },
-    "days": 3434,
+    "days": 3439,
     "dataQuality": {
-      "rawRows": 3434,
-      "cleanRows": 3434,
+      "rawRows": 3439,
+      "cleanRows": 3439,
       "droppedSpikes": []
     },
     "majorDrawdowns": [
@@ -69,6 +69,9 @@
         "trough": "2020-03-23",
         "depth": -38.6,
         "recovery": "2020-11-11",
+        "downDays": 39,
+        "recoveryDays": 272,
+        "recoverFromLowDays": 233,
         "recoveryYears": 0.7,
         "open": false
       },
@@ -77,6 +80,9 @@
         "trough": "2022-06-20",
         "depth": -20,
         "recovery": "2023-06-16",
+        "downDays": 245,
+        "recoveryDays": 606,
+        "recoverFromLowDays": 361,
         "recoveryYears": 1.7,
         "open": false
       },
@@ -85,6 +91,9 @@
         "trough": "2016-02-25",
         "depth": -18.9,
         "recovery": "2016-06-30",
+        "downDays": 203,
+        "recoveryDays": 329,
+        "recoverFromLowDays": 126,
         "recoveryYears": 0.9,
         "open": false
       },
@@ -93,6 +102,9 @@
         "trough": "2013-08-21",
         "depth": -18.3,
         "recovery": "2013-11-19",
+        "downDays": 218,
+        "recoveryDays": 308,
+        "recoverFromLowDays": 90,
         "recoveryYears": 0.8,
         "open": false
       },
@@ -101,6 +113,9 @@
         "trough": "2025-03-03",
         "depth": -17,
         "recovery": "2025-10-16",
+        "downDays": 157,
+        "recoveryDays": 384,
+        "recoverFromLowDays": 227,
         "recoveryYears": 1.1,
         "open": false
       },
@@ -109,6 +124,9 @@
         "trough": "2018-10-26",
         "depth": -14.3,
         "recovery": "2019-11-07",
+        "downDays": 56,
+        "recoveryDays": 433,
+        "recoverFromLowDays": 377,
         "recoveryYears": 1.2,
         "open": false
       },
@@ -117,6 +135,9 @@
         "trough": "2026-03-31",
         "depth": -12.8,
         "recovery": "2026-07-02",
+        "downDays": 88,
+        "recoveryDays": 181,
+        "recoverFromLowDays": 93,
         "recoveryYears": 0.5,
         "open": false
       },
@@ -125,6 +146,9 @@
         "trough": "2016-12-26",
         "depth": -12,
         "recovery": "2017-02-02",
+        "downDays": 66,
+        "recoveryDays": 104,
+        "recoverFromLowDays": 38,
         "recoveryYears": 0.3,
         "open": false
       },
@@ -133,6 +157,9 @@
         "trough": "2018-03-23",
         "depth": -9.8,
         "recovery": "2018-08-27",
+        "downDays": 59,
+        "recoveryDays": 216,
+        "recoverFromLowDays": 157,
         "recoveryYears": 0.6,
         "open": false
       },
@@ -141,6 +168,9 @@
         "trough": "2015-06-11",
         "depth": -9.4,
         "recovery": "2015-07-20",
+        "downDays": 100,
+        "recoveryDays": 139,
+        "recoverFromLowDays": 39,
         "recoveryYears": 0.4,
         "open": false
       },
@@ -149,27 +179,43 @@
         "trough": "2026-10-23",
         "depth": -8.3,
         "recovery": "2026-11-09",
+        "downDays": 74,
+        "recoveryDays": 91,
+        "recoverFromLowDays": 17,
         "recoveryYears": 0.2,
         "open": false
       }
     ],
+    "drawdownSummary": {
+      "total": 11,
+      "count20": 2,
+      "count30": 1,
+      "recovered": 11,
+      "ongoing": 0,
+      "avgDownDays": 118.6,
+      "medianDownDays": 88,
+      "avgFromLowDays": 159.8,
+      "medianFromLowDays": 126,
+      "avgFromPeakDays": 278.5,
+      "medianFromPeakDays": 272
+    },
     "drawdownCount8": 11,
     "drawdownCount20": 2,
     "rolling3": {
-      "n": 2695,
-      "median": 17.03,
+      "n": 2700,
+      "median": 17.02,
       "worst": -6.61,
       "best": 36.44,
-      "negativeShare": 2.189
+      "negativeShare": 2.185
     },
     "rolling5": {
-      "n": 2203,
+      "n": 2208,
       "median": 15.73,
       "worst": 1.1,
       "best": 28.86,
       "negativeShare": 0
     },
-    "ret2026": 8,
+    "ret2026": 6.2,
     "riskNote": "Flexi-cap with deep history — deepest fall −38.6% in 2020 (0.7-year recovery); 5Y rolling windows never negative. Score 4.0."
   },
   {
@@ -196,31 +242,31 @@
     },
     "entrySnapshot": {
       "firstIso": "2021-05-10",
-      "dd": -0.72,
+      "dd": -1.9,
       "zone": "0 to -5%",
       "y1win": 87,
-      "y1med": 8.3,
+      "y1med": 8.6,
       "y3win": 100,
-      "y3med": 62.2
+      "y3med": 62
     },
     "entryComputed": {
-      "asOf": "2026-12-17",
-      "dd": -0.72,
+      "asOf": "2026-12-24",
+      "dd": -1.9,
       "zone": "0 to -5%",
       "y1": {
-        "n": 749,
+        "n": 754,
         "win": 87,
-        "median": 8.3
+        "median": 8.6
       },
       "y3": {
-        "n": 427,
+        "n": 432,
         "win": 100,
-        "median": 62.2
+        "median": 62
       }
     },
     "latest": {
-      "iso": "2026-12-17",
-      "nav": 23.54
+      "iso": "2026-12-24",
+      "nav": 23.26
     },
     "first": {
       "iso": "2021-05-10",
@@ -230,10 +276,10 @@
       "iso": "2026-11-30",
       "nav": 23.71
     },
-    "days": 1383,
+    "days": 1388,
     "dataQuality": {
-      "rawRows": 1383,
-      "cleanRows": 1383,
+      "rawRows": 1388,
+      "cleanRows": 1388,
       "droppedSpikes": []
     },
     "majorDrawdowns": [
@@ -242,6 +288,9 @@
         "trough": "2025-02-28",
         "depth": -20,
         "recovery": "2026-06-18",
+        "downDays": 157,
+        "recoveryDays": 632,
+        "recoverFromLowDays": 475,
         "recoveryYears": 1.7,
         "open": false
       },
@@ -250,6 +299,9 @@
         "trough": "2022-06-20",
         "depth": -17.2,
         "recovery": "2022-12-13",
+        "downDays": 154,
+        "recoveryDays": 330,
+        "recoverFromLowDays": 176,
         "recoveryYears": 0.9,
         "open": false
       },
@@ -258,6 +310,9 @@
         "trough": "2026-10-23",
         "depth": -10.5,
         "recovery": "2026-11-12",
+        "downDays": 53,
+        "recoveryDays": 73,
+        "recoverFromLowDays": 20,
         "recoveryYears": 0.2,
         "open": false
       },
@@ -266,6 +321,9 @@
         "trough": "2023-03-28",
         "depth": -9.7,
         "recovery": "2023-05-23",
+        "downDays": 104,
+        "recoveryDays": 160,
+        "recoverFromLowDays": 56,
         "recoveryYears": 0.4,
         "open": false
       },
@@ -274,27 +332,43 @@
         "trough": "2021-12-20",
         "depth": -8.5,
         "recovery": "2022-01-14",
+        "downDays": 40,
+        "recoveryDays": 65,
+        "recoverFromLowDays": 25,
         "recoveryYears": 0.2,
         "open": false
       }
     ],
+    "drawdownSummary": {
+      "total": 5,
+      "count20": 0,
+      "count30": 0,
+      "recovered": 5,
+      "ongoing": 0,
+      "avgDownDays": 101.6,
+      "medianDownDays": 104,
+      "avgFromLowDays": 150.4,
+      "medianFromLowDays": 56,
+      "avgFromPeakDays": 252,
+      "medianFromPeakDays": 160
+    },
     "drawdownCount8": 5,
     "drawdownCount20": 0,
     "rolling3": {
-      "n": 644,
+      "n": 649,
       "median": 17.8,
       "worst": 11.6,
       "best": 23.44,
       "negativeShare": 0
     },
     "rolling5": {
-      "n": 152,
-      "median": 14.11,
+      "n": 157,
+      "median": 14.06,
       "worst": 10.76,
       "best": 15.97,
       "negativeShare": 0
     },
-    "ret2026": 11.1,
+    "ret2026": 9.8,
     "riskNote": "History since May 2021 — full 5Y window only just available; deepest fall −20.0% (2024–25, 1.7-year recovery)."
   },
   {
@@ -321,31 +395,31 @@
     },
     "entrySnapshot": {
       "firstIso": "2013-01-02",
-      "dd": -1.45,
+      "dd": -2.76,
       "zone": "0 to -5%",
       "y1win": 76,
-      "y1med": 10.4,
+      "y1med": 10.1,
       "y3win": 94,
-      "y3med": 50.1
+      "y3med": 49.9
     },
     "entryComputed": {
-      "asOf": "2026-12-17",
-      "dd": -1.45,
+      "asOf": "2026-12-24",
+      "dd": -2.76,
       "zone": "0 to -5%",
       "y1": {
-        "n": 1704,
+        "n": 1708,
         "win": 76,
-        "median": 10.4
+        "median": 10.1
       },
       "y3": {
-        "n": 1407,
+        "n": 1412,
         "win": 94,
-        "median": 50.1
+        "median": 49.9
       }
     },
     "latest": {
-      "iso": "2026-12-17",
-      "nav": 344.2603
+      "iso": "2026-12-24",
+      "nav": 339.683
     },
     "first": {
       "iso": "2013-01-02",
@@ -355,10 +429,10 @@
       "iso": "2026-11-30",
       "nav": 349.3411
     },
-    "days": 3435,
+    "days": 3440,
     "dataQuality": {
-      "rawRows": 3435,
-      "cleanRows": 3435,
+      "rawRows": 3440,
+      "cleanRows": 3440,
       "droppedSpikes": []
     },
     "majorDrawdowns": [
@@ -367,6 +441,9 @@
         "trough": "2020-03-23",
         "depth": -34.3,
         "recovery": "2020-11-06",
+        "downDays": 33,
+        "recoveryDays": 261,
+        "recoverFromLowDays": 228,
         "recoveryYears": 0.7,
         "open": false
       },
@@ -375,6 +452,9 @@
         "trough": "2022-06-20",
         "depth": -21.5,
         "recovery": "2023-06-05",
+        "downDays": 245,
+        "recoveryDays": 595,
+        "recoverFromLowDays": 350,
         "recoveryYears": 1.6,
         "open": false
       },
@@ -383,6 +463,9 @@
         "trough": "2016-02-12",
         "depth": -21,
         "recovery": "2016-08-18",
+        "downDays": 346,
+        "recoveryDays": 534,
+        "recoverFromLowDays": 188,
         "recoveryYears": 1.5,
         "open": false
       },
@@ -391,6 +474,9 @@
         "trough": "2025-02-28",
         "depth": -19.4,
         "recovery": "2026-08-03",
+        "downDays": 79,
+        "recoveryDays": 600,
+        "recoverFromLowDays": 521,
         "recoveryYears": 1.6,
         "open": false
       },
@@ -399,6 +485,9 @@
         "trough": "2018-10-26",
         "depth": -18.6,
         "recovery": "2020-02-07",
+        "downDays": 276,
+        "recoveryDays": 745,
+        "recoverFromLowDays": 469,
         "recoveryYears": 2,
         "open": false
       },
@@ -407,6 +496,9 @@
         "trough": "2013-08-28",
         "depth": -16.8,
         "recovery": "2013-12-09",
+        "downDays": 219,
+        "recoveryDays": 322,
+        "recoverFromLowDays": 103,
         "recoveryYears": 0.9,
         "open": false
       },
@@ -415,6 +507,9 @@
         "trough": "2016-12-26",
         "depth": -14.2,
         "recovery": "2017-02-20",
+        "downDays": 109,
+        "recoveryDays": 165,
+        "recoverFromLowDays": 56,
         "recoveryYears": 0.5,
         "open": false
       },
@@ -423,27 +518,43 @@
         "trough": "2026-10-23",
         "depth": -10.9,
         "recovery": "2026-11-12",
+        "downDays": 71,
+        "recoveryDays": 91,
+        "recoverFromLowDays": 20,
         "recoveryYears": 0.2,
         "open": false
       }
     ],
+    "drawdownSummary": {
+      "total": 8,
+      "count20": 3,
+      "count30": 1,
+      "recovered": 8,
+      "ongoing": 0,
+      "avgDownDays": 172.3,
+      "medianDownDays": 164,
+      "avgFromLowDays": 241.9,
+      "medianFromLowDays": 208,
+      "avgFromPeakDays": 414.1,
+      "medianFromPeakDays": 428
+    },
     "drawdownCount8": 8,
     "drawdownCount20": 3,
     "rolling3": {
-      "n": 2696,
-      "median": 16.69,
+      "n": 2701,
+      "median": 16.68,
       "worst": -6.71,
       "best": 34.93,
-      "negativeShare": 3.19
+      "negativeShare": 3.184
     },
     "rolling5": {
-      "n": 2203,
-      "median": 15.13,
+      "n": 2208,
+      "median": 15.11,
       "worst": -1.92,
       "best": 32.27,
-      "negativeShare": 0.318
+      "negativeShare": 0.317
     },
-    "ret2026": 5.9,
+    "ret2026": 4.5,
     "riskNote": "Three 20%+ falls — deepest −34.3% in 2020 (0.7-year recovery); score 2.6."
   },
   {
@@ -470,31 +581,31 @@
     },
     "entrySnapshot": {
       "firstIso": "2016-11-28",
-      "dd": -1.14,
+      "dd": -2.65,
       "zone": "0 to -5%",
       "y1win": 80,
-      "y1med": 11.3,
+      "y1med": 11.2,
       "y3win": 98,
-      "y3med": 59.6
+      "y3med": 59.5
     },
     "entryComputed": {
-      "asOf": "2026-12-17",
-      "dd": -1.14,
+      "asOf": "2026-12-24",
+      "dd": -2.65,
       "zone": "0 to -5%",
       "y1": {
-        "n": 1454,
+        "n": 1459,
         "win": 80,
-        "median": 11.3
+        "median": 11.2
       },
       "y3": {
-        "n": 1159,
+        "n": 1164,
         "win": 98,
-        "median": 59.6
+        "median": 59.5
       }
     },
     "latest": {
-      "iso": "2026-12-17",
-      "nav": 47.865
+      "iso": "2026-12-24",
+      "nav": 47.135
     },
     "first": {
       "iso": "2016-11-28",
@@ -504,10 +615,10 @@
       "iso": "2026-11-30",
       "nav": 48.417
     },
-    "days": 2481,
+    "days": 2486,
     "dataQuality": {
-      "rawRows": 2481,
-      "cleanRows": 2481,
+      "rawRows": 2486,
+      "cleanRows": 2486,
       "droppedSpikes": []
     },
     "majorDrawdowns": [
@@ -516,6 +627,9 @@
         "trough": "2020-03-23",
         "depth": -36.1,
         "recovery": "2020-11-09",
+        "downDays": 39,
+        "recoveryDays": 270,
+        "recoverFromLowDays": 231,
         "recoveryYears": 0.7,
         "open": false
       },
@@ -524,6 +638,9 @@
         "trough": "2025-02-28",
         "depth": -19,
         "recovery": "2026-01-01",
+        "downDays": 155,
+        "recoveryDays": 462,
+        "recoverFromLowDays": 307,
         "recoveryYears": 1.3,
         "open": false
       },
@@ -532,6 +649,9 @@
         "trough": "2022-06-20",
         "depth": -17.9,
         "recovery": "2022-09-13",
+        "downDays": 154,
+        "recoveryDays": 239,
+        "recoverFromLowDays": 85,
         "recoveryYears": 0.7,
         "open": false
       },
@@ -540,6 +660,9 @@
         "trough": "2018-10-26",
         "depth": -14.4,
         "recovery": "2019-05-24",
+        "downDays": 59,
+        "recoveryDays": 269,
+        "recoverFromLowDays": 210,
         "recoveryYears": 0.7,
         "open": false
       },
@@ -548,6 +671,9 @@
         "trough": "2026-03-23",
         "depth": -13.5,
         "recovery": "2026-11-11",
+        "downDays": 80,
+        "recoveryDays": 313,
+        "recoverFromLowDays": 233,
         "recoveryYears": 0.9,
         "open": false
       },
@@ -556,6 +682,9 @@
         "trough": "2019-08-22",
         "depth": -10.6,
         "recovery": "2019-12-18",
+        "downDays": 80,
+        "recoveryDays": 198,
+        "recoverFromLowDays": 118,
         "recoveryYears": 0.5,
         "open": false
       },
@@ -564,6 +693,9 @@
         "trough": "2018-03-23",
         "depth": -9.3,
         "recovery": "2018-08-27",
+        "downDays": 59,
+        "recoveryDays": 216,
+        "recoverFromLowDays": 157,
         "recoveryYears": 0.6,
         "open": false
       },
@@ -572,27 +704,43 @@
         "trough": "2023-03-28",
         "depth": -8.1,
         "recovery": "2023-05-22",
+        "downDays": 117,
+        "recoveryDays": 172,
+        "recoverFromLowDays": 55,
         "recoveryYears": 0.5,
         "open": false
       }
     ],
+    "drawdownSummary": {
+      "total": 8,
+      "count20": 1,
+      "count30": 1,
+      "recovered": 8,
+      "ongoing": 0,
+      "avgDownDays": 92.9,
+      "medianDownDays": 80,
+      "avgFromLowDays": 174.5,
+      "medianFromLowDays": 183.5,
+      "avgFromPeakDays": 267.4,
+      "medianFromPeakDays": 254
+    },
     "drawdownCount8": 8,
     "drawdownCount20": 1,
     "rolling3": {
-      "n": 1741,
-      "median": 18.9,
+      "n": 1746,
+      "median": 18.86,
       "worst": -2.85,
       "best": 33.48,
-      "negativeShare": 1.493
+      "negativeShare": 1.489
     },
     "rolling5": {
-      "n": 1249,
-      "median": 17.19,
+      "n": 1254,
+      "median": 17.13,
       "worst": 10.54,
       "best": 31.07,
       "negativeShare": 0
     },
-    "ret2026": 3.1,
+    "ret2026": 1.5,
     "riskNote": "History since Nov 2016 — deepest fall −36.1% in 2020 (0.7-year recovery); 5Y rolling windows all positive. Score 4.3."
   },
   {
@@ -619,31 +767,31 @@
     },
     "entrySnapshot": {
       "firstIso": "2013-01-02",
-      "dd": -0.58,
+      "dd": -2.22,
       "zone": "0 to -5%",
       "y1win": 77,
-      "y1med": 9.6,
+      "y1med": 9.5,
       "y3win": 91,
       "y3med": 51.5
     },
     "entryComputed": {
-      "asOf": "2026-12-17",
-      "dd": -0.58,
+      "asOf": "2026-12-24",
+      "dd": -2.22,
       "zone": "0 to -5%",
       "y1": {
-        "n": 1634,
+        "n": 1639,
         "win": 77,
-        "median": 9.6
+        "median": 9.5
       },
       "y3": {
-        "n": 1287,
+        "n": 1292,
         "win": 91,
         "median": 51.5
       }
     },
     "latest": {
-      "iso": "2026-12-17",
-      "nav": 272.8086
+      "iso": "2026-12-24",
+      "nav": 268.3216
     },
     "first": {
       "iso": "2013-01-02",
@@ -653,10 +801,10 @@
       "iso": "2026-12-09",
       "nav": 274.413
     },
-    "days": 3435,
+    "days": 3440,
     "dataQuality": {
-      "rawRows": 3435,
-      "cleanRows": 3435,
+      "rawRows": 3440,
+      "cleanRows": 3440,
       "droppedSpikes": []
     },
     "majorDrawdowns": [
@@ -665,6 +813,9 @@
         "trough": "2020-03-23",
         "depth": -39.8,
         "recovery": "2020-11-17",
+        "downDays": 790,
+        "recoveryDays": 1029,
+        "recoverFromLowDays": 239,
         "recoveryYears": 2.8,
         "open": false
       },
@@ -673,6 +824,9 @@
         "trough": "2022-06-20",
         "depth": -22.7,
         "recovery": "2023-06-21",
+        "downDays": 154,
+        "recoveryDays": 520,
+        "recoverFromLowDays": 366,
         "recoveryYears": 1.4,
         "open": false
       },
@@ -681,6 +835,9 @@
         "trough": "2016-02-25",
         "depth": -22.1,
         "recovery": "2016-07-11",
+        "downDays": 359,
+        "recoveryDays": 496,
+        "recoverFromLowDays": 137,
         "recoveryYears": 1.4,
         "open": false
       },
@@ -689,6 +846,9 @@
         "trough": "2025-02-28",
         "depth": -20.5,
         "recovery": "2026-06-22",
+        "downDays": 157,
+        "recoveryDays": 636,
+        "recoverFromLowDays": 479,
         "recoveryYears": 1.7,
         "open": false
       },
@@ -697,6 +857,9 @@
         "trough": "2013-08-21",
         "depth": -17.2,
         "recovery": "2013-10-30",
+        "downDays": 212,
+        "recoveryDays": 282,
+        "recoverFromLowDays": 70,
         "recoveryYears": 0.8,
         "open": false
       },
@@ -705,6 +868,9 @@
         "trough": "2016-12-26",
         "depth": -15.5,
         "recovery": "2017-02-17",
+        "downDays": 62,
+        "recoveryDays": 115,
+        "recoverFromLowDays": 53,
         "recoveryYears": 0.3,
         "open": false
       },
@@ -713,27 +879,43 @@
         "trough": "2026-10-23",
         "depth": -10.2,
         "recovery": "2026-11-11",
+        "downDays": 53,
+        "recoveryDays": 72,
+        "recoverFromLowDays": 19,
         "recoveryYears": 0.2,
         "open": false
       }
     ],
+    "drawdownSummary": {
+      "total": 7,
+      "count20": 4,
+      "count30": 1,
+      "recovered": 7,
+      "ongoing": 0,
+      "avgDownDays": 255.3,
+      "medianDownDays": 157,
+      "avgFromLowDays": 194.7,
+      "medianFromLowDays": 137,
+      "avgFromPeakDays": 450,
+      "medianFromPeakDays": 496
+    },
     "drawdownCount8": 7,
     "drawdownCount20": 4,
     "rolling3": {
-      "n": 2696,
-      "median": 16.18,
+      "n": 2701,
+      "median": 16.13,
       "worst": -9,
       "best": 32.51,
-      "negativeShare": 4.191
+      "negativeShare": 4.184
     },
     "rolling5": {
-      "n": 2204,
-      "median": 14.46,
+      "n": 2209,
+      "median": 14.43,
       "worst": -2.26,
       "best": 30.1,
-      "negativeShare": 0.318
+      "negativeShare": 0.317
     },
-    "ret2026": 9.6,
+    "ret2026": 7.8,
     "riskNote": "Four 20%+ falls — deepest −39.8% (2018–20) took 2.8 years to recover; score 2.3."
   },
   {
@@ -760,31 +942,31 @@
     },
     "entrySnapshot": {
       "firstIso": "2013-01-02",
-      "dd": -4.98,
-      "zone": "0 to -5%",
-      "y1win": 86,
-      "y1med": 10,
-      "y3win": 96,
-      "y3med": 53.7
+      "dd": -6.35,
+      "zone": "-5 to -10%",
+      "y1win": 90,
+      "y1med": 11,
+      "y3win": 100,
+      "y3med": 64.4
     },
     "entryComputed": {
-      "asOf": "2026-12-17",
-      "dd": -4.98,
-      "zone": "0 to -5%",
+      "asOf": "2026-12-24",
+      "dd": -6.35,
+      "zone": "-5 to -10%",
       "y1": {
-        "n": 2096,
-        "win": 86,
-        "median": 10
+        "n": 682,
+        "win": 90,
+        "median": 11
       },
       "y3": {
-        "n": 1771,
-        "win": 96,
-        "median": 53.7
+        "n": 575,
+        "win": 100,
+        "median": 64.4
       }
     },
     "latest": {
-      "iso": "2026-12-17",
-      "nav": 942.01
+      "iso": "2026-12-24",
+      "nav": 928.49
     },
     "first": {
       "iso": "2013-01-02",
@@ -794,10 +976,10 @@
       "iso": "2026-08-26",
       "nav": 991.42
     },
-    "days": 3435,
+    "days": 3440,
     "dataQuality": {
-      "rawRows": 3435,
-      "cleanRows": 3435,
+      "rawRows": 3440,
+      "cleanRows": 3440,
       "droppedSpikes": []
     },
     "majorDrawdowns": [
@@ -806,6 +988,9 @@
         "trough": "2020-03-23",
         "depth": -38.9,
         "recovery": "2020-12-01",
+        "downDays": 66,
+        "recoveryDays": 319,
+        "recoverFromLowDays": 253,
         "recoveryYears": 0.9,
         "open": false
       },
@@ -814,6 +999,9 @@
         "trough": "2016-02-25",
         "depth": -17.3,
         "recovery": "2016-06-27",
+        "downDays": 195,
+        "recoveryDays": 318,
+        "recoverFromLowDays": 123,
         "recoveryYears": 0.9,
         "open": false
       },
@@ -822,6 +1010,9 @@
         "trough": "2025-02-28",
         "depth": -17.2,
         "recovery": "2026-04-22",
+        "downDays": 154,
+        "recoveryDays": 572,
+        "recoverFromLowDays": 418,
         "recoveryYears": 1.6,
         "open": false
       },
@@ -830,6 +1021,9 @@
         "trough": "2022-06-20",
         "depth": -17,
         "recovery": "2022-09-12",
+        "downDays": 223,
+        "recoveryDays": 307,
+        "recoverFromLowDays": 84,
         "recoveryYears": 0.8,
         "open": false
       },
@@ -838,6 +1032,9 @@
         "trough": "2013-08-21",
         "depth": -14.9,
         "recovery": "2013-10-31",
+        "downDays": 218,
+        "recoveryDays": 289,
+        "recoverFromLowDays": 71,
         "recoveryYears": 0.8,
         "open": false
       },
@@ -846,6 +1043,9 @@
         "trough": "2026-10-23",
         "depth": -13.8,
         "recovery": null,
+        "downDays": 58,
+        "recoveryDays": null,
+        "recoverFromLowDays": null,
         "recoveryYears": null,
         "open": true
       },
@@ -854,6 +1054,9 @@
         "trough": "2018-10-26",
         "depth": -13.1,
         "recovery": "2020-01-02",
+        "downDays": 49,
+        "recoveryDays": 482,
+        "recoverFromLowDays": 433,
         "recoveryYears": 1.3,
         "open": false
       },
@@ -862,6 +1065,9 @@
         "trough": "2016-12-26",
         "depth": -10.8,
         "recovery": "2017-02-21",
+        "downDays": 63,
+        "recoveryDays": 120,
+        "recoverFromLowDays": 57,
         "recoveryYears": 0.3,
         "open": false
       },
@@ -870,27 +1076,43 @@
         "trough": "2023-03-28",
         "depth": -8.1,
         "recovery": "2023-05-15",
+        "downDays": 113,
+        "recoveryDays": 161,
+        "recoverFromLowDays": 48,
         "recoveryYears": 0.4,
         "open": false
       }
     ],
+    "drawdownSummary": {
+      "total": 9,
+      "count20": 1,
+      "count30": 1,
+      "recovered": 8,
+      "ongoing": 1,
+      "avgDownDays": 126.6,
+      "medianDownDays": 113,
+      "avgFromLowDays": 185.9,
+      "medianFromLowDays": 103.5,
+      "avgFromPeakDays": 321,
+      "medianFromPeakDays": 312.5
+    },
     "drawdownCount8": 9,
     "drawdownCount20": 1,
     "rolling3": {
-      "n": 2696,
-      "median": 17.38,
+      "n": 2701,
+      "median": 17.35,
       "worst": -7.97,
       "best": 34.93,
-      "negativeShare": 2.559
+      "negativeShare": 2.555
     },
     "rolling5": {
-      "n": 2204,
-      "median": 15.92,
+      "n": 2209,
+      "median": 15.87,
       "worst": -0.11,
       "best": 32.75,
       "negativeShare": 0.045
     },
-    "ret2026": 4.4,
+    "ret2026": 2.9,
     "riskNote": "Multi-cap fund — deepest fall −38.9% in 2020 (0.9-year recovery); under 0.1% of rolling 5Y windows were negative. Score 5.0."
   },
   {
@@ -917,31 +1139,31 @@
     },
     "entrySnapshot": {
       "firstIso": "2019-05-16",
-      "dd": -0.74,
+      "dd": -1.84,
       "zone": "0 to -5%",
       "y1win": 58,
-      "y1med": 3.3,
+      "y1med": 3.4,
       "y3win": 100,
       "y3med": 68.7
     },
     "entryComputed": {
-      "asOf": "2026-12-17",
-      "dd": -0.74,
+      "asOf": "2026-12-24",
+      "dd": -1.84,
       "zone": "0 to -5%",
       "y1": {
-        "n": 824,
+        "n": 828,
         "win": 58,
-        "median": 3.3
+        "median": 3.4
       },
       "y3": {
-        "n": 565,
+        "n": 570,
         "win": 100,
         "median": 68.7
       }
     },
     "latest": {
-      "iso": "2026-12-17",
-      "nav": 31.9954
+      "iso": "2026-12-24",
+      "nav": 31.6406
     },
     "first": {
       "iso": "2019-05-16",
@@ -951,10 +1173,10 @@
       "iso": "2026-12-08",
       "nav": 32.2334
     },
-    "days": 1870,
+    "days": 1875,
     "dataQuality": {
-      "rawRows": 1870,
-      "cleanRows": 1870,
+      "rawRows": 1875,
+      "cleanRows": 1875,
       "droppedSpikes": []
     },
     "majorDrawdowns": [
@@ -963,6 +1185,9 @@
         "trough": "2020-03-23",
         "depth": -38.7,
         "recovery": "2020-12-28",
+        "downDays": 59,
+        "recoveryDays": 339,
+        "recoverFromLowDays": 280,
         "recoveryYears": 0.9,
         "open": false
       },
@@ -971,6 +1196,9 @@
         "trough": "2025-02-28",
         "depth": -23.1,
         "recovery": "2026-05-07",
+        "downDays": 154,
+        "recoveryDays": 587,
+        "recoverFromLowDays": 433,
         "recoveryYears": 1.6,
         "open": false
       },
@@ -979,6 +1207,9 @@
         "trough": "2022-06-20",
         "depth": -22.8,
         "recovery": "2023-06-05",
+        "downDays": 250,
+        "recoveryDays": 600,
+        "recoverFromLowDays": 350,
         "recoveryYears": 1.6,
         "open": false
       },
@@ -987,6 +1218,9 @@
         "trough": "2026-10-23",
         "depth": -8.9,
         "recovery": "2026-11-11",
+        "downDays": 53,
+        "recoveryDays": 72,
+        "recoverFromLowDays": 19,
         "recoveryYears": 0.2,
         "open": false
       },
@@ -995,27 +1229,43 @@
         "trough": "2024-06-04",
         "depth": -8.1,
         "recovery": "2024-06-12",
+        "downDays": 1,
+        "recoveryDays": 9,
+        "recoverFromLowDays": 8,
         "recoveryYears": 0,
         "open": false
       }
     ],
+    "drawdownSummary": {
+      "total": 5,
+      "count20": 3,
+      "count30": 1,
+      "recovered": 5,
+      "ongoing": 0,
+      "avgDownDays": 103.4,
+      "medianDownDays": 59,
+      "avgFromLowDays": 218,
+      "medianFromLowDays": 280,
+      "avgFromPeakDays": 321.4,
+      "medianFromPeakDays": 339
+    },
     "drawdownCount8": 5,
     "drawdownCount20": 3,
     "rolling3": {
-      "n": 1132,
-      "median": 20.52,
+      "n": 1137,
+      "median": 20.48,
       "worst": 6.28,
       "best": 28.31,
       "negativeShare": 0
     },
     "rolling5": {
-      "n": 640,
-      "median": 18.4,
+      "n": 645,
+      "median": 18.28,
       "worst": 12.41,
       "best": 26.87,
       "negativeShare": 0
     },
-    "ret2026": 16.6,
+    "ret2026": 15.3,
     "riskNote": "History since May 2019 — deepest fall −38.7% in 2020 (0.9-year recovery); current-zone 1Y win rate only 58% (median +3.3%). Score 4.1."
   },
   {
@@ -1042,16 +1292,16 @@
     },
     "entrySnapshot": {
       "firstIso": "2013-01-02",
-      "dd": -2.67,
+      "dd": -4.07,
       "zone": "0 to -5%",
       "y1win": 73,
       "y1med": 9,
       "y3win": 97,
-      "y3med": 59.9
+      "y3med": 59.8
     },
     "entryComputed": {
-      "asOf": "2026-12-17",
-      "dd": -2.67,
+      "asOf": "2026-12-24",
+      "dd": -4.07,
       "zone": "0 to -5%",
       "y1": {
         "n": 1792,
@@ -1059,14 +1309,14 @@
         "median": 9
       },
       "y3": {
-        "n": 1568,
+        "n": 1573,
         "win": 97,
-        "median": 59.9
+        "median": 59.8
       }
     },
     "latest": {
-      "iso": "2026-12-17",
-      "nav": 120.2207
+      "iso": "2026-12-24",
+      "nav": 118.4941
     },
     "first": {
       "iso": "2013-01-02",
@@ -1076,10 +1326,10 @@
       "iso": "2024-09-27",
       "nav": 123.5214
     },
-    "days": 3435,
+    "days": 3440,
     "dataQuality": {
-      "rawRows": 3435,
-      "cleanRows": 3435,
+      "rawRows": 3440,
+      "cleanRows": 3440,
       "droppedSpikes": []
     },
     "majorDrawdowns": [
@@ -1088,6 +1338,9 @@
         "trough": "2020-03-23",
         "depth": -35,
         "recovery": "2020-11-24",
+        "downDays": 40,
+        "recoveryDays": 286,
+        "recoverFromLowDays": 246,
         "recoveryYears": 0.8,
         "open": false
       },
@@ -1096,6 +1349,9 @@
         "trough": "2016-02-25",
         "depth": -23.2,
         "recovery": "2016-07-27",
+        "downDays": 220,
+        "recoveryDays": 373,
+        "recoverFromLowDays": 153,
         "recoveryYears": 1,
         "open": false
       },
@@ -1104,6 +1360,9 @@
         "trough": "2026-03-31",
         "depth": -22.6,
         "recovery": null,
+        "downDays": 550,
+        "recoveryDays": null,
+        "recoverFromLowDays": null,
         "recoveryYears": null,
         "open": true
       },
@@ -1112,6 +1371,9 @@
         "trough": "2013-08-28",
         "depth": -22.2,
         "recovery": "2014-03-06",
+        "downDays": 236,
+        "recoveryDays": 426,
+        "recoverFromLowDays": 190,
         "recoveryYears": 1.2,
         "open": false
       },
@@ -1120,6 +1382,9 @@
         "trough": "2022-06-17",
         "depth": -17.9,
         "recovery": "2022-09-09",
+        "downDays": 151,
+        "recoveryDays": 235,
+        "recoverFromLowDays": 84,
         "recoveryYears": 0.6,
         "open": false
       },
@@ -1128,6 +1393,9 @@
         "trough": "2018-10-09",
         "depth": -16.8,
         "recovery": "2019-09-20",
+        "downDays": 41,
+        "recoveryDays": 387,
+        "recoverFromLowDays": 346,
         "recoveryYears": 1.1,
         "open": false
       },
@@ -1136,6 +1404,9 @@
         "trough": "2016-12-26",
         "depth": -13.1,
         "recovery": "2017-02-01",
+        "downDays": 81,
+        "recoveryDays": 118,
+        "recoverFromLowDays": 37,
         "recoveryYears": 0.3,
         "open": false
       },
@@ -1144,6 +1415,9 @@
         "trough": "2015-05-07",
         "depth": -12,
         "recovery": "2015-07-13",
+        "downDays": 66,
+        "recoveryDays": 133,
+        "recoverFromLowDays": 67,
         "recoveryYears": 0.4,
         "open": false
       },
@@ -1152,6 +1426,9 @@
         "trough": "2018-03-23",
         "depth": -9.9,
         "recovery": "2018-07-23",
+        "downDays": 74,
+        "recoveryDays": 196,
+        "recoverFromLowDays": 122,
         "recoveryYears": 0.5,
         "open": false
       },
@@ -1160,6 +1437,9 @@
         "trough": "2021-12-20",
         "depth": -8.6,
         "recovery": "2022-01-12",
+        "downDays": 63,
+        "recoveryDays": 86,
+        "recoverFromLowDays": 23,
         "recoveryYears": 0.2,
         "open": false
       },
@@ -1168,6 +1448,9 @@
         "trough": "2023-03-28",
         "depth": -8.4,
         "recovery": "2023-05-22",
+        "downDays": 104,
+        "recoveryDays": 159,
+        "recoverFromLowDays": 55,
         "recoveryYears": 0.4,
         "open": false
       },
@@ -1176,27 +1459,43 @@
         "trough": "2024-06-04",
         "depth": -8.3,
         "recovery": "2024-06-11",
+        "downDays": 1,
+        "recoveryDays": 8,
+        "recoverFromLowDays": 7,
         "recoveryYears": 0,
         "open": false
       }
     ],
+    "drawdownSummary": {
+      "total": 12,
+      "count20": 4,
+      "count30": 1,
+      "recovered": 11,
+      "ongoing": 1,
+      "avgDownDays": 135.6,
+      "medianDownDays": 77.5,
+      "avgFromLowDays": 120.9,
+      "medianFromLowDays": 84,
+      "avgFromPeakDays": 218.8,
+      "medianFromPeakDays": 196
+    },
     "drawdownCount8": 12,
     "drawdownCount20": 4,
     "rolling3": {
-      "n": 2696,
-      "median": 18.17,
+      "n": 2701,
+      "median": 18.15,
       "worst": -3.07,
       "best": 34.41,
-      "negativeShare": 1.558
+      "negativeShare": 1.555
     },
     "rolling5": {
-      "n": 2204,
-      "median": 17.63,
+      "n": 2209,
+      "median": 17.61,
       "worst": 2.7,
       "best": 32.81,
       "negativeShare": 0
     },
-    "ret2026": 8.3,
+    "ret2026": 6.8,
     "riskNote": "Four 20%+ falls — deepest −35.0% in 2020 (0.8-year recovery); its 2024–26 fall of −22.6% is still 2.7% below the old peak. Score 3.9."
   },
   {
@@ -1223,31 +1522,31 @@
     },
     "entrySnapshot": {
       "firstIso": "2013-01-04",
-      "dd": -0.78,
+      "dd": -2.31,
       "zone": "0 to -5%",
       "y1win": 83,
-      "y1med": 10.2,
+      "y1med": 10.1,
       "y3win": 98,
-      "y3med": 52.2
+      "y3med": 52
     },
     "entryComputed": {
-      "asOf": "2026-12-17",
-      "dd": -0.78,
+      "asOf": "2026-12-24",
+      "dd": -2.31,
       "zone": "0 to -5%",
       "y1": {
-        "n": 2094,
+        "n": 2099,
         "win": 83,
-        "median": 10.2
+        "median": 10.1
       },
       "y3": {
-        "n": 1726,
+        "n": 1731,
         "win": 98,
-        "median": 52.2
+        "median": 52
       }
     },
     "latest": {
-      "iso": "2026-12-17",
-      "nav": 102.011
+      "iso": "2026-12-24",
+      "nav": 100.444
     },
     "first": {
       "iso": "2013-01-04",
@@ -1257,10 +1556,10 @@
       "iso": "2026-11-30",
       "nav": 102.816
     },
-    "days": 3432,
+    "days": 3437,
     "dataQuality": {
-      "rawRows": 3432,
-      "cleanRows": 3432,
+      "rawRows": 3437,
+      "cleanRows": 3437,
       "droppedSpikes": []
     },
     "majorDrawdowns": [
@@ -1269,6 +1568,9 @@
         "trough": "2020-03-23",
         "depth": -37.3,
         "recovery": "2020-11-11",
+        "downDays": 59,
+        "recoveryDays": 292,
+        "recoverFromLowDays": 233,
         "recoveryYears": 0.8,
         "open": false
       },
@@ -1277,6 +1579,9 @@
         "trough": "2016-02-25",
         "depth": -17.9,
         "recovery": "2016-06-29",
+        "downDays": 203,
+        "recoveryDays": 328,
+        "recoverFromLowDays": 125,
         "recoveryYears": 0.9,
         "open": false
       },
@@ -1285,6 +1590,9 @@
         "trough": "2022-06-20",
         "depth": -17.8,
         "recovery": "2022-09-13",
+        "downDays": 154,
+        "recoveryDays": 239,
+        "recoverFromLowDays": 85,
         "recoveryYears": 0.7,
         "open": false
       },
@@ -1293,6 +1601,9 @@
         "trough": "2025-02-28",
         "depth": -16.3,
         "recovery": "2025-06-09",
+        "downDays": 155,
+        "recoveryDays": 256,
+        "recoverFromLowDays": 101,
         "recoveryYears": 0.7,
         "open": false
       },
@@ -1301,6 +1612,9 @@
         "trough": "2018-10-26",
         "depth": -15,
         "recovery": "2019-04-01",
+        "downDays": 59,
+        "recoveryDays": 216,
+        "recoverFromLowDays": 157,
         "recoveryYears": 0.6,
         "open": false
       },
@@ -1309,6 +1623,9 @@
         "trough": "2026-03-31",
         "depth": -14.2,
         "recovery": "2026-11-20",
+        "downDays": 48,
+        "recoveryDays": 282,
+        "recoverFromLowDays": 234,
         "recoveryYears": 0.8,
         "open": false
       },
@@ -1317,6 +1634,9 @@
         "trough": "2013-08-28",
         "depth": -13.7,
         "recovery": "2013-10-14",
+        "downDays": 225,
+        "recoveryDays": 272,
+        "recoverFromLowDays": 47,
         "recoveryYears": 0.7,
         "open": false
       },
@@ -1325,6 +1645,9 @@
         "trough": "2019-08-22",
         "depth": -10.9,
         "recovery": "2019-11-20",
+        "downDays": 80,
+        "recoveryDays": 170,
+        "recoverFromLowDays": 90,
         "recoveryYears": 0.5,
         "open": false
       },
@@ -1333,6 +1656,9 @@
         "trough": "2016-12-26",
         "depth": -10.9,
         "recovery": "2017-02-01",
+        "downDays": 109,
+        "recoveryDays": 146,
+        "recoverFromLowDays": 37,
         "recoveryYears": 0.4,
         "open": false
       },
@@ -1341,6 +1667,9 @@
         "trough": "2015-05-07",
         "depth": -10.3,
         "recovery": "2015-07-31",
+        "downDays": 65,
+        "recoveryDays": 150,
+        "recoverFromLowDays": 85,
         "recoveryYears": 0.4,
         "open": false
       },
@@ -1349,6 +1678,9 @@
         "trough": "2021-12-20",
         "depth": -9.2,
         "recovery": "2022-01-12",
+        "downDays": 63,
+        "recoveryDays": 86,
+        "recoverFromLowDays": 23,
         "recoveryYears": 0.2,
         "open": false
       },
@@ -1357,6 +1689,9 @@
         "trough": "2018-03-23",
         "depth": -9.1,
         "recovery": "2018-07-26",
+        "downDays": 59,
+        "recoveryDays": 184,
+        "recoverFromLowDays": 125,
         "recoveryYears": 0.5,
         "open": false
       },
@@ -1365,27 +1700,43 @@
         "trough": "2023-03-28",
         "depth": -8.3,
         "recovery": "2023-05-26",
+        "downDays": 104,
+        "recoveryDays": 163,
+        "recoverFromLowDays": 59,
         "recoveryYears": 0.4,
         "open": false
       }
     ],
+    "drawdownSummary": {
+      "total": 13,
+      "count20": 1,
+      "count30": 1,
+      "recovered": 13,
+      "ongoing": 0,
+      "avgDownDays": 106.4,
+      "medianDownDays": 80,
+      "avgFromLowDays": 107.8,
+      "medianFromLowDays": 90,
+      "avgFromPeakDays": 214.2,
+      "medianFromPeakDays": 216
+    },
     "drawdownCount8": 13,
     "drawdownCount20": 1,
     "rolling3": {
-      "n": 2693,
+      "n": 2698,
       "median": 16.43,
       "worst": -4.27,
       "best": 32.95,
-      "negativeShare": 1.485
+      "negativeShare": 1.483
     },
     "rolling5": {
-      "n": 2201,
+      "n": 2206,
       "median": 15.71,
       "worst": 2.27,
       "best": 27.45,
       "negativeShare": 0
     },
-    "ret2026": 3.5,
+    "ret2026": 1.9,
     "riskNote": "Flexi-cap fund — deepest fall −37.3% in 2020 (0.8-year recovery); 5Y rolling CAGR never dropped below +2.3%. Score 3.8."
   },
   {
@@ -1412,31 +1763,31 @@
     },
     "entrySnapshot": {
       "firstIso": "2017-05-18",
-      "dd": -2,
+      "dd": -2.56,
       "zone": "0 to -5%",
       "y1win": 80,
-      "y1med": 9,
+      "y1med": 9.1,
       "y3win": 99,
-      "y3med": 79.7
+      "y3med": 79.5
     },
     "entryComputed": {
-      "asOf": "2026-12-17",
-      "dd": -2,
+      "asOf": "2026-12-24",
+      "dd": -2.56,
       "zone": "0 to -5%",
       "y1": {
-        "n": 1292,
+        "n": 1297,
         "win": 80,
-        "median": 9
+        "median": 9.1
       },
       "y3": {
-        "n": 975,
+        "n": 980,
         "win": 99,
-        "median": 79.7
+        "median": 79.5
       }
     },
     "latest": {
-      "iso": "2026-12-17",
-      "nav": 46.8677
+      "iso": "2026-12-24",
+      "nav": 46.6007
     },
     "first": {
       "iso": "2017-05-18",
@@ -1446,10 +1797,10 @@
       "iso": "2026-11-30",
       "nav": 47.8246
     },
-    "days": 2363,
+    "days": 2368,
     "dataQuality": {
-      "rawRows": 2363,
-      "cleanRows": 2363,
+      "rawRows": 2368,
+      "cleanRows": 2368,
       "droppedSpikes": []
     },
     "majorDrawdowns": [
@@ -1458,6 +1809,9 @@
         "trough": "2020-03-23",
         "depth": -34.4,
         "recovery": "2020-11-05",
+        "downDays": 32,
+        "recoveryDays": 259,
+        "recoverFromLowDays": 227,
         "recoveryYears": 0.7,
         "open": false
       },
@@ -1466,6 +1820,9 @@
         "trough": "2022-06-20",
         "depth": -20.6,
         "recovery": "2022-12-01",
+        "downDays": 154,
+        "recoveryDays": 318,
+        "recoverFromLowDays": 164,
         "recoveryYears": 0.9,
         "open": false
       },
@@ -1474,6 +1831,9 @@
         "trough": "2025-03-03",
         "depth": -20.2,
         "recovery": "2026-01-06",
+        "downDays": 157,
+        "recoveryDays": 466,
+        "recoverFromLowDays": 309,
         "recoveryYears": 1.3,
         "open": false
       },
@@ -1482,6 +1842,9 @@
         "trough": "2018-10-11",
         "depth": -15.7,
         "recovery": "2019-10-25",
+        "downDays": 275,
+        "recoveryDays": 654,
+        "recoverFromLowDays": 379,
         "recoveryYears": 1.8,
         "open": false
       },
@@ -1490,6 +1853,9 @@
         "trough": "2026-03-23",
         "depth": -12.2,
         "recovery": "2026-05-06",
+        "downDays": 75,
+        "recoveryDays": 119,
+        "recoverFromLowDays": 44,
         "recoveryYears": 0.3,
         "open": false
       },
@@ -1498,6 +1864,9 @@
         "trough": "2026-10-23",
         "depth": -11.1,
         "recovery": "2026-11-30",
+        "downDays": 56,
+        "recoveryDays": 94,
+        "recoverFromLowDays": 38,
         "recoveryYears": 0.3,
         "open": false
       },
@@ -1506,6 +1875,9 @@
         "trough": "2021-12-20",
         "depth": -10.7,
         "recovery": "2022-01-14",
+        "downDays": 63,
+        "recoveryDays": 88,
+        "recoverFromLowDays": 25,
         "recoveryYears": 0.2,
         "open": false
       },
@@ -1514,6 +1886,9 @@
         "trough": "2023-03-28",
         "depth": -9.9,
         "recovery": "2023-05-30",
+        "downDays": 113,
+        "recoveryDays": 176,
+        "recoverFromLowDays": 63,
         "recoveryYears": 0.5,
         "open": false
       },
@@ -1522,27 +1897,43 @@
         "trough": "2024-06-04",
         "depth": -9.6,
         "recovery": "2024-06-13",
+        "downDays": 1,
+        "recoveryDays": 10,
+        "recoverFromLowDays": 9,
         "recoveryYears": 0,
         "open": false
       }
     ],
+    "drawdownSummary": {
+      "total": 9,
+      "count20": 3,
+      "count30": 1,
+      "recovered": 9,
+      "ongoing": 0,
+      "avgDownDays": 102.9,
+      "medianDownDays": 75,
+      "avgFromLowDays": 139.8,
+      "medianFromLowDays": 63,
+      "avgFromPeakDays": 242.7,
+      "medianFromPeakDays": 176
+    },
     "drawdownCount8": 9,
     "drawdownCount20": 3,
     "rolling3": {
-      "n": 1624,
-      "median": 22.41,
+      "n": 1629,
+      "median": 22.39,
       "worst": -0.93,
       "best": 38.42,
-      "negativeShare": 0.431
+      "negativeShare": 0.43
     },
     "rolling5": {
-      "n": 1132,
-      "median": 22.16,
+      "n": 1137,
+      "median": 22.1,
       "worst": 12.92,
       "best": 34.61,
       "negativeShare": 0
     },
-    "ret2026": 11.4,
+    "ret2026": 10.8,
     "riskNote": "History since May 2017 — deepest fall −34.4% in 2020 (0.7-year recovery); 5Y rolling CAGR always above +12.9%. Score 5.4."
   },
   {
@@ -1569,31 +1960,31 @@
     },
     "entrySnapshot": {
       "firstIso": "2013-01-02",
-      "dd": -1.01,
+      "dd": -2.64,
       "zone": "0 to -5%",
       "y1win": 82,
-      "y1med": 12.3,
+      "y1med": 12.2,
       "y3win": 87,
-      "y3med": 53.8
+      "y3med": 53.7
     },
     "entryComputed": {
-      "asOf": "2026-12-17",
-      "dd": -1.01,
+      "asOf": "2026-12-24",
+      "dd": -2.64,
       "zone": "0 to -5%",
       "y1": {
-        "n": 1762,
+        "n": 1767,
         "win": 82,
-        "median": 12.3
+        "median": 12.2
       },
       "y3": {
-        "n": 1399,
+        "n": 1404,
         "win": 87,
-        "median": 53.8
+        "median": 53.7
       }
     },
     "latest": {
-      "iso": "2026-12-17",
-      "nav": 339.6779
+      "iso": "2026-12-24",
+      "nav": 334.1015
     },
     "first": {
       "iso": "2013-01-02",
@@ -1603,10 +1994,10 @@
       "iso": "2026-11-30",
       "nav": 343.1524
     },
-    "days": 3435,
+    "days": 3440,
     "dataQuality": {
-      "rawRows": 3435,
-      "cleanRows": 3435,
+      "rawRows": 3440,
+      "cleanRows": 3440,
       "droppedSpikes": []
     },
     "majorDrawdowns": [
@@ -1615,6 +2006,9 @@
         "trough": "2020-03-23",
         "depth": -42.8,
         "recovery": "2021-01-12",
+        "downDays": 301,
+        "recoveryDays": 596,
+        "recoverFromLowDays": 295,
         "recoveryYears": 1.6,
         "open": false
       },
@@ -1623,6 +2017,9 @@
         "trough": "2016-02-25",
         "depth": -23.4,
         "recovery": "2017-03-16",
+        "downDays": 203,
+        "recoveryDays": 588,
+        "recoverFromLowDays": 385,
         "recoveryYears": 1.6,
         "open": false
       },
@@ -1631,6 +2028,9 @@
         "trough": "2013-08-28",
         "depth": -19.5,
         "recovery": "2013-12-20",
+        "downDays": 236,
+        "recoveryDays": 350,
+        "recoverFromLowDays": 114,
         "recoveryYears": 1,
         "open": false
       },
@@ -1639,6 +2039,9 @@
         "trough": "2025-03-03",
         "depth": -18.6,
         "recovery": "2025-09-17",
+        "downDays": 158,
+        "recoveryDays": 356,
+        "recoverFromLowDays": 198,
         "recoveryYears": 1,
         "open": false
       },
@@ -1647,6 +2050,9 @@
         "trough": "2018-10-26",
         "depth": -17.4,
         "recovery": "2019-05-24",
+        "downDays": 276,
+        "recoveryDays": 486,
+        "recoverFromLowDays": 210,
         "recoveryYears": 1.3,
         "open": false
       },
@@ -1655,6 +2061,9 @@
         "trough": "2022-06-20",
         "depth": -15.8,
         "recovery": "2022-08-01",
+        "downDays": 73,
+        "recoveryDays": 115,
+        "recoverFromLowDays": 42,
         "recoveryYears": 0.3,
         "open": false
       },
@@ -1663,6 +2072,9 @@
         "trough": "2026-03-31",
         "depth": -13.4,
         "recovery": "2026-08-03",
+        "downDays": 153,
+        "recoveryDays": 278,
+        "recoverFromLowDays": 125,
         "recoveryYears": 0.8,
         "open": false
       },
@@ -1671,6 +2083,9 @@
         "trough": "2022-03-07",
         "depth": -13.1,
         "recovery": "2022-04-04",
+        "downDays": 118,
+        "recoveryDays": 146,
+        "recoverFromLowDays": 28,
         "recoveryYears": 0.4,
         "open": false
       },
@@ -1679,6 +2094,9 @@
         "trough": "2026-10-23",
         "depth": -10.6,
         "recovery": "2026-11-30",
+        "downDays": 79,
+        "recoveryDays": 117,
+        "recoverFromLowDays": 38,
         "recoveryYears": 0.3,
         "open": false
       },
@@ -1687,6 +2105,9 @@
         "trough": "2015-05-07",
         "depth": -10,
         "recovery": "2015-08-06",
+        "downDays": 65,
+        "recoveryDays": 156,
+        "recoverFromLowDays": 91,
         "recoveryYears": 0.4,
         "open": false
       },
@@ -1695,27 +2116,43 @@
         "trough": "2021-04-12",
         "depth": -9.3,
         "recovery": "2021-05-27",
+        "downDays": 40,
+        "recoveryDays": 85,
+        "recoverFromLowDays": 45,
         "recoveryYears": 0.2,
         "open": false
       }
     ],
+    "drawdownSummary": {
+      "total": 11,
+      "count20": 2,
+      "count30": 1,
+      "recovered": 11,
+      "ongoing": 0,
+      "avgDownDays": 154.7,
+      "medianDownDays": 153,
+      "avgFromLowDays": 142.8,
+      "medianFromLowDays": 114,
+      "avgFromPeakDays": 297.5,
+      "medianFromPeakDays": 278
+    },
     "drawdownCount8": 11,
     "drawdownCount20": 2,
     "rolling3": {
-      "n": 2696,
-      "median": 16.67,
+      "n": 2701,
+      "median": 16.61,
       "worst": -9.44,
       "best": 42.64,
-      "negativeShare": 6.602
+      "negativeShare": 6.59
     },
     "rolling5": {
-      "n": 2204,
-      "median": 16.58,
+      "n": 2209,
+      "median": 16.59,
       "worst": -3.96,
       "best": 37.28,
-      "negativeShare": 2.314
+      "negativeShare": 2.309
     },
-    "ret2026": 2.6,
+    "ret2026": 0.9,
     "riskNote": "Best score in this batch (7.0) — 17.2% 5Y CAGR, deepest fall −42.8% (2019–20) with 1.6-year recovery."
   },
   {
@@ -1742,31 +2179,31 @@
     },
     "entrySnapshot": {
       "firstIso": "2013-01-07",
-      "dd": -3.84,
-      "zone": "0 to -5%",
-      "y1win": 74,
-      "y1med": 10.9,
-      "y3win": 94,
-      "y3med": 58.2
+      "dd": -5.32,
+      "zone": "-5 to -10%",
+      "y1win": 69,
+      "y1med": 11.4,
+      "y3win": 100,
+      "y3med": 66.7
     },
     "entryComputed": {
-      "asOf": "2026-12-17",
-      "dd": -3.84,
-      "zone": "0 to -5%",
+      "asOf": "2026-12-24",
+      "dd": -5.32,
+      "zone": "-5 to -10%",
       "y1": {
-        "n": 1497,
-        "win": 74,
-        "median": 10.9
+        "n": 593,
+        "win": 69,
+        "median": 11.4
       },
       "y3": {
-        "n": 1301,
-        "win": 94,
-        "median": 58.2
+        "n": 550,
+        "win": 100,
+        "median": 66.7
       }
     },
     "latest": {
-      "iso": "2026-12-17",
-      "nav": 119.3411
+      "iso": "2026-12-24",
+      "nav": 117.5037
     },
     "first": {
       "iso": "2013-01-07",
@@ -1776,10 +2213,10 @@
       "iso": "2026-08-10",
       "nav": 124.1061
     },
-    "days": 3438,
+    "days": 3443,
     "dataQuality": {
-      "rawRows": 3438,
-      "cleanRows": 3438,
+      "rawRows": 3443,
+      "cleanRows": 3443,
       "droppedSpikes": []
     },
     "majorDrawdowns": [
@@ -1788,6 +2225,9 @@
         "trough": "2020-03-23",
         "depth": -41.3,
         "recovery": "2020-08-10",
+        "downDays": 804,
+        "recoveryDays": 944,
+        "recoverFromLowDays": 140,
         "recoveryYears": 2.6,
         "open": false
       },
@@ -1796,6 +2236,9 @@
         "trough": "2013-08-28",
         "depth": -34.9,
         "recovery": "2014-04-10",
+        "downDays": 231,
+        "recoveryDays": 456,
+        "recoverFromLowDays": 225,
         "recoveryYears": 1.2,
         "open": false
       },
@@ -1804,6 +2247,9 @@
         "trough": "2025-03-03",
         "depth": -24.7,
         "recovery": "2026-08-03",
+        "downDays": 157,
+        "recoveryDays": 675,
+        "recoverFromLowDays": 518,
         "recoveryYears": 1.8,
         "open": false
       },
@@ -1812,6 +2258,9 @@
         "trough": "2016-02-29",
         "depth": -18.5,
         "recovery": "2016-06-29",
+        "downDays": 221,
+        "recoveryDays": 342,
+        "recoverFromLowDays": 121,
         "recoveryYears": 0.9,
         "open": false
       },
@@ -1820,6 +2269,9 @@
         "trough": "2022-06-20",
         "depth": -18.1,
         "recovery": "2022-09-05",
+        "downDays": 154,
+        "recoveryDays": 231,
+        "recoverFromLowDays": 77,
         "recoveryYears": 0.6,
         "open": false
       },
@@ -1828,6 +2280,9 @@
         "trough": "2023-03-28",
         "depth": -14,
         "recovery": "2023-07-03",
+        "downDays": 104,
+        "recoveryDays": 201,
+        "recoverFromLowDays": 97,
         "recoveryYears": 0.6,
         "open": false
       },
@@ -1836,6 +2291,9 @@
         "trough": "2026-10-23",
         "depth": -11.4,
         "recovery": null,
+        "downDays": 74,
+        "recoveryDays": null,
+        "recoverFromLowDays": null,
         "recoveryYears": null,
         "open": true
       },
@@ -1844,6 +2302,9 @@
         "trough": "2016-12-26",
         "depth": -10.8,
         "recovery": "2017-02-01",
+        "downDays": 62,
+        "recoveryDays": 99,
+        "recoverFromLowDays": 37,
         "recoveryYears": 0.3,
         "open": false
       },
@@ -1852,6 +2313,9 @@
         "trough": "2014-08-08",
         "depth": -10.6,
         "recovery": "2014-09-11",
+        "downDays": 37,
+        "recoveryDays": 71,
+        "recoverFromLowDays": 34,
         "recoveryYears": 0.2,
         "open": false
       },
@@ -1860,6 +2324,9 @@
         "trough": "2021-12-20",
         "depth": -9.8,
         "recovery": "2022-01-13",
+        "downDays": 67,
+        "recoveryDays": 91,
+        "recoverFromLowDays": 24,
         "recoveryYears": 0.2,
         "open": false
       },
@@ -1868,6 +2335,9 @@
         "trough": "2014-10-16",
         "depth": -9.4,
         "recovery": "2014-11-17",
+        "downDays": 35,
+        "recoveryDays": 67,
+        "recoverFromLowDays": 32,
         "recoveryYears": 0.2,
         "open": false
       },
@@ -1876,6 +2346,9 @@
         "trough": "2015-06-12",
         "depth": -8.6,
         "recovery": "2015-07-13",
+        "downDays": 130,
+        "recoveryDays": 161,
+        "recoverFromLowDays": 31,
         "recoveryYears": 0.4,
         "open": false
       },
@@ -1884,27 +2357,43 @@
         "trough": "2024-03-13",
         "depth": -8.2,
         "recovery": "2024-04-03",
+        "downDays": 9,
+        "recoveryDays": 30,
+        "recoverFromLowDays": 21,
         "recoveryYears": 0.1,
         "open": false
       }
     ],
+    "drawdownSummary": {
+      "total": 13,
+      "count20": 3,
+      "count30": 2,
+      "recovered": 12,
+      "ongoing": 1,
+      "avgDownDays": 160.4,
+      "medianDownDays": 104,
+      "avgFromLowDays": 113.1,
+      "medianFromLowDays": 57,
+      "avgFromPeakDays": 280.7,
+      "medianFromPeakDays": 181
+    },
     "drawdownCount8": 13,
     "drawdownCount20": 3,
     "rolling3": {
-      "n": 2699,
-      "median": 19.18,
+      "n": 2704,
+      "median": 19.17,
       "worst": -8.48,
       "best": 53.16,
-      "negativeShare": 2.668
+      "negativeShare": 2.663
     },
     "rolling5": {
-      "n": 2207,
-      "median": 21.23,
+      "n": 2212,
+      "median": 21.2,
       "worst": 0.17,
       "best": 42.21,
       "negativeShare": 0
     },
-    "ret2026": 7.9,
+    "ret2026": 6.2,
     "riskNote": "High-volatility flexi-cap — three 20%+ falls including −41.3% (2018–20, 2.6-year recovery); score 1.8."
   },
   {
@@ -1931,44 +2420,44 @@
     },
     "entrySnapshot": {
       "firstIso": "2013-01-02",
-      "dd": -0.06,
+      "dd": -1.41,
       "zone": "0 to -5%",
       "y1win": 77,
       "y1med": 8.2,
       "y3win": 98,
-      "y3med": 44.4
+      "y3med": 44.3
     },
     "entryComputed": {
-      "asOf": "2026-12-17",
-      "dd": -0.06,
+      "asOf": "2026-12-24",
+      "dd": -1.41,
       "zone": "0 to -5%",
       "y1": {
-        "n": 2002,
+        "n": 2007,
         "win": 77,
         "median": 8.2
       },
       "y3": {
-        "n": 1630,
+        "n": 1635,
         "win": 98,
-        "median": 44.4
+        "median": 44.3
       }
     },
     "latest": {
-      "iso": "2026-12-17",
-      "nav": 63.73
+      "iso": "2026-12-24",
+      "nav": 63
     },
     "first": {
       "iso": "2013-01-02",
       "nav": 10.96
     },
     "ath": {
-      "iso": "2026-12-09",
-      "nav": 63.77
+      "iso": "2026-12-18",
+      "nav": 63.9
     },
-    "days": 3434,
+    "days": 3439,
     "dataQuality": {
-      "rawRows": 3434,
-      "cleanRows": 3434,
+      "rawRows": 3439,
+      "cleanRows": 3439,
       "droppedSpikes": []
     },
     "majorDrawdowns": [
@@ -1977,6 +2466,9 @@
         "trough": "2020-03-23",
         "depth": -35.4,
         "recovery": "2020-09-16",
+        "downDays": 33,
+        "recoveryDays": 210,
+        "recoverFromLowDays": 177,
         "recoveryYears": 0.6,
         "open": false
       },
@@ -1985,6 +2477,9 @@
         "trough": "2016-02-29",
         "depth": -25.8,
         "recovery": "2017-04-05",
+        "downDays": 363,
+        "recoveryDays": 764,
+        "recoverFromLowDays": 401,
         "recoveryYears": 2.1,
         "open": false
       },
@@ -1993,6 +2488,9 @@
         "trough": "2022-06-20",
         "depth": -18.9,
         "recovery": "2023-05-31",
+        "downDays": 154,
+        "recoveryDays": 499,
+        "recoverFromLowDays": 345,
         "recoveryYears": 1.4,
         "open": false
       },
@@ -2001,6 +2499,9 @@
         "trough": "2025-02-28",
         "depth": -17.3,
         "recovery": "2025-10-20",
+        "downDays": 157,
+        "recoveryDays": 391,
+        "recoverFromLowDays": 234,
         "recoveryYears": 1.1,
         "open": false
       },
@@ -2009,6 +2510,9 @@
         "trough": "2026-03-30",
         "depth": -14.1,
         "recovery": "2026-07-31",
+        "downDays": 152,
+        "recoveryDays": 275,
+        "recoverFromLowDays": 123,
         "recoveryYears": 0.8,
         "open": false
       },
@@ -2017,6 +2521,9 @@
         "trough": "2013-08-28",
         "depth": -14,
         "recovery": "2013-10-29",
+        "downDays": 103,
+        "recoveryDays": 165,
+        "recoverFromLowDays": 62,
         "recoveryYears": 0.5,
         "open": false
       },
@@ -2025,6 +2532,9 @@
         "trough": "2018-10-26",
         "depth": -13.7,
         "recovery": "2019-05-27",
+        "downDays": 59,
+        "recoveryDays": 272,
+        "recoverFromLowDays": 213,
         "recoveryYears": 0.7,
         "open": false
       },
@@ -2033,6 +2543,9 @@
         "trough": "2019-08-22",
         "depth": -9.6,
         "recovery": "2019-10-29",
+        "downDays": 80,
+        "recoveryDays": 148,
+        "recoverFromLowDays": 68,
         "recoveryYears": 0.4,
         "open": false
       },
@@ -2041,6 +2554,9 @@
         "trough": "2018-03-23",
         "depth": -8.9,
         "recovery": "2018-07-31",
+        "downDays": 59,
+        "recoveryDays": 189,
+        "recoverFromLowDays": 130,
         "recoveryYears": 0.5,
         "open": false
       },
@@ -2049,6 +2565,9 @@
         "trough": "2026-10-23",
         "depth": -8.6,
         "recovery": "2026-11-09",
+        "downDays": 53,
+        "recoveryDays": 70,
+        "recoverFromLowDays": 17,
         "recoveryYears": 0.2,
         "open": false
       },
@@ -2057,6 +2576,9 @@
         "trough": "2013-04-09",
         "depth": -8.3,
         "recovery": "2013-05-15",
+        "downDays": 84,
+        "recoveryDays": 120,
+        "recoverFromLowDays": 36,
         "recoveryYears": 0.3,
         "open": false
       },
@@ -2065,27 +2587,43 @@
         "trough": "2021-12-20",
         "depth": -8.2,
         "recovery": "2022-01-17",
+        "downDays": 63,
+        "recoveryDays": 91,
+        "recoverFromLowDays": 28,
         "recoveryYears": 0.2,
         "open": false
       }
     ],
+    "drawdownSummary": {
+      "total": 12,
+      "count20": 2,
+      "count30": 1,
+      "recovered": 12,
+      "ongoing": 0,
+      "avgDownDays": 113.3,
+      "medianDownDays": 82,
+      "avgFromLowDays": 152.8,
+      "medianFromLowDays": 126.5,
+      "avgFromPeakDays": 266.2,
+      "medianFromPeakDays": 199.5
+    },
     "drawdownCount8": 12,
     "drawdownCount20": 2,
     "rolling3": {
-      "n": 2695,
-      "median": 13.5,
+      "n": 2700,
+      "median": 13.49,
       "worst": -5.29,
       "best": 33.4,
-      "negativeShare": 1.224
+      "negativeShare": 1.222
     },
     "rolling5": {
-      "n": 2203,
-      "median": 13.95,
+      "n": 2208,
+      "median": 13.94,
       "worst": -2.66,
       "best": 29.26,
-      "negativeShare": 0.681
+      "negativeShare": 0.679
     },
-    "ret2026": 9.4,
+    "ret2026": 8.1,
     "riskNote": "Flexi-cap fund — deepest fall −35.4% in 2020 (0.6-year recovery); score 2.5."
   }
 ]

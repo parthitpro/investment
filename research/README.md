@@ -1,9 +1,9 @@
 # Research archive
 
 Persistent files for the mutual-fund research behind the **🔬 Research** tab.
-Generated on 18 Dec 2026 from live `api.mfapi.in` Direct-Plan Growth NAV history
-(latest NAV date **17 Dec 2026**) and the fund list in
-`src/components/Research.jsx`.
+Generated on 18 Dec 2026 and refreshed on 27 Dec 2026 from live `api.mfapi.in`
+Direct-Plan Growth NAV history (latest NAV date **24 Dec 2026**) and the fund
+list in `src/components/Research.jsx`.
 
 The human-readable write-up lives in [`../FUND_RESEARCH.md`](../FUND_RESEARCH.md)
 (§2 method, §4 researched alternatives, §7–§12 fund notes and score tables).
@@ -12,9 +12,9 @@ The human-readable write-up lives in [`../FUND_RESEARCH.md`](../FUND_RESEARCH.md
 
 | File | What it contains |
 |---|---|
-| `all-funds.json` | All 54 funds: scores, score-window metrics (CAGR / max DD / SD), 17 Dec 2026 entry stats, every 8%+ drawdown episode, rolling 3Y/5Y stats, 2026 return, data-quality notes, risk note |
+| `all-funds.json` | All 54 funds: scores, score-window metrics (CAGR / max DD / SD), 24 Dec 2026 entry stats, every 8%+ drawdown episode (with down / recovery days in days) plus a `drawdownSummary`, rolling 3Y/5Y stats, 2026 return, data-quality notes, risk note |
 | `all-funds.csv` | Spreadsheet version of the same one row per fund |
-| `entry-snapshot.json` | The 17 Dec 2026 snapshot used by the picker (price, drawdown, zone, 1Y/3Y win rate and median) |
+| `entry-snapshot.json` | The 24 Dec 2026 snapshot used by the picker (price, drawdown, zone, 1Y/3Y win rate and median) |
 | `nav-index.json` | Index of the saved NAV files (code, rows, first/latest date) |
 | `nav/<code>.csv` | Cleaned daily NAV history for each fund (`date,nav`) — one-day feed spikes removed |
 | `batches/owned.json` | 4 owned funds (MOSL, PPF, SBIH, NIP) |
@@ -34,7 +34,10 @@ The human-readable write-up lives in [`../FUND_RESEARCH.md`](../FUND_RESEARCH.md
   formula re-run when this archive was built (matches within ~0.05).
 - **Drawdowns** are peak → trough → recovery episodes of 8% or deeper.
 - **Entry stats** measure forward 1Y / 3Y outcomes from every past day spent in
-  the same below-high zone the fund is in on 17 Dec 2026.
+  the same below-high zone the fund is in on 24 Dec 2026.
+- **Drawdown days**: each 8%+ episode has `downDays` (peak → trough),
+  `recoverFromLowDays` (trough → old peak reclaimed) and `recoveryDays`
+  (peak → old peak reclaimed). `drawdownSummary` gives counts and averages.
 - Isolated one-day NAV spikes that immediately revert are dropped; the removed
   ticks are listed under `dataQuality.droppedSpikes` (only Quant Large & Mid Cap,
   27 May 2015).

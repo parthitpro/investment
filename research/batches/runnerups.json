@@ -23,44 +23,44 @@
     },
     "entrySnapshot": {
       "firstIso": "2023-11-15",
-      "dd": 0,
+      "dd": -1.55,
       "zone": "0 to -5%",
       "y1win": 97,
-      "y1med": 7.9,
+      "y1med": 8,
       "y3win": 100,
-      "y3med": 64.5
+      "y3med": 61.8
     },
     "entryComputed": {
-      "asOf": "2026-12-17",
-      "dd": 0,
+      "asOf": "2026-12-24",
+      "dd": -1.55,
       "zone": "0 to -5%",
       "y1": {
-        "n": 402,
+        "n": 407,
         "win": 97,
-        "median": 7.9
+        "median": 8
       },
       "y3": {
-        "n": 23,
+        "n": 28,
         "win": 100,
-        "median": 64.5
+        "median": 61.8
       }
     },
     "latest": {
-      "iso": "2026-12-17",
-      "nav": 17.33
+      "iso": "2026-12-24",
+      "nav": 17.14
     },
     "first": {
       "iso": "2023-11-15",
       "nav": 10.22
     },
     "ath": {
-      "iso": "2026-12-14",
-      "nav": 17.33
+      "iso": "2026-12-18",
+      "nav": 17.41
     },
-    "days": 762,
+    "days": 767,
     "dataQuality": {
-      "rawRows": 762,
-      "cleanRows": 762,
+      "rawRows": 767,
+      "cleanRows": 767,
       "droppedSpikes": []
     },
     "majorDrawdowns": [
@@ -69,6 +69,9 @@
         "trough": "2025-02-28",
         "depth": -18.2,
         "recovery": "2025-07-23",
+        "downDays": 74,
+        "recoveryDays": 219,
+        "recoverFromLowDays": 145,
         "recoveryYears": 0.6,
         "open": false
       },
@@ -77,6 +80,9 @@
         "trough": "2026-03-30",
         "depth": -16.3,
         "recovery": "2026-07-01",
+        "downDays": 133,
+        "recoveryDays": 226,
+        "recoverFromLowDays": 93,
         "recoveryYears": 0.6,
         "open": false
       },
@@ -85,6 +91,9 @@
         "trough": "2026-10-23",
         "depth": -9.9,
         "recovery": "2026-11-06",
+        "downDays": 59,
+        "recoveryDays": 73,
+        "recoverFromLowDays": 14,
         "recoveryYears": 0.2,
         "open": false
       },
@@ -93,21 +102,37 @@
         "trough": "2024-06-04",
         "depth": -8.5,
         "recovery": "2024-06-13",
+        "downDays": 1,
+        "recoveryDays": 10,
+        "recoverFromLowDays": 9,
         "recoveryYears": 0,
         "open": false
       }
     ],
+    "drawdownSummary": {
+      "total": 4,
+      "count20": 0,
+      "count30": 0,
+      "recovered": 4,
+      "ongoing": 0,
+      "avgDownDays": 66.8,
+      "medianDownDays": 66.5,
+      "avgFromLowDays": 65.3,
+      "medianFromLowDays": 53.5,
+      "avgFromPeakDays": 132,
+      "medianFromPeakDays": 146
+    },
     "drawdownCount8": 4,
     "drawdownCount20": 0,
     "rolling3": {
-      "n": 23,
-      "median": 18.05,
-      "worst": 16.34,
+      "n": 28,
+      "median": 17.4,
+      "worst": 16.05,
       "best": 18.85,
       "negativeShare": 0
     },
     "rolling5": null,
-    "ret2026": 11.3,
+    "ret2026": 10.1,
     "riskNote": "Young flexi-cap (since Nov 2023) — no 20%+ fall yet; deepest −18.2% (2024–25, 0.6-year recovery), so downside behaviour is still untested. Score 10.2 on a 3-year window."
   },
   {
@@ -134,31 +159,31 @@
     },
     "entrySnapshot": {
       "firstIso": "2013-01-02",
-      "dd": 0,
+      "dd": -1,
       "zone": "0 to -5%",
       "y1win": 87,
       "y1med": 15.5,
       "y3win": 100,
-      "y3med": 59
+      "y3med": 59.1
     },
     "entryComputed": {
-      "asOf": "2026-12-17",
-      "dd": 0,
+      "asOf": "2026-12-24",
+      "dd": -1,
       "zone": "0 to -5%",
       "y1": {
-        "n": 2113,
+        "n": 2118,
         "win": 87,
         "median": 15.5
       },
       "y3": {
-        "n": 1737,
+        "n": 1742,
         "win": 100,
-        "median": 59
+        "median": 59.1
       }
     },
     "latest": {
-      "iso": "2026-12-17",
-      "nav": 147.29
+      "iso": "2026-12-24",
+      "nav": 145.81
     },
     "first": {
       "iso": "2013-01-02",
@@ -168,10 +193,10 @@
       "iso": "2026-12-17",
       "nav": 147.29
     },
-    "days": 3435,
+    "days": 3440,
     "dataQuality": {
-      "rawRows": 3435,
-      "cleanRows": 3435,
+      "rawRows": 3440,
+      "cleanRows": 3440,
       "droppedSpikes": []
     },
     "majorDrawdowns": [
@@ -180,6 +205,9 @@
         "trough": "2020-03-23",
         "depth": -35.3,
         "recovery": "2020-11-13",
+        "downDays": 32,
+        "recoveryDays": 267,
+        "recoverFromLowDays": 235,
         "recoveryYears": 0.7,
         "open": false
       },
@@ -188,6 +216,9 @@
         "trough": "2022-06-20",
         "depth": -19.9,
         "recovery": "2022-12-01",
+        "downDays": 154,
+        "recoveryDays": 318,
+        "recoverFromLowDays": 164,
         "recoveryYears": 0.9,
         "open": false
       },
@@ -196,6 +227,9 @@
         "trough": "2016-02-25",
         "depth": -19,
         "recovery": "2016-07-12",
+        "downDays": 203,
+        "recoveryDays": 341,
+        "recoverFromLowDays": 138,
         "recoveryYears": 0.9,
         "open": false
       },
@@ -204,6 +238,9 @@
         "trough": "2025-02-28",
         "depth": -18.6,
         "recovery": "2025-06-06",
+        "downDays": 157,
+        "recoveryDays": 255,
+        "recoverFromLowDays": 98,
         "recoveryYears": 0.7,
         "open": false
       },
@@ -212,6 +249,9 @@
         "trough": "2026-03-30",
         "depth": -16.6,
         "recovery": "2026-06-16",
+        "downDays": 165,
+        "recoveryDays": 243,
+        "recoverFromLowDays": 78,
         "recoveryYears": 0.7,
         "open": false
       },
@@ -220,6 +260,9 @@
         "trough": "2018-10-26",
         "depth": -16.4,
         "recovery": "2019-10-29",
+        "downDays": 59,
+        "recoveryDays": 427,
+        "recoverFromLowDays": 368,
         "recoveryYears": 1.2,
         "open": false
       },
@@ -228,6 +271,9 @@
         "trough": "2013-08-28",
         "depth": -12.1,
         "recovery": "2013-10-11",
+        "downDays": 103,
+        "recoveryDays": 147,
+        "recoverFromLowDays": 44,
         "recoveryYears": 0.4,
         "open": false
       },
@@ -236,6 +282,9 @@
         "trough": "2016-12-26",
         "depth": -11.8,
         "recovery": "2017-02-13",
+        "downDays": 111,
+        "recoveryDays": 160,
+        "recoverFromLowDays": 49,
         "recoveryYears": 0.4,
         "open": false
       },
@@ -244,6 +293,9 @@
         "trough": "2026-10-23",
         "depth": -10.8,
         "recovery": "2026-11-06",
+        "downDays": 81,
+        "recoveryDays": 95,
+        "recoverFromLowDays": 14,
         "recoveryYears": 0.3,
         "open": false
       },
@@ -252,6 +304,9 @@
         "trough": "2023-03-28",
         "depth": -10.4,
         "recovery": "2023-05-29",
+        "downDays": 113,
+        "recoveryDays": 175,
+        "recoverFromLowDays": 62,
         "recoveryYears": 0.5,
         "open": false
       },
@@ -260,6 +315,9 @@
         "trough": "2015-05-07",
         "depth": -9.6,
         "recovery": "2015-07-16",
+        "downDays": 24,
+        "recoveryDays": 94,
+        "recoverFromLowDays": 70,
         "recoveryYears": 0.3,
         "open": false
       },
@@ -268,6 +326,9 @@
         "trough": "2013-04-12",
         "depth": -8.8,
         "recovery": "2013-05-16",
+        "downDays": 77,
+        "recoveryDays": 111,
+        "recoverFromLowDays": 34,
         "recoveryYears": 0.3,
         "open": false
       },
@@ -276,6 +337,9 @@
         "trough": "2021-12-20",
         "depth": -8.6,
         "recovery": "2022-01-12",
+        "downDays": 63,
+        "recoveryDays": 86,
+        "recoverFromLowDays": 23,
         "recoveryYears": 0.2,
         "open": false
       },
@@ -284,27 +348,43 @@
         "trough": "2018-03-23",
         "depth": -8.2,
         "recovery": "2018-04-27",
+        "downDays": 59,
+        "recoveryDays": 94,
+        "recoverFromLowDays": 35,
         "recoveryYears": 0.3,
         "open": false
       }
     ],
+    "drawdownSummary": {
+      "total": 14,
+      "count20": 1,
+      "count30": 1,
+      "recovered": 14,
+      "ongoing": 0,
+      "avgDownDays": 100.1,
+      "medianDownDays": 92,
+      "avgFromLowDays": 100.9,
+      "medianFromLowDays": 66,
+      "avgFromPeakDays": 200.9,
+      "medianFromPeakDays": 167.5
+    },
     "drawdownCount8": 14,
     "drawdownCount20": 1,
     "rolling3": {
-      "n": 2696,
-      "median": 18.3,
+      "n": 2701,
+      "median": 18.31,
       "worst": -1.21,
       "best": 32.27,
       "negativeShare": 0.148
     },
     "rolling5": {
-      "n": 2204,
-      "median": 17.67,
+      "n": 2209,
+      "median": 17.68,
       "worst": 2.1,
       "best": 30.8,
       "negativeShare": 0
     },
-    "ret2026": 23,
+    "ret2026": 21.8,
     "riskNote": "Large & mid fund with deep history — 14 major 8%+ falls, deepest −35.3% in 2020 (0.7-year recovery); 5Y rolling CAGR never below +2.1%. Score 9.1."
   },
   {
@@ -331,21 +411,21 @@
     },
     "entrySnapshot": {
       "firstIso": "2025-05-19",
-      "dd": -2.58,
+      "dd": -3.79,
       "zone": "0 to -5%",
       "y1win": 94,
-      "y1med": 8.7,
+      "y1med": 8.6,
       "y3win": null,
       "y3med": null
     },
     "entryComputed": {
-      "asOf": "2026-12-17",
-      "dd": -2.58,
+      "asOf": "2026-12-24",
+      "dd": -3.79,
       "zone": "0 to -5%",
       "y1": {
-        "n": 140,
+        "n": 144,
         "win": 94,
-        "median": 8.7
+        "median": 8.6
       },
       "y3": {
         "n": 0,
@@ -354,8 +434,8 @@
       }
     },
     "latest": {
-      "iso": "2026-12-17",
-      "nav": 12.9376
+      "iso": "2026-12-24",
+      "nav": 12.7765
     },
     "first": {
       "iso": "2025-05-19",
@@ -365,10 +445,10 @@
       "iso": "2026-06-22",
       "nav": 13.2799
     },
-    "days": 392,
+    "days": 397,
     "dataQuality": {
-      "rawRows": 392,
-      "cleanRows": 392,
+      "rawRows": 397,
+      "cleanRows": 397,
       "droppedSpikes": []
     },
     "majorDrawdowns": [
@@ -377,6 +457,9 @@
         "trough": "2026-10-23",
         "depth": -10,
         "recovery": null,
+        "downDays": 123,
+        "recoveryDays": null,
+        "recoverFromLowDays": null,
         "recoveryYears": null,
         "open": true
       },
@@ -385,15 +468,31 @@
         "trough": "2026-01-23",
         "depth": -9.7,
         "recovery": "2026-04-17",
+        "downDays": 72,
+        "recoveryDays": 156,
+        "recoverFromLowDays": 84,
         "recoveryYears": 0.4,
         "open": false
       }
     ],
+    "drawdownSummary": {
+      "total": 2,
+      "count20": 0,
+      "count30": 0,
+      "recovered": 1,
+      "ongoing": 1,
+      "avgDownDays": 97.5,
+      "medianDownDays": 97.5,
+      "avgFromLowDays": 84,
+      "medianFromLowDays": 84,
+      "avgFromPeakDays": 156,
+      "medianFromPeakDays": 156
+    },
     "drawdownCount8": 2,
     "drawdownCount20": 0,
     "rolling3": null,
     "rolling5": null,
-    "ret2026": 6.3,
+    "ret2026": 5,
     "riskNote": "Very young infra fund (since May 2025) — deepest fall −10.0% (Jun–Oct 2026) is still 2.6% below its peak; no 20%+ fall yet. Score 8.3 on a 1.5-year window."
   },
   {
@@ -420,21 +519,21 @@
     },
     "entrySnapshot": {
       "firstIso": "2024-04-30",
-      "dd": 0,
+      "dd": -0.24,
       "zone": "0 to -5%",
-      "y1win": 94,
-      "y1med": 14.7,
+      "y1win": 95,
+      "y1med": 15,
       "y3win": null,
       "y3med": null
     },
     "entryComputed": {
-      "asOf": "2026-12-17",
-      "dd": 0,
+      "asOf": "2026-12-24",
+      "dd": -0.24,
       "zone": "0 to -5%",
       "y1": {
-        "n": 271,
-        "win": 94,
-        "median": 14.7
+        "n": 275,
+        "win": 95,
+        "median": 15
       },
       "y3": {
         "n": 0,
@@ -443,21 +542,21 @@
       }
     },
     "latest": {
-      "iso": "2026-12-17",
-      "nav": 17.3418
+      "iso": "2026-12-24",
+      "nav": 17.5502
     },
     "first": {
       "iso": "2024-04-30",
       "nav": 10.0831
     },
     "ath": {
-      "iso": "2026-12-17",
-      "nav": 17.3418
+      "iso": "2026-12-23",
+      "nav": 17.5919
     },
-    "days": 650,
+    "days": 655,
     "dataQuality": {
-      "rawRows": 650,
-      "cleanRows": 650,
+      "rawRows": 655,
+      "cleanRows": 655,
       "droppedSpikes": []
     },
     "majorDrawdowns": [
@@ -466,6 +565,9 @@
         "trough": "2025-02-28",
         "depth": -17.5,
         "recovery": "2025-07-15",
+        "downDays": 52,
+        "recoveryDays": 189,
+        "recoverFromLowDays": 137,
         "recoveryYears": 0.5,
         "open": false
       },
@@ -474,6 +576,9 @@
         "trough": "2026-03-23",
         "depth": -11,
         "recovery": "2026-05-05",
+        "downDays": 237,
+        "recoveryDays": 280,
+        "recoverFromLowDays": 43,
         "recoveryYears": 0.8,
         "open": false
       },
@@ -482,15 +587,31 @@
         "trough": "2026-10-23",
         "depth": -10.4,
         "recovery": "2026-11-09",
+        "downDays": 30,
+        "recoveryDays": 47,
+        "recoverFromLowDays": 17,
         "recoveryYears": 0.1,
         "open": false
       }
     ],
+    "drawdownSummary": {
+      "total": 3,
+      "count20": 0,
+      "count30": 0,
+      "recovered": 3,
+      "ongoing": 0,
+      "avgDownDays": 106.3,
+      "medianDownDays": 52,
+      "avgFromLowDays": 65.7,
+      "medianFromLowDays": 43,
+      "avgFromPeakDays": 172,
+      "medianFromPeakDays": 189
+    },
     "drawdownCount8": 3,
     "drawdownCount20": 0,
     "rolling3": null,
     "rolling5": null,
-    "ret2026": 34.5,
+    "ret2026": 36.1,
     "riskNote": "Young healthcare index fund (since Apr 2024) — deepest fall −17.5% (2025, 0.5-year recovery), no 20%+ fall yet; 2026 is up 34.5%. Score 12.8 on a 2.6-year window."
   }
 ]

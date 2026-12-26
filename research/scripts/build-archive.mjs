@@ -6,7 +6,7 @@
 // Outputs:
 //   research/all-funds.json       - every fund with computed metrics, entry stats, drawdowns
 //   research/all-funds.csv        - spreadsheet-friendly version of the same
-//   research/entry-snapshot.json  - the 17 Dec 2026 snapshot used by the picker
+//   research/entry-snapshot.json  - the 24 Dec 2026 snapshot used by the picker
 //   research/batches/*.json       - the same records split by research batch
 //
 // Scores in the app come from the original 26/27 Nov 2026 screen (publishedScore);
@@ -22,6 +22,7 @@ const SRC = fs.readFileSync(path.join(ROOT, 'src/components/Research.jsx'), 'utf
 const DAY = 86400000
 const YEAR = 365.25 * DAY
 const ms = (iso) => Date.parse(`${iso}T00:00:00Z`)
+const daysBetween = (a, b) => Math.round((ms(b) - ms(a)) / DAY)
 const addYearsIso = (iso, y) => `${Number(iso.slice(0, 4)) + y}${iso.slice(4)}`
 const idxOnOrAfter = (rows, iso) => {
   let lo = 0
@@ -42,7 +43,7 @@ const winRate = (v) => (v.length ? (v.filter((x) => x > 0).length / v.length) * 
 const round = (v, d = 2) => (v == null ? null : Number(v.toFixed(d)))
 
 const SCORE_CUT = '2026-11-26'
-const SNAPSHOT = '2026-12-17'
+const SNAPSHOT = '2026-12-24'
 const BUCKETS = [
   ['0 to -5%', -5, 0.0001],
   ['-5 to -10%', -10, -5],
@@ -106,7 +107,7 @@ if (funds.length !== 54) throw new Error(`Expected 54 funds, parsed ${funds.leng
 if (new Set(funds.map((f) => f.code)).size !== 54) throw new Error('Duplicate scheme codes found')
 
 // ---------------------------------------------------------------------------
-// Parse the picker's 17 Dec 2026 ENTRY_SNAPSHOT.
+// Parse the picker's 24 Dec 2026 ENTRY_SNAPSHOT.
 // ---------------------------------------------------------------------------
 const snapStart = SRC.indexOf('const ENTRY_SNAPSHOT = {')
 const snapEnd = SRC.indexOf('\n}', snapStart)
@@ -130,8 +131,17 @@ if (Object.keys(entrySnapshot).length !== 54) throw new Error(`Expected 54 entry
 // Fetch + compute.
 // ---------------------------------------------------------------------------
 async function fetchRows(code) {
-  const res = await fetch(`https://api.mfapi.in/mf/${code}`)
-  if (!res.ok) throw new Error(`mfapi ${code}: HTTP ${res.status}`)
+  let res
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    try {
+      res = await fetch(`https://api.mfapi.in/mf/${code}`)
+      if (res.ok) break
+      throw new Error(`HTTP ${res.status}`)
+    } catch (err) {
+      if (attempt === 3) throw new Error(`mfapi ${code}: ${err.message}`)
+      await new Promise((r) => setTimeout(r, 700 * attempt))
+    }
+  }
   const json = await res.json()
   const raw = (json.data || [])
     .map((d) => {
@@ -187,7 +197,7 @@ function compute(code, meta, fetched) {
   const sd = Math.sqrt(mret.reduce((a, b) => a + (b - mean) ** 2, 0) / mret.length)
   const computedScore = cagr - 0.35 * Math.abs(maxDD) - 0.20 * sd
 
-  // Entry snapshot at 17 Dec 2026.
+  // Entry snapshot at 24 Dec 2026.
   let snapIdx = rows.findIndex((r) => r.iso > SNAPSHOT) - 1
   if (snapIdx < 0) snapIdx = rows.length - 1
   const snapRows = rows.slice(0, snapIdx + 1)
@@ -224,6 +234,9 @@ function compute(code, meta, fetched) {
           trough: trough.iso,
           depth: (trough.nav / peak.nav - 1) * 100,
           recovery: r.iso,
+          downDays: daysBetween(peak.iso, trough.iso),
+          recoveryDays: daysBetween(peak.iso, r.iso),
+          recoverFromLowDays: daysBetween(trough.iso, r.iso),
           recoveryYears: (ms(r.iso) - ms(peak.iso)) / YEAR,
           open: false,
         })
@@ -243,11 +256,36 @@ function compute(code, meta, fetched) {
       trough: trough.iso,
       depth: (trough.nav / peak.nav - 1) * 100,
       recovery: null,
+      downDays: daysBetween(peak.iso, trough.iso),
+      recoveryDays: null,
+      recoverFromLowDays: null,
       recoveryYears: null,
       open: true,
     })
   }
   const majors = episodes.filter((e) => e.depth <= -8).sort((a, b) => a.depth - b.depth)
+
+  const recoveredEpisodes = majors.filter((e) => e.recovery)
+  const avgOf = (vals) => (vals.length ? vals.reduce((s, v) => s + v, 0) / vals.length : null)
+  const medianOf = (vals) => {
+    if (!vals.length) return null
+    const s = [...vals].sort((a, b) => a - b)
+    const mid = s.length >> 1
+    return s.length % 2 ? s[mid] : (s[mid - 1] + s[mid]) / 2
+  }
+  const drawdownSummary = {
+    total: majors.length,
+    count20: majors.filter((e) => e.depth <= -20).length,
+    count30: majors.filter((e) => e.depth <= -30).length,
+    recovered: recoveredEpisodes.length,
+    ongoing: majors.length - recoveredEpisodes.length,
+    avgDownDays: round(avgOf(majors.map((e) => e.downDays)), 1),
+    medianDownDays: round(medianOf(majors.map((e) => e.downDays)), 1),
+    avgFromLowDays: round(avgOf(recoveredEpisodes.map((e) => e.recoverFromLowDays)), 1),
+    medianFromLowDays: round(medianOf(recoveredEpisodes.map((e) => e.recoverFromLowDays)), 1),
+    avgFromPeakDays: round(avgOf(recoveredEpisodes.map((e) => e.recoveryDays)), 1),
+    medianFromPeakDays: round(medianOf(recoveredEpisodes.map((e) => e.recoveryDays)), 1),
+  }
 
   const rolling = (years) => {
     const vals = []
@@ -313,9 +351,13 @@ function compute(code, meta, fetched) {
       trough: e.trough,
       depth: round(e.depth, 1),
       recovery: e.recovery,
+      downDays: e.downDays,
+      recoveryDays: e.recoveryDays,
+      recoverFromLowDays: e.recoverFromLowDays,
       recoveryYears: round(e.recoveryYears, 1),
       open: e.open,
     })),
+    drawdownSummary,
     drawdownCount8: majors.length,
     drawdownCount20: majors.filter((e) => e.depth <= -20).length,
     rolling3: rolling(3),
@@ -400,7 +442,8 @@ const header = [
   'cagr5', 'maxDD5', 'sd5',
   'entryDate', 'entryDD', 'entryZone', 'entryY1Win', 'entryY1Median', 'entryY3Win', 'entryY3Median',
   'firstIso', 'latestIso', 'latestNav', 'drawdownCount8', 'drawdownCount20',
-  'deepestPeak', 'deepestTrough', 'deepestDepth', 'deepestRecoveryYears', 'deepestOpen',
+  'deepestPeak', 'deepestTrough', 'deepestDepth', 'deepestDownDays', 'deepestRecoverFromLowDays', 'deepestRecoveryDays', 'deepestRecoveryYears', 'deepestOpen',
+  'avgFromLowDays', 'medianFromLowDays', 'avgFromPeakDays', 'medianFromPeakDays',
   'rolling5Worst', 'rolling5NegativeShare', 'rolling3Worst', 'rolling3NegativeShare', 'ret2026',
   'dataDroppedSpikes', 'riskNote',
 ]
@@ -412,7 +455,8 @@ const rowsCsv = results.map((r) => {
     r.scoreMetrics?.cagr, r.scoreMetrics?.maxDD, r.scoreMetrics?.sd,
     r.entryComputed?.asOf, r.entryComputed?.dd, r.entryComputed?.zone, r.entryComputed?.y1?.win, r.entryComputed?.y1?.median, r.entryComputed?.y3?.win, r.entryComputed?.y3?.median,
     r.first?.iso, r.latest?.iso, r.latest?.nav, r.drawdownCount8, r.drawdownCount20,
-    deepest.peak, deepest.trough, deepest.depth, deepest.recoveryYears, deepest.open,
+    deepest.peak, deepest.trough, deepest.depth, deepest.downDays, deepest.recoverFromLowDays, deepest.recoveryDays, deepest.recoveryYears, deepest.open,
+    r.drawdownSummary?.avgFromLowDays, r.drawdownSummary?.medianFromLowDays, r.drawdownSummary?.avgFromPeakDays, r.drawdownSummary?.medianFromPeakDays,
     r.rolling5?.worst, r.rolling5?.negativeShare, r.rolling3?.worst, r.rolling3?.negativeShare, r.ret2026,
     r.dataQuality?.droppedSpikes?.length || 0, r.riskNote,
   ].map(csvEscape).join(',')
